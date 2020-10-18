@@ -1,0 +1,33 @@
+{
+  "card": {
+    "soul": {
+      "id": 1,
+      "name": "BRAVERY"
+    },
+    "id": 452,
+    "fixedId": 452,
+    "typeCard": 1,
+    "name": "Recruitment",
+    "image": "Recruitment",
+    "cost": 0,
+    "rarity": "GENERATED",
+    "originalCost": 0,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "BASE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "ownerId": 0,
+    "creatorFixedId": 0,
+    "imageExtension": "png",
+    "description": "Look at 3 random monsters with a {{COST}} of 4 or 5 (<= {{RARITY:EPIC}}) and choose one. Add it to your hand with +1 {{HP}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

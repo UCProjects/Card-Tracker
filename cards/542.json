@@ -1,0 +1,47 @@
+{
+  "card": {
+    "attack": 6,
+    "hp": 4,
+    "maxHp": 4,
+    "originalAttack": 6,
+    "originalHp": 4,
+    "dodge": 0,
+    "armor": false,
+    "paralyzed": 0,
+    "silence": false,
+    "kr": 0,
+    "burn": 0,
+    "cantAttack": false,
+    "charge": false,
+    "taunt": false,
+    "invulnerable": false,
+    "haste": false,
+    "transparency": false,
+    "candy": false,
+    "id": 542,
+    "fixedId": 542,
+    "typeCard": 0,
+    "name": "Trash Ball",
+    "image": "Trash_Ball",
+    "baseImage": "Trash_Ball",
+    "cost": 4,
+    "rarity": "COMMON",
+    "originalCost": 4,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "BASE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "description": "Whenever you play a monster, deal 1 {{DMG}} to this."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

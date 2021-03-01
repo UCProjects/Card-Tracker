@@ -40,27 +40,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "charge": {
-        "now": false,
-        "prev": true
-      },
-      "haste": {
-        "now": true,
-        "prev": false
-      },
-      "cost": {
-        "now": 12,
-        "prev": 13
-      },
-      "originalCost": {
-        "now": 12,
-        "prev": 13
-      },
-      "description": {
-        "now": "{{KW:HASTE}}. Whenever this attacks and kills a monster, it can attack another monster.",
-        "prev": "{{KW:CHARGE}}. Whenever this attacks and kills a monster, can attack another monster."
-      }
-    }
+    "changed": {}
   }
 }

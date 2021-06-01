@@ -1,0 +1,30 @@
+{
+  "card": {
+    "id": 578,
+    "fixedId": 578,
+    "typeCard": 1,
+    "name": "Crystal Shard",
+    "image": "Crystal_Shard",
+    "baseImage": "Crystal_Shard",
+    "cost": 2,
+    "rarity": "TOKEN",
+    "originalCost": 2,
+    "target": "ALL",
+    "shiny": false,
+    "quantity": 1,
+    "extension": "BASE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "description": "Deal 3 {{DMG}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

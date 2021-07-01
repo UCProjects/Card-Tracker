@@ -35,11 +35,16 @@
     "typeSkin": 0,
     "playedTurn": 0,
     "ownerId": 0,
-    "description": "{{KW:MAGIC}}: Deal {{DMG:1}} to all ally monsters."
+    "description": "{{KW:MAGIC}}: Deal 1 {{DMG}} to adjacent monsters and the monster in front of it."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Deal 1 {{DMG}} to adjacent monsters and the monster in front of it.",
+        "prev": "{{KW:MAGIC}}: Deal {{DMG:1}} to all ally monsters."
+      }
+    }
   }
 }

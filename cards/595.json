@@ -1,0 +1,47 @@
+{
+  "card": {
+    "attack": 6,
+    "hp": 6,
+    "maxHp": 6,
+    "originalAttack": 6,
+    "originalHp": 6,
+    "dodge": 0,
+    "armor": false,
+    "paralyzed": 0,
+    "silence": false,
+    "kr": 0,
+    "burn": 0,
+    "cantAttack": false,
+    "charge": false,
+    "taunt": true,
+    "invulnerable": false,
+    "haste": true,
+    "transparency": false,
+    "candy": true,
+    "id": 595,
+    "fixedId": 595,
+    "typeCard": 0,
+    "name": "Rescue Helicopter",
+    "image": "Rescue_Helicopter",
+    "baseImage": "Rescue_Helicopter",
+    "cost": 4,
+    "rarity": "TOKEN",
+    "originalCost": 4,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "description": "{{KW:HASTE}}. {{KW:TAUNT}}. {{KW:CANDY}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

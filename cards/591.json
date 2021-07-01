@@ -1,0 +1,48 @@
+{
+  "card": {
+    "attack": 3,
+    "hp": 5,
+    "maxHp": 5,
+    "originalAttack": 3,
+    "originalHp": 5,
+    "dodge": 0,
+    "armor": false,
+    "paralyzed": 0,
+    "silence": false,
+    "kr": 0,
+    "burn": 0,
+    "cantAttack": false,
+    "charge": false,
+    "taunt": false,
+    "invulnerable": false,
+    "haste": false,
+    "transparency": false,
+    "candy": false,
+    "id": 591,
+    "fixedId": 591,
+    "typeCard": 0,
+    "name": "Memory Keeper",
+    "image": "Memory_Keeper",
+    "baseImage": "Memory_Keeper",
+    "cost": 6,
+    "rarity": "COMMON",
+    "originalCost": 6,
+    "target": "ENEMY_MONSTER",
+    "shiny": false,
+    "quantity": 1,
+    "extension": "BASE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "description": "{{KW:MAGIC}}: Give an enemy monster {{KW:DODGE}} (1) and set its {{HP}} to 1. {{KW:SHOCK}}: Deal 2 {{DMG}} to a random enemy monster."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

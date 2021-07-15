@@ -39,23 +39,8 @@
     "description": "{{KW:MAGIC}}: Give an ally monster {{KW:TAUNT}}."
   },
   "diffs": {
-    "added": {
-      "target": "ALLY_MONSTER"
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 5,
-        "prev": 4
-      },
-      "originalAttack": {
-        "now": 5,
-        "prev": 4
-      },
-      "description": {
-        "now": "{{KW:MAGIC}}: Give an ally monster {{KW:TAUNT}}.",
-        "prev": "{{KW:MAGIC}}: Give {{KW:TAUNT}} to all other monsters on the board."
-      }
-    }
+    "changed": {}
   }
 }

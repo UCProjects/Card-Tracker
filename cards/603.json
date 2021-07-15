@@ -1,0 +1,47 @@
+{
+  "card": {
+    "attack": 1,
+    "hp": 4,
+    "maxHp": 4,
+    "originalAttack": 1,
+    "originalHp": 4,
+    "dodge": 0,
+    "armor": false,
+    "paralyzed": 0,
+    "silence": false,
+    "kr": 0,
+    "burn": 0,
+    "cantAttack": false,
+    "charge": false,
+    "taunt": false,
+    "invulnerable": false,
+    "haste": false,
+    "transparency": false,
+    "candy": false,
+    "id": 603,
+    "fixedId": 603,
+    "typeCard": 0,
+    "name": "Pink Crystals",
+    "image": "Pink_Crystals",
+    "baseImage": "Pink_Crystals",
+    "cost": 2,
+    "rarity": "EPIC",
+    "originalCost": 2,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "BASE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "description": "{{KW:SHOCK}}: Add a {{CARD:578|1}} to your hand and lose this {{KW:SHOCK}}. If the spell cast was a {{CARD:598|1}}. {{KW:DELAY}}: Gain the {{KW:SHOCK}} back."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

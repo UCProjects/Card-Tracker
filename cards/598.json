@@ -1,0 +1,30 @@
+{
+  "card": {
+    "id": 598,
+    "fixedId": 598,
+    "typeCard": 1,
+    "name": "Gemstone",
+    "image": "Gemstone",
+    "baseImage": "Gemstone",
+    "cost": 2,
+    "rarity": "TOKEN",
+    "originalCost": 2,
+    "target": "MONSTER",
+    "shiny": false,
+    "quantity": 1,
+    "extension": "BASE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "description": "Deal 2 {{DMG}} to a monster and the opponent."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "card": {
+    "id": 614,
+    "fixedId": 614,
+    "typeCard": 1,
+    "name": "Arcane Codes",
+    "image": "Arcane_Codes",
+    "baseImage": "Arcane_Codes",
+    "cost": 2,
+    "rarity": "TOKEN",
+    "originalCost": 2,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "BASE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "description": "Cast a random spell on a random target."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

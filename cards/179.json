@@ -11,9 +11,9 @@
     "name": "Last Dream",
     "image": "Last_Dream",
     "baseImage": "Last_Dream",
-    "cost": 0,
+    "cost": 4,
     "rarity": "EPIC",
-    "originalCost": 0,
+    "originalCost": 4,
     "shiny": false,
     "quantity": 1,
     "extension": "BASE",
@@ -29,6 +29,15 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 4,
+        "prev": 0
+      },
+      "originalCost": {
+        "now": 4,
+        "prev": 0
+      }
+    }
   }
 }

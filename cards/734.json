@@ -1,0 +1,37 @@
+{
+  "card": {
+    "soul": {
+      "lives": 1,
+      "id": 2,
+      "name": "DETERMINATION"
+    },
+    "id": 734,
+    "fixedId": 734,
+    "typeCard": 1,
+    "name": "Control Wire",
+    "image": "Control_Wire",
+    "baseImage": "Control_Wire",
+    "cost": 5,
+    "rarity": "EPIC",
+    "originalCost": 5,
+    "target": "MONSTER",
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "loop": 0,
+    "program": 0,
+    "description": ""
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

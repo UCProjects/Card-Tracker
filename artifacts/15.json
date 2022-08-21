@@ -1,0 +1,14 @@
+{
+  "artifact": {
+    "id": 15,
+    "name": "Mines",
+    "description": "Whenever you cast a spell you haven't cast this game, shuffle a {{CARD:367|1}} into enemy deck."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

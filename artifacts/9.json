@@ -1,0 +1,14 @@
+{
+  "artifact": {
+    "id": 9,
+    "name": "Ambition",
+    "description": "At the end of every 3 turns, add {{CARD:536|1}} to the top of your deck if you have no {{CARD:536|2}} in hand or deck."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "artifact": {
+    "id": 50,
+    "name": "Thorn Ring",
+    "description": "Whenever you cast a spell, gain counters equal to its {{COST}}. {{KW:TURN_END}}: If this has 10+ counters, spend all counters to summon an {{CARD:712|1}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

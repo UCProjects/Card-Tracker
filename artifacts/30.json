@@ -1,0 +1,14 @@
+{
+  "artifact": {
+    "id": 30,
+    "name": "Adrenaline",
+    "description": "Starts with 7 counters. {{KW:TURN_END}}: If you have less than 4 cards in hand, spend a counter to draw a card. Repeat until you have 4 or more cards in hand."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

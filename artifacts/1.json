@@ -1,0 +1,14 @@
+{
+  "artifact": {
+    "id": 1,
+    "name": "Health",
+    "description": "Start the game with 35/35 {{HP}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "artifact": {
+    "id": 2,
+    "name": "Draw",
+    "description": "At the start of the game and every 6 turns, draw a card unless your hand is full."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "artifact": {
+    "id": 37,
+    "name": "True Justice",
+    "description": "Starts with 6 counters. {{KW:TURN_END}} and {{KW:SHOCK}}: Spend a counter to deal 1 {{DMG}} to the lowest {{HP}} enemy monster. If you have less {{HP}} than the opponent, deal 1 {{DMG}} to them too."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

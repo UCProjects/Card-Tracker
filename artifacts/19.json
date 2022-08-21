@@ -1,0 +1,14 @@
+{
+  "artifact": {
+    "id": 19,
+    "name": "Spy",
+    "description": "At the start of every 5th turn, add {{CARD:488|1}} to your hand. At the end of the turn, remove it."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

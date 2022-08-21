@@ -1,0 +1,14 @@
+{
+  "artifact": {
+    "id": 42,
+    "name": "IQ",
+    "description": "Your {{RARITY:TOKEN}} cards have -6 {{COST}} (min: 1)."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

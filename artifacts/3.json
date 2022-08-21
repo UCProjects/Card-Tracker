@@ -1,0 +1,14 @@
+{
+  "artifact": {
+    "id": 3,
+    "name": "Poke",
+    "description": "At the start of the game deal 5 {{DMG}} to your opponent and reduce their max {{HP}} by 5."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

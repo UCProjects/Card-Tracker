@@ -5,9 +5,7 @@
     "description": "Whenever you or your monsters get more than 1 {{HP}} healed to them, deal {{DMG}} to a random enemy monster equal to half of healed {{HP}} (rounded up)."
   },
   "diffs": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

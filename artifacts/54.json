@@ -1,0 +1,14 @@
+{
+  "artifact": {
+    "id": 54,
+    "name": "Generous Gifts",
+    "description": "Whenever you take {{DMG}}, gain counters equal to {{DMG}} taken. When this reaches 11+, spend them to summon a 3/3 {{CARD:355|1}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

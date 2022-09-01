@@ -5,9 +5,7 @@
     "description": "Whenever a monster costing more than 0 dies, gain a counter. If this reaches 3, spend them to earn 1 {{GOLD}}."
   },
   "diffs": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

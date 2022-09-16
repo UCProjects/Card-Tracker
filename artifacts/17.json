@@ -2,11 +2,16 @@
   "artifact": {
     "id": 17,
     "name": "Vitality",
-    "description": "At the start of every 10 turns gain +10 {{HP}}."
+    "description": "At the start of every 10th turn, gain +7 {{HP}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "At the start of every 10th turn, gain +7 {{HP}}.",
+        "prev": "At the start of every 10 turns gain +10 {{HP}}."
+      }
+    }
   }
 }

@@ -2,15 +2,15 @@
   "artifact": {
     "id": 50,
     "name": "Thorn Ring",
-    "description": "Whenever you cast a spell, gain counters equal to its {{COST}}. {{KW:TURN_END}}: Spend all counters. If spent 11 or more, add an {{CARD:712|1}} to your deck."
+    "description": "{{KW:SHOCK}}: Gain a counter. {{KW:TURN_END}}: Spend 10 counters to earn 10 {{GOLD}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "Whenever you cast a spell, gain counters equal to its {{COST}}. {{KW:TURN_END}}: Spend all counters. If spent 11 or more, add an {{CARD:712|1}} to your deck.",
-        "prev": "Whenever you cast a spell, gain counters equal to its {{COST}}. {{KW:TURN_END}}: If this has 10+ counters, spend all counters to summon an {{CARD:712|1}}."
+        "now": "{{KW:SHOCK}}: Gain a counter. {{KW:TURN_END}}: Spend 10 counters to earn 10 {{GOLD}}.",
+        "prev": "Whenever you cast a spell, gain counters equal to its {{COST}}. {{KW:TURN_END}}: Spend all counters. If spent 11 or more, add an {{CARD:712|1}} to your deck."
       }
     }
   }

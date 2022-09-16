@@ -2,11 +2,16 @@
   "artifact": {
     "id": 16,
     "name": "Arcane Scepter",
-    "description": "{{KW:TURN_START}}: Add {{CARD:614|1}} to your hand. If you can't, cast a random spell on a random target."
+    "description": "{{KW:TURN_START}}: Add {{CARD:614|1}} to your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_START}}: Add {{CARD:614|1}} to your hand.",
+        "prev": "{{KW:TURN_START}}: Add {{CARD:614|1}} to your hand. If you can't, cast a random spell on a random target."
+      }
+    }
   }
 }

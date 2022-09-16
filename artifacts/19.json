@@ -2,11 +2,16 @@
   "artifact": {
     "id": 19,
     "name": "Spy",
-    "description": "At the start of every 5th turn, add {{CARD:488|1}} to your hand. At the end of the turn, remove it."
+    "description": "At the start of every 3 turns, reveal the enemy hand. Give the first spell revealed +1 {{COST}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "At the start of every 3 turns, reveal the enemy hand. Give the first spell revealed +1 {{COST}}.",
+        "prev": "At the start of every 5th turn, add {{CARD:488|1}} to your hand. At the end of the turn, remove it."
+      }
+    }
   }
 }

@@ -2,11 +2,16 @@
   "artifact": {
     "id": 48,
     "name": "Dealmaker",
-    "description": "Whenever a monster costing more than 0 dies, gain a counter. If this reaches 3, spend them to earn 1 {{GOLD}}."
+    "description": "Whenever a monster costing more than 0 dies, gain a counter. When this reaches 4, spend them to gain 1 {{GOLD}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Whenever a monster costing more than 0 dies, gain a counter. When this reaches 4, spend them to gain 1 {{GOLD}}.",
+        "prev": "Whenever a monster costing more than 0 dies, gain a counter. If this reaches 3, spend them to earn 1 {{GOLD}}."
+      }
+    }
   }
 }

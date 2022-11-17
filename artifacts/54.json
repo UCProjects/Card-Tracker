@@ -2,11 +2,16 @@
   "artifact": {
     "id": 54,
     "name": "Generous Gifts",
-    "description": "Whenever you take {{DMG}}, gain counters equal to {{DMG}} taken. When this reaches 11+, spend them to summon a 3/3 {{CARD:355|1}}."
+    "description": "Whenever you take {{DMG}} during the enemy turn, gain counters equal to {{DMG}} taken. When this reaches 10+ counters, summon a 3/3 {{CARD:355|1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Whenever you take {{DMG}} during the enemy turn, gain counters equal to {{DMG}} taken. When this reaches 10+ counters, summon a 3/3 {{CARD:355|1}}.",
+        "prev": "Whenever you take {{DMG}}, gain counters equal to {{DMG}} taken. When this reaches 11+, spend them to summon a 3/3 {{CARD:355|1}}."
+      }
+    }
   }
 }

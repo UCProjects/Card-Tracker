@@ -2,11 +2,16 @@
   "artifact": {
     "id": 44,
     "name": "Hail",
-    "description": "Paralyzed monsters take +1 {{DMG}}. {{KW:TURN_END}}: Spend a counter to deal 1 {{DMG}} to all monsters."
+    "description": "Paralyzed monsters take +1 {{DMG}}. {{KW:TURN_START}}: Spend a counter to deal 1 {{DMG}} to all monsters."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Paralyzed monsters take +1 {{DMG}}. {{KW:TURN_START}}: Spend a counter to deal 1 {{DMG}} to all monsters.",
+        "prev": "Paralyzed monsters take +1 {{DMG}}. {{KW:TURN_END}}: Spend a counter to deal 1 {{DMG}} to all monsters."
+      }
+    }
   }
 }

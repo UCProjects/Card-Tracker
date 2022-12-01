@@ -2,11 +2,16 @@
   "artifact": {
     "id": 10,
     "name": "Prosperity",
-    "description": "Whenever you play a monster that costs 4 or more, heal 1 {{HP}} to you."
+    "description": "Whenever you play a monster with a base {{COST}} of 4 or more, heal 1 {{HP}} to you."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Whenever you play a monster with a base {{COST}} of 4 or more, heal 1 {{HP}} to you.",
+        "prev": "Whenever you play a monster that costs 4 or more, heal 1 {{HP}} to you."
+      }
+    }
   }
 }

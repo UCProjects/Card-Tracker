@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:HASTE}}. {{KW:TAUNT}}. This has -1 {{COST}} in your hand for each {{RARITY:TOKEN}} card costing 1 or more you played this game. (max: -8 cost)."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:HASTE}}. {{KW:TAUNT}}. This has -1 {{COST}} in your hand for each {{RARITY:TOKEN}} card costing 1 or more you played this game. (max: -8 cost).",
+        "prev": ""
+      }
+    }
   }
 }

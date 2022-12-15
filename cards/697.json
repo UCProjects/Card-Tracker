@@ -40,11 +40,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Choose An Enemy Monster. Summon A 5/5 {{CARD:684|1}} That Catches That Monster."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Choose An Enemy Monster. Summon A 5/5 {{CARD:684|1}} That Catches That Monster.",
+        "prev": ""
+      }
+    }
   }
 }

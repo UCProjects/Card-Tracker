@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:DISARMED}}. {{KW:TURN_START}}: Die to give all monsters in your hand and board -2/-2 (min: 1/1 in hand)."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:DISARMED}}. {{KW:TURN_START}}: Die to give all monsters in your hand and board -2/-2 (min: 1/1 in hand).",
+        "prev": ""
+      }
+    }
   }
 }

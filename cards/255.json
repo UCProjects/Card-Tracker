@@ -23,11 +23,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Give all {{KW:GENERATED}} monsters in your hand, board, and deck +1/+1."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Give all {{KW:GENERATED}} monsters in your hand, board, and deck +1/+1.",
+        "prev": ""
+      }
+    }
   }
 }

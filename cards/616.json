@@ -41,11 +41,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "POTASSIUM"
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "POTASSIUM",
+        "prev": ""
+      }
+    }
   }
 }

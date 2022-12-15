@@ -19,11 +19,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Look at your hand and choose a card. Return it to your deck and draw 2 cards."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Look at your hand and choose a card. Return it to your deck and draw 2 cards.",
+        "prev": ""
+      }
+    }
   }
 }

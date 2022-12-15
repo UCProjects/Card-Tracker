@@ -23,19 +23,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Draw 2 cards. Give all cards in your hand -1 {{COST}} (min. 2)."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
-      "cost": {
-        "now": 4,
-        "prev": 5
-      },
-      "originalCost": {
-        "now": 4,
-        "prev": 5
+      "description": {
+        "now": "Draw 2 cards. Give all cards in your hand -1 {{COST}} (min. 2).",
+        "prev": ""
       }
     }
   }

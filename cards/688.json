@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:CHARGE}}. {{KW:CANDY}}. Carefully constructed through a successful {{ARTIFACT:36}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:CHARGE}}. {{KW:CANDY}}. Carefully constructed through a successful {{ARTIFACT:36}}.",
+        "prev": ""
+      }
+    }
   }
 }

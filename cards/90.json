@@ -23,11 +23,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Give 2 random damaged enemy monsters {{KR}} and kill them."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Give 2 random damaged enemy monsters {{KR}} and kill them.",
+        "prev": ""
+      }
+    }
   }
 }

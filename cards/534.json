@@ -39,27 +39,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:ARMOR}}. {{KW:HASTE}}. This has +3 {{ATK}} while damaged."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
-      "hp": {
-        "now": 5,
-        "prev": 6
-      },
-      "maxHp": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalHp": {
-        "now": 5,
-        "prev": 6
-      },
-      "armor": {
-        "now": true,
-        "prev": false
+      "description": {
+        "now": "{{KW:ARMOR}}. {{KW:HASTE}}. This has +3 {{ATK}} while damaged.",
+        "prev": ""
       }
     }
   }

@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Look at 3 monsters with {{COST}} equal to the most expensive other ally. Choose one to turn the ally into."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Look at 3 monsters with {{COST}} equal to the most expensive other ally. Choose one to turn the ally into.",
+        "prev": ""
+      }
+    }
   }
 }

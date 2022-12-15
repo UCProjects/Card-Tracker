@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:NEED}}: You spent 80+ {{GOLD}} this game. {{KW:MAGIC}}: Turn all cards in your deck into random Undertale {{RARITY:LEGENDARY}} cards. They cost 2 less."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:NEED}}: You spent 80+ {{GOLD}} this game. {{KW:MAGIC}}: Turn all cards in your deck into random Undertale {{RARITY:LEGENDARY}} cards. They cost 2 less.",
+        "prev": ""
+      }
+    }
   }
 }

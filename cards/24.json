@@ -41,19 +41,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Give all ally {{TRIBE:FROGGIT}} (except {{CARD:24|2}}) +1/+1 wherever they are."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
-      "cost": {
-        "now": 7,
-        "prev": 6
-      },
-      "originalCost": {
-        "now": 7,
-        "prev": 6
+      "description": {
+        "now": "{{KW:MAGIC}}: Give all ally {{TRIBE:FROGGIT}} (except {{CARD:24|2}}) +1/+1 wherever they are.",
+        "prev": ""
       }
     }
   }

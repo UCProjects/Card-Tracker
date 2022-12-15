@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Whenever you cast a spell that isn't {{KW:GENERATED}}, add a copy of it to your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Whenever you cast a spell that isn't {{KW:GENERATED}}, add a copy of it to your hand.",
+        "prev": ""
+      }
+    }
   }
 }

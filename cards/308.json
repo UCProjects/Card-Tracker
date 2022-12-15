@@ -41,11 +41,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Deal 2 {{DMG}} to yourself. {{KW:SYNERGY}}: Deal 2 {{DMG}} to your opponent too."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Deal 2 {{DMG}} to yourself. {{KW:SYNERGY}}: Deal 2 {{DMG}} to your opponent too.",
+        "prev": ""
+      }
+    }
   }
 }

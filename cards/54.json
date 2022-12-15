@@ -41,11 +41,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:HASTE}}. {{KW:DUST}}: Return to your hand with -1/-1/-1 base stats. At 1 base {{ATK}} or less turn into {{CARD:550|1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:HASTE}}. {{KW:DUST}}: Return to your hand with -1/-1/-1 base stats. At 1 base {{ATK}} or less turn into {{CARD:550|1}}.",
+        "prev": ""
+      }
+    }
   }
 }

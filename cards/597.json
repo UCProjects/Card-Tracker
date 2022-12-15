@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Shuffle your hand into your deck. Add a copy of each unique {{TRIBE:AMALGAMATE|1}} in your Dustpile to your hand with -1/+1/+1."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Shuffle your hand into your deck. Add a copy of each unique {{TRIBE:AMALGAMATE|1}} in your Dustpile to your hand with -1/+1/+1.",
+        "prev": ""
+      }
+    }
   }
 }

@@ -41,11 +41,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Give +{{ATK:1}} to your other {{TRIBE:SNAIL|1}} in play."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Give +{{ATK:1}} to your other {{TRIBE:SNAIL|1}} in play.",
+        "prev": ""
+      }
+    }
   }
 }

@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:TURN_END}}: Deal {{DMG}} equals to the number of turns this card remained on the board to the opponent."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_END}}: Deal {{DMG}} equals to the number of turns this card remained on the board to the opponent.",
+        "prev": ""
+      }
+    }
   }
 }

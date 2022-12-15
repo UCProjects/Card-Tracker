@@ -25,11 +25,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Kill all enemies under {{KR}}. Give all enemy monsters -1/-1 and {{KR}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Kill all enemies under {{KR}}. Give all enemy monsters -1/-1 and {{KR}}.",
+        "prev": ""
+      }
+    }
   }
 }

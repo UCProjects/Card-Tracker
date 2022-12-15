@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:DUST}}: {{KW:SILENCE}} and kill a random enemy {{CARD:709|1}}. If there were none, summon a {{CARD:708|1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:DUST}}: {{KW:SILENCE}} and kill a random enemy {{CARD:709|1}}. If there were none, summon a {{CARD:708|1}}.",
+        "prev": ""
+      }
+    }
   }
 }

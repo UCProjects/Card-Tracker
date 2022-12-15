@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: {{KW:SWITCH}}: Give -1 {{COST}} to cards with 9 or more base {{COST}} in your deck or hand. {{KW:DELAY}}: Draw a card."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: {{KW:SWITCH}}: Give -1 {{COST}} to cards with 9 or more base {{COST}} in your deck or hand. {{KW:DELAY}}: Draw a card.",
+        "prev": ""
+      }
+    }
   }
 }

@@ -41,11 +41,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Instead of dying, burn 5 random monsters in your Dustpile to return with -1/-2. {{KW:MAGIC}}: Gain {{KW:TAUNT}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Instead of dying, burn 5 random monsters in your Dustpile to return with -1/-2. {{KW:MAGIC}}: Gain {{KW:TAUNT}}.",
+        "prev": ""
+      }
+    }
   }
 }

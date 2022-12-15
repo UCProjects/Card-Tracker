@@ -23,11 +23,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Summon a {{CARD:736|1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Summon a {{CARD:736|1}}.",
+        "prev": ""
+      }
+    }
   }
 }

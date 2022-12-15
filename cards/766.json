@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:DELAY}}: Earn {{GOLD}} equal to the base {{COST}} of the first spell you cast this turn."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:DELAY}}: Earn {{GOLD}} equal to the base {{COST}} of the first spell you cast this turn.",
+        "prev": ""
+      }
+    }
   }
 }

@@ -19,11 +19,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Look at all {{TRIBE:THRASHING_PART|2}} and add one to your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Look at all {{TRIBE:THRASHING_PART|2}} and add one to your hand.",
+        "prev": ""
+      }
+    }
   }
 }

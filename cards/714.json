@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Add a {{CARD:715|1}} to your hand and add the {{ARTIFACT:45}} artifact. If you spent 4+ {{GOLD}} on spells last turn, increase its counter by 1."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Add a {{CARD:715|1}} to your hand and add the {{ARTIFACT:45}} artifact. If you spent 4+ {{GOLD}} on spells last turn, increase its counter by 1.",
+        "prev": ""
+      }
+    }
   }
 }

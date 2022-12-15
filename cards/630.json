@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Fill both players' hands with {{CARD:631|2}}. Yours cost 1 less."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Fill both players' hands with {{CARD:631|2}}. Yours cost 1 less.",
+        "prev": ""
+      }
+    }
   }
 }

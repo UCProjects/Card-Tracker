@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:SHOCK}}: Give +2 {{HP}} to you. {{KW:SUPPORT}}: Give the attacker +2 {{HP}} and trigger the {{KW:SHOCK}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:SHOCK}}: Give +2 {{HP}} to you. {{KW:SUPPORT}}: Give the attacker +2 {{HP}} and trigger the {{KW:SHOCK}}.",
+        "prev": ""
+      }
+    }
   }
 }

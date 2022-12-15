@@ -20,11 +20,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Give an ally monster +1/+1 and draw a card."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Give an ally monster +1/+1 and draw a card.",
+        "prev": ""
+      }
+    }
   }
 }

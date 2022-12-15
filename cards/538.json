@@ -39,43 +39,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:SUPPORT}}: Kill this to give 2 random monsters in your hand +1/+1."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
-      "attack": {
-        "now": 2,
-        "prev": 3
-      },
-      "hp": {
-        "now": 2,
-        "prev": 4
-      },
-      "maxHp": {
-        "now": 2,
-        "prev": 4
-      },
-      "originalAttack": {
-        "now": 2,
-        "prev": 3
-      },
-      "originalHp": {
-        "now": 2,
-        "prev": 4
-      },
-      "supportEnabled": {
-        "now": true,
-        "prev": false
-      },
-      "cost": {
-        "now": 1,
-        "prev": 3
-      },
-      "originalCost": {
-        "now": 1,
-        "prev": 3
+      "description": {
+        "now": "{{KW:SUPPORT}}: Kill this to give 2 random monsters in your hand +1/+1.",
+        "prev": ""
       }
     }
   }

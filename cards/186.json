@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Both players shuffle their leftmost and rightmost cards in their hand into their deck and draw that many cards."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Both players shuffle their leftmost and rightmost cards in their hand into their deck and draw that many cards.",
+        "prev": ""
+      }
+    }
   }
 }

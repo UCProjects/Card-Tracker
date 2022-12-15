@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "After this attacks, replace this with a random monster. Set its base stats to 4/5."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "After this attacks, replace this with a random monster. Set its base stats to 4/5.",
+        "prev": ""
+      }
+    }
   }
 }

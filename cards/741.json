@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:NEED}}: 40 or more monsters in both Dustpiles. {{KW:MAGIC}}: Burn them to add a copy of the enemy hand to your deck (except {{RARITY:DETERMINATION}} cards)."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:NEED}}: 40 or more monsters in both Dustpiles. {{KW:MAGIC}}: Burn them to add a copy of the enemy hand to your deck (except {{RARITY:DETERMINATION}} cards).",
+        "prev": ""
+      }
+    }
   }
 }

@@ -21,11 +21,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Draw up to 3 cards and reduce their {{COST}} by 2."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Draw up to 3 cards and reduce their {{COST}} by 2.",
+        "prev": ""
+      }
+    }
   }
 }

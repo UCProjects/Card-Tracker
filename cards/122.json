@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Give +{{ATK:1}} to monsters at its right and +{{HP:1}} at its left."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Give +{{ATK:1}} to monsters at its right and +{{HP:1}} at its left.",
+        "prev": ""
+      }
+    }
   }
 }

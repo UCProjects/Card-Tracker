@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: {{KW:SWITCH}}: Gain +2 {{ATK}} or +2 {{HP}}. If this is in the center of the board, swap its stats."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: {{KW:SWITCH}}: Gain +2 {{ATK}} or +2 {{HP}}. If this is in the center of the board, swap its stats.",
+        "prev": ""
+      }
+    }
   }
 }

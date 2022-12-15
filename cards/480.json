@@ -41,11 +41,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Summon a {{CARD:312|1}} for each 3 {{TRIBE:PIECE|3}} in your dustpile, and trigger their {{KW:MAGIC}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Summon a {{CARD:312|1}} for each 3 {{TRIBE:PIECE|3}} in your dustpile, and trigger their {{KW:MAGIC}}.",
+        "prev": ""
+      }
+    }
   }
 }

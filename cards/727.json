@@ -42,11 +42,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: {{KW:SWITCH}}: Set a monster's stats to 3/3 or deal 3 {{DMG}} to it."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: {{KW:SWITCH}}: Set a monster's stats to 3/3 or deal 3 {{DMG}} to it.",
+        "prev": ""
+      }
+    }
   }
 }

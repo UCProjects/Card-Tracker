@@ -40,11 +40,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: If you have a spell from a different Soul in your hand, deal 3 {{DMG}} to a monster."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: If you have a spell from a different Soul in your hand, deal 3 {{DMG}} to a monster.",
+        "prev": ""
+      }
+    }
   }
 }

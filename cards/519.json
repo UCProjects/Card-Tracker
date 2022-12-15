@@ -41,11 +41,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Whenever an ally {{TRIBE:PLANT|1}} dies, gain +1 {{ATK}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Whenever an ally {{TRIBE:PLANT|1}} dies, gain +1 {{ATK}}.",
+        "prev": ""
+      }
+    }
   }
 }

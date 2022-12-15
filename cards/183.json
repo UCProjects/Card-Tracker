@@ -24,11 +24,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Force an enemy monster to attack another random enemy monster. If one dies, {{KW:SILENCE}} its killer."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Force an enemy monster to attack another random enemy monster. If one dies, {{KW:SILENCE}} its killer.",
+        "prev": ""
+      }
+    }
   }
 }

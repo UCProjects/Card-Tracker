@@ -21,11 +21,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Give the opponent +8 {{HP}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Give the opponent +8 {{HP}}.",
+        "prev": ""
+      }
+    }
   }
 }

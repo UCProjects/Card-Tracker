@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Deal 1 {{DMG}} to all enemies. Whenever you summon a monster costing 6 or more, trigger the {{KW:MAGIC}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Deal 1 {{DMG}} to all enemies. Whenever you summon a monster costing 6 or more, trigger the {{KW:MAGIC}}.",
+        "prev": ""
+      }
+    }
   }
 }

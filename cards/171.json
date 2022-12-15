@@ -40,11 +40,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Catch an enemy monster. {{KW:DUST}}: Release it."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Catch an enemy monster. {{KW:DUST}}: Release it.",
+        "prev": ""
+      }
+    }
   }
 }

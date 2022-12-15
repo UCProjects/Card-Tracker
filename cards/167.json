@@ -39,23 +39,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Whenever this takes {{DMG}}, give a random monster in your hand -1/+1/+1."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
-      "hp": {
-        "now": 5,
-        "prev": 6
-      },
-      "maxHp": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalHp": {
-        "now": 5,
-        "prev": 6
+      "description": {
+        "now": "Whenever this takes {{DMG}}, give a random monster in your hand -1/+1/+1.",
+        "prev": ""
       }
     }
   }

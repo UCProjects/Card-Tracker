@@ -2,11 +2,16 @@
   "artifact": {
     "id": 24,
     "name": "Torn Notebook",
-    "description": "{{KW:TURN_START}}: Deal {{DMG:1}} to a random enemy monster."
+    "description": "{{KW:TURN_START}}: Give {{KR}} and -1/-1 to the highest {{ATK}} enemy monster without {{KR}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_START}}: Give {{KR}} and -1/-1 to the highest {{ATK}} enemy monster without {{KR}}.",
+        "prev": "{{KW:TURN_START}}: Deal {{DMG:1}} to a random enemy monster."
+      }
+    }
   }
 }

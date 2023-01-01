@@ -1,0 +1,14 @@
+{
+  "artifact": {
+    "id": 56,
+    "name": "Tough Glove",
+    "description": "At the start of every 3rd turn, add a {{CARD:577|1}} to your hand. If you have 4 or less cards in hand, add 2 instead. If you have 7 cards in your hand, add it to your deck."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

@@ -2,11 +2,16 @@
   "artifact": {
     "id": 4,
     "name": "Power",
-    "description": "At the end of turns 2, 5, 8, and 11, give the next monster in your deck +1/+1."
+    "description": "At the start of every 3rd turn give a random monster in your hand +1/+1."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "At the start of every 3rd turn give a random monster in your hand +1/+1.",
+        "prev": "At the end of turns 2, 5, 8, and 11, give the next monster in your deck +1/+1."
+      }
+    }
   }
 }

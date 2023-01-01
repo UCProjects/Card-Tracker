@@ -1,0 +1,14 @@
+{
+  "artifact": {
+    "id": 58,
+    "name": "Burnt Pan",
+    "description": "{{KW:TURN_END}}: Heal 1 {{HP}} to you and 2 {{HP}} to all damaged ally monsters. If there are none, give the rightmost ally monster +1/+1."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

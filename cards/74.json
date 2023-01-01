@@ -23,15 +23,15 @@
     "ownerId": 0,
     "loop": 3,
     "program": 2,
-    "description": "{{KW:LOOP}} (3). If this has no {{KW:LOOP}}, summon a 10/10 {{CARD:48|1}} with {{KW:HASTE}} and {{KW:DODGE}} (1). {{KW:PROGRAM}} (2): No additional effect."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "{{KW:LOOP}} (3). If this has no {{KW:LOOP}}, summon a 10/10 {{CARD:48|1}} with {{KW:HASTE}} and {{KW:DODGE}} (1). {{KW:PROGRAM}} (2): No additional effect.",
-        "prev": ""
+        "now": "",
+        "prev": "{{KW:LOOP}} (3). If this has no {{KW:LOOP}}, summon a 10/10 {{CARD:48|1}} with {{KW:HASTE}} and {{KW:DODGE}} (1). {{KW:PROGRAM}} (2): No additional effect."
       }
     }
   }

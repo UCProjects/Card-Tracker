@@ -24,15 +24,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Summon a 3/3 exact copy of a non-{{RARITY:DETERMINATION}} monster. If it can't attack, give it {{KW:HASTE}}."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "Summon a 3/3 exact copy of a non-{{RARITY:DETERMINATION}} monster. If it can't attack, give it {{KW:HASTE}}.",
-        "prev": ""
+        "now": "",
+        "prev": "Summon a 3/3 exact copy of a non-{{RARITY:DETERMINATION}} monster. If it can't attack, give it {{KW:HASTE}}."
       }
     }
   }

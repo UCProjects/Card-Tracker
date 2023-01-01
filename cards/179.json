@@ -24,15 +24,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Give all ally monsters +1/+1. If you have 1 {{HP}}, give them +7/+7 instead."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "Give all ally monsters +1/+1. If you have 1 {{HP}}, give them +7/+7 instead.",
-        "prev": ""
+        "now": "",
+        "prev": "Give all ally monsters +1/+1. If you have 1 {{HP}}, give them +7/+7 instead."
       }
     }
   }

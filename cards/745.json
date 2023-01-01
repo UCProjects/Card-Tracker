@@ -39,15 +39,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:DUST}}: Summon the highest {{COST}} non-{{RARITY:DETERMINATION}} monster from both hands."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "{{KW:DUST}}: Summon the highest {{COST}} non-{{RARITY:DETERMINATION}} monster from both hands.",
-        "prev": ""
+        "now": "",
+        "prev": "{{KW:DUST}}: Summon the highest {{COST}} non-{{RARITY:DETERMINATION}} monster from both hands."
       }
     }
   }

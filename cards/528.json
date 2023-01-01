@@ -41,15 +41,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "The first time this attacks a monster each turn, it can attack again."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "The first time this attacks a monster each turn, it can attack again.",
-        "prev": ""
+        "now": "",
+        "prev": "The first time this attacks a monster each turn, it can attack again."
       }
     }
   }

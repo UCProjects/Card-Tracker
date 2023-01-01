@@ -15,7 +15,7 @@
     "charge": false,
     "taunt": false,
     "invulnerable": false,
-    "haste": true,
+    "haste": false,
     "transparency": false,
     "candy": false,
     "shockEnabled": false,
@@ -39,15 +39,19 @@
     "ownerId": 0,
     "loop": 1,
     "program": 4,
-    "description": "{{KW:HASTE}}. {{KW:LOOP}} (1). {{KW:MAGIC}}: If a copy with no {{KW:LOOP}} is in your hand, {{KW:PROGRAM}} (4): Burn it to gain +4/+4."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
+      "haste": {
+        "now": false,
+        "prev": true
+      },
       "description": {
-        "now": "{{KW:HASTE}}. {{KW:LOOP}} (1). {{KW:MAGIC}}: If a copy with no {{KW:LOOP}} is in your hand, {{KW:PROGRAM}} (4): Burn it to gain +4/+4.",
-        "prev": ""
+        "now": "",
+        "prev": "{{KW:HASTE}}. {{KW:LOOP}} (1). {{KW:MAGIC}}: If a copy with no {{KW:LOOP}} is in your hand, {{KW:PROGRAM}} (4): Burn it to gain +4/+4."
       }
     }
   }

@@ -40,15 +40,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: Burn 10 {{CARD:665|10}} in the enemy deck to deal 10 {{DMG}} to an enemy monster. Excess {{DMG}} hits all enemies."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "{{KW:MAGIC}}: Burn 10 {{CARD:665|10}} in the enemy deck to deal 10 {{DMG}} to an enemy monster. Excess {{DMG}} hits all enemies.",
-        "prev": ""
+        "now": "",
+        "prev": "{{KW:MAGIC}}: Burn 10 {{CARD:665|10}} in the enemy deck to deal 10 {{DMG}} to an enemy monster. Excess {{DMG}} hits all enemies."
       }
     }
   }

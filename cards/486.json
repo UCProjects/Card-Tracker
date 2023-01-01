@@ -26,15 +26,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Add an exact copy of a monster to your hand. If it was {{RARITY:LEGENDARY}} or {{RARITY:DETERMINATION}}, give it +2 cost."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "Add an exact copy of a monster to your hand. If it was {{RARITY:LEGENDARY}} or {{RARITY:DETERMINATION}}, give it +2 cost.",
-        "prev": ""
+        "now": "",
+        "prev": "Add an exact copy of a monster to your hand. If it was {{RARITY:LEGENDARY}} or {{RARITY:DETERMINATION}}, give it +2 cost."
       }
     }
   }

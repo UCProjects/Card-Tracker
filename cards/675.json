@@ -39,15 +39,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:NEED}}: You spent 18+ {{GOLD}} on {{RARITY:TOKEN}} cards this game. {{KW:MAGIC}}: Add the {{ARTIFACT:42}} artifact."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "{{KW:NEED}}: You spent 18+ {{GOLD}} on {{RARITY:TOKEN}} cards this game. {{KW:MAGIC}}: Add the {{ARTIFACT:42}} artifact.",
-        "prev": ""
+        "now": "",
+        "prev": "{{KW:NEED}}: You spent 18+ {{GOLD}} on {{RARITY:TOKEN}} cards this game. {{KW:MAGIC}}: Add the {{ARTIFACT:42}} artifact."
       }
     }
   }

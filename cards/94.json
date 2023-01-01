@@ -24,15 +24,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Give a monster -1/-1. {{KW:DELAY}}: If it's dead, give all ally monsters +1/+1."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "Give a monster -1/-1. {{KW:DELAY}}: If it's dead, give all ally monsters +1/+1.",
-        "prev": ""
+        "now": "",
+        "prev": "Give a monster -1/-1. {{KW:DELAY}}: If it's dead, give all ally monsters +1/+1."
       }
     }
   }

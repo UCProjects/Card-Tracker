@@ -39,15 +39,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: Choose a monster in your hand. Burn it to add 2 {{CARD:452|2}} to your hand."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "{{KW:MAGIC}}: Choose a monster in your hand. Burn it to add 2 {{CARD:452|2}} to your hand.",
-        "prev": ""
+        "now": "",
+        "prev": "{{KW:MAGIC}}: Choose a monster in your hand. Burn it to add 2 {{CARD:452|2}} to your hand."
       }
     }
   }

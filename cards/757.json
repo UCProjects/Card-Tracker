@@ -39,15 +39,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Burn up to 9 {{CARD:665|9}} in the enemy deck, Summon a {{CARD:753|1}} with {{KW:CHARGE}} for every 3 burned."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Burn up to 9 {{CARD:665|9}} in the enemy deck, Summon a {{CARD:753|1}} with {{KW:CHARGE}} for every 3 burned.",
-        "prev": ""
+        "now": "",
+        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: Burn up to 9 {{CARD:665|9}} in the enemy deck, Summon a {{CARD:753|1}} with {{KW:CHARGE}} for every 3 burned."
       }
     }
   }

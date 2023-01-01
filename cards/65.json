@@ -13,7 +13,7 @@
     "burn": 0,
     "cantAttack": false,
     "charge": false,
-    "taunt": true,
+    "taunt": false,
     "invulnerable": false,
     "haste": false,
     "transparency": false,
@@ -26,9 +26,9 @@
     "name": "Frisk",
     "image": "Frisk",
     "baseImage": "Frisk",
-    "cost": 7,
+    "cost": 10,
     "rarity": "DETERMINATION",
-    "originalCost": 7,
+    "originalCost": 10,
     "shiny": false,
     "quantity": 1,
     "extension": "BASE",
@@ -39,15 +39,27 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:NEED}}: You spent 80+ {{GOLD}} this game. {{KW:MAGIC}}: Turn all cards in your deck into random Undertale {{RARITY:LEGENDARY}} cards. They cost 2 less."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
+      "taunt": {
+        "now": false,
+        "prev": true
+      },
+      "cost": {
+        "now": 10,
+        "prev": 7
+      },
+      "originalCost": {
+        "now": 10,
+        "prev": 7
+      },
       "description": {
-        "now": "{{KW:NEED}}: You spent 80+ {{GOLD}} this game. {{KW:MAGIC}}: Turn all cards in your deck into random Undertale {{RARITY:LEGENDARY}} cards. They cost 2 less.",
-        "prev": ""
+        "now": "",
+        "prev": "{{KW:NEED}}: You spent 80+ {{GOLD}} this game. {{KW:MAGIC}}: Turn all cards in your deck into random Undertale {{RARITY:LEGENDARY}} cards. They cost 2 less."
       }
     }
   }

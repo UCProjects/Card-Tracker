@@ -25,15 +25,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Set an ally monster's {{HP}} to 1. Give it +1 {{ATK}} and {{KW:DODGE}} (1)."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "Set an ally monster's {{HP}} to 1. Give it +1 {{ATK}} and {{KW:DODGE}} (1).",
-        "prev": ""
+        "now": "",
+        "prev": "Set an ally monster's {{HP}} to 1. Give it +1 {{ATK}} and {{KW:DODGE}} (1)."
       }
     }
   }

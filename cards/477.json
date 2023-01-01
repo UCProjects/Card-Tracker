@@ -47,21 +47,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "tribes": {
-        "now": [
-          "PLANT",
-          "ARACHNID"
-        ],
-        "prev": [
-          "ARACHNID",
-          "PLANT"
-        ]
-      },
-      "description": {
-        "now": "{{KW:MAGIC}}: {{KW:SWITCH}}: Catch a {{CARD:115|1}} or a {{CARD:451|1}}. {{KW:DUST}}: Release it to your hand with -1 {{COST}}.",
-        "prev": ""
-      }
-    }
+    "changed": {}
   }
 }

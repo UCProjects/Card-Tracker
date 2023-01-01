@@ -19,15 +19,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Deal 1 {{DMG}} to you and reduce your max {{HP}} by 1. Draw a card (except {{CARD:665|1}})."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "Deal 1 {{DMG}} to you and reduce your max {{HP}} by 1. Draw a card (except {{CARD:665|1}}).",
-        "prev": ""
+        "now": "",
+        "prev": "Deal 1 {{DMG}} to you and reduce your max {{HP}} by 1. Draw a card (except {{CARD:665|1}})."
       }
     }
   }

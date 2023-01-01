@@ -24,15 +24,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Give a monster {{KW:TAUNT}}. {{KW:PARALYZE}} the one in front of it."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "Give a monster {{KW:TAUNT}}. {{KW:PARALYZE}} the one in front of it.",
-        "prev": ""
+        "now": "",
+        "prev": "Give a monster {{KW:TAUNT}}. {{KW:PARALYZE}} the one in front of it."
       }
     }
   }

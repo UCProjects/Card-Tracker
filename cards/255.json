@@ -22,16 +22,20 @@
     "playedTurn": 0,
     "ownerId": 0,
     "loop": 0,
-    "program": 0,
-    "description": "Give all {{KW:GENERATED}} monsters in your hand, board, and deck +1/+1."
+    "program": 2,
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
+      "program": {
+        "now": 2,
+        "prev": 0
+      },
       "description": {
-        "now": "Give all {{KW:GENERATED}} monsters in your hand, board, and deck +1/+1.",
-        "prev": ""
+        "now": "",
+        "prev": "Give all {{KW:GENERATED}} monsters in your hand, board, and deck +1/+1."
       }
     }
   }

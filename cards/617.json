@@ -39,15 +39,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:DUST}}: Add a {{CARD:623|1}} to your hand. If this is your only ally monster on board, give it +1 {{KW:LOOP}}."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "{{KW:DUST}}: Add a {{CARD:623|1}} to your hand. If this is your only ally monster on board, give it +1 {{KW:LOOP}}.",
-        "prev": ""
+        "now": "",
+        "prev": "{{KW:DUST}}: Add a {{CARD:623|1}} to your hand. If this is your only ally monster on board, give it +1 {{KW:LOOP}}."
       }
     }
   }

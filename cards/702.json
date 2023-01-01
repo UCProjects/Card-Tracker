@@ -24,15 +24,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Summon a 3/3 copy of the last non-{{RARITY:DETERMINATION}} ally monster that died this game."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "Summon a 3/3 copy of the last non-{{RARITY:DETERMINATION}} ally monster that died this game.",
-        "prev": ""
+        "now": "",
+        "prev": "Summon a 3/3 copy of the last non-{{RARITY:DETERMINATION}} ally monster that died this game."
       }
     }
   }

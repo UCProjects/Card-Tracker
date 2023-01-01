@@ -39,15 +39,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:HASTE}}. {{KW:TRANSPARENCY}}. Whenever this attacks and kills a monster, gain +2/+1. {{KW:TURN_END}}: Draw a monster. It copies this card's buffs."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "{{KW:HASTE}}. {{KW:TRANSPARENCY}}. Whenever this attacks and kills a monster, gain +2/+1. {{KW:TURN_END}}: Draw a monster. It copies this card's buffs.",
-        "prev": ""
+        "now": "",
+        "prev": "{{KW:HASTE}}. {{KW:TRANSPARENCY}}. Whenever this attacks and kills a monster, gain +2/+1. {{KW:TURN_END}}: Draw a monster. It copies this card's buffs."
       }
     }
   }

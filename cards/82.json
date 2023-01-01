@@ -23,15 +23,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Summon the cheapest non-{{RARITY:DETERMINATION}} monster from your deck. If it costs 6 or less {{GOLD}}, give it {{KW:HASTE}}. Else, {{KW:PARALYZE}} it."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "Summon the cheapest non-{{RARITY:DETERMINATION}} monster from your deck. If it costs 6 or less {{GOLD}}, give it {{KW:HASTE}}. Else, {{KW:PARALYZE}} it.",
-        "prev": ""
+        "now": "",
+        "prev": "Summon the cheapest non-{{RARITY:DETERMINATION}} monster from your deck. If it costs 6 or less {{GOLD}}, give it {{KW:HASTE}}. Else, {{KW:PARALYZE}} it."
       }
     }
   }

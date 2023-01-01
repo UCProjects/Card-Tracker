@@ -39,15 +39,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:NEED}}: You spent {{GOLD}} on spells last turn. {{KW:MAGIC}}: Cast the highest cost spell in your deck (max {{COST}}: 10, targets the monster in front)."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "{{KW:NEED}}: You spent {{GOLD}} on spells last turn. {{KW:MAGIC}}: Cast the highest cost spell in your deck (max {{COST}}: 10, targets the monster in front).",
-        "prev": ""
+        "now": "",
+        "prev": "{{KW:NEED}}: You spent {{GOLD}} on spells last turn. {{KW:MAGIC}}: Cast the highest cost spell in your deck (max {{COST}}: 10, targets the monster in front)."
       }
     }
   }

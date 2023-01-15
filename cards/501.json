@@ -43,22 +43,7 @@
   },
   "diffs": {
     "added": {},
-    "removed": {
-      "target": "ALLY_MONSTER"
-    },
-    "changed": {
-      "cost": {
-        "now": 6,
-        "prev": 5
-      },
-      "originalCost": {
-        "now": 6,
-        "prev": 5
-      },
-      "description": {
-        "now": "",
-        "prev": "{{KW:MAGIC}}: Add a 5/5/5 exact copy of an ally {{TRIBE:DOG|1}} to your hand."
-      }
-    }
+    "removed": {},
+    "changed": {}
   }
 }

@@ -5,9 +5,7 @@
     "description": "Whenever a monster dies (except {{TRIBE:LOST_SOUL|2}}), gain a counter. {{KW:TURN_END}}: Spend 7 counters to summon the next {{TRIBE:LOST_SOUL|1}}."
   },
   "diffs": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

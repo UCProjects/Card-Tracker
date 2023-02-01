@@ -2,11 +2,16 @@
   "artifact": {
     "id": 51,
     "name": "Elite Soldiers",
-    "description": "{{KW:TURN_END}}: If you have 3 or less cards in your deck, add 5 random non-{{RARITY:DETERMINATION}} monsters to your deck and 2 to your hand with +3/+3. Then disable this."
+    "description": "{{KW:TURN_END}}: If you have 3 or less cards in your deck, add 3 random non-{{RARITY:DETERMINATION}} monsters to your hand and 4 to your deck with -2/+2/+2 and disable this."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_END}}: If you have 3 or less cards in your deck, add 3 random non-{{RARITY:DETERMINATION}} monsters to your hand and 4 to your deck with -2/+2/+2 and disable this.",
+        "prev": "{{KW:TURN_END}}: If you have 3 or less cards in your deck, add 5 random non-{{RARITY:DETERMINATION}} monsters to your deck and 2 to your hand with +3/+3. Then disable this."
+      }
+    }
   }
 }

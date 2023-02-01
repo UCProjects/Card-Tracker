@@ -2,11 +2,16 @@
   "artifact": {
     "id": 42,
     "name": "IQ",
-    "description": "Your {{RARITY:TOKEN}} cards have -6 {{COST}} (min: 1)."
+    "description": "Your {{RARITY:TOKEN}} cards cost 1 less (min. 1)."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Your {{RARITY:TOKEN}} cards cost 1 less (min. 1).",
+        "prev": "Your {{RARITY:TOKEN}} cards have -6 {{COST}} (min: 1)."
+      }
+    }
   }
 }

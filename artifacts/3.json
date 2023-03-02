@@ -2,11 +2,16 @@
   "artifact": {
     "id": 3,
     "name": "Poke",
-    "description": "At the start of the game deal 5 {{DMG}} to your opponent and reduce their max {{HP}} by 5."
+    "description": "At the start of the game, reduce your opponent’s {{HP}} by 5."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "At the start of the game, reduce your opponent’s {{HP}} by 5.",
+        "prev": "At the start of the game deal 5 {{DMG}} to your opponent and reduce their max {{HP}} by 5."
+      }
+    }
   }
 }

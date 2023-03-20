@@ -2,11 +2,16 @@
   "artifact": {
     "id": 57,
     "name": "Ballet Shoes",
-    "description": "{{KW:TURN_END}}: Earn 1 {{GOLD}}. if it's turn 10 or later, earn 1 more."
+    "description": "{{KW:TURN_END}}: Earn 1 {{GOLD}}. If it's turn 10 or later, earn 1 more."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_END}}: Earn 1 {{GOLD}}. If it's turn 10 or later, earn 1 more.",
+        "prev": "{{KW:TURN_END}}: Earn 1 {{GOLD}}. if it's turn 10 or later, earn 1 more."
+      }
+    }
   }
 }

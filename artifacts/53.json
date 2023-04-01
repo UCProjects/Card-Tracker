@@ -2,11 +2,16 @@
   "artifact": {
     "id": 53,
     "name": "Glamburger",
-    "description": "At the start of turn 3, 6, and 9 earn 1 {{GOLD}}."
+    "description": "At the start of turns 4, 7, and 10 earn 1 {{GOLD}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "At the start of turns 4, 7, and 10 earn 1 {{GOLD}}.",
+        "prev": "At the start of turn 3, 6, and 9 earn 1 {{GOLD}}."
+      }
+    }
   }
 }

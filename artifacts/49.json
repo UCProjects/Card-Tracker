@@ -7,11 +7,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:TURN_END}}: Swap the {{ATK}} and {{HP}} of all ally monsters without {{KW:TRANSPARENCY}}.",
-        "prev": "Whenever you or your monsters get more than 1 {{HP}} healed to them, deal {{DMG}} to a random enemy monster equal to half of healed {{HP}} (rounded up)."
-      }
-    }
+    "changed": {}
   }
 }

@@ -2,11 +2,16 @@
   "artifact": {
     "id": 32,
     "name": "Seedlings",
-    "description": "When you reach 10 {{HP}}, summon a {{CARD:462|1}} (once per game)."
+    "description": "{{KW:TURN_END}}: Burn 9 non-{{RARITY:TOKEN}} monsters in your Dustpile to summon a {{CARD:451|1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_END}}: Burn 9 non-{{RARITY:TOKEN}} monsters in your Dustpile to summon a {{CARD:451|1}}.",
+        "prev": "When you reach 10 {{HP}}, summon a {{CARD:462|1}} (once per game)."
+      }
+    }
   }
 }

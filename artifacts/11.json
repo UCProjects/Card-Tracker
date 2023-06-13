@@ -2,10 +2,23 @@
   "artifact": {
     "id": 11,
     "name": "Preservation",
+    "image": "Preservation",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 5,
+    "disabled": false,
     "description": "Starts with 5 counters. Whenever you would overdraw a card, spend 1 counter to prevent this."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Preservation",
+      "cost": 300,
+      "legendary": false,
+      "unavailable": false,
+      "custom": 5,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

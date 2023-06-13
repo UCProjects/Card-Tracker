@@ -2,10 +2,23 @@
   "artifact": {
     "id": 49,
     "name": "Puppet Scarf",
+    "image": "Puppet_Scarf",
+    "cost": 1000,
+    "legendary": true,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "{{KW:TURN_END}}: Swap the {{ATK}} and {{HP}} of all ally monsters without {{KW:TRANSPARENCY}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Puppet_Scarf",
+      "cost": 1000,
+      "legendary": true,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

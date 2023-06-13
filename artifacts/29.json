@@ -2,10 +2,23 @@
   "artifact": {
     "id": 29,
     "name": "Wiggle",
+    "image": "Wiggle",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "At the start of the game, add a {{CARD:4|1}} to your hand and a {{CARD:491|1}} and {{CARD:19|1}} to your deck."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Wiggle",
+      "cost": 300,
+      "legendary": false,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

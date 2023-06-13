@@ -2,10 +2,23 @@
   "artifact": {
     "id": 17,
     "name": "Vitality",
+    "image": "Vitality",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "At the start of every 10th turn, gain +7 {{HP}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Vitality",
+      "cost": 300,
+      "legendary": false,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

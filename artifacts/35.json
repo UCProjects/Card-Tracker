@@ -2,10 +2,23 @@
   "artifact": {
     "id": 35,
     "name": "Criticals",
+    "image": "Criticals",
+    "cost": 1000,
+    "legendary": true,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "At the start of every 6 turns, give all ally monsters +1 {{ATK}} wherever they are."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Criticals",
+      "cost": 1000,
+      "legendary": true,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

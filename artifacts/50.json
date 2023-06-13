@@ -2,10 +2,23 @@
   "artifact": {
     "id": 50,
     "name": "Thorn Ring",
+    "image": "Thorn_Ring",
+    "cost": 1000,
+    "legendary": true,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "{{KW:SHOCK}}: Gain a counter. {{KW:TURN_START}}: Spend 8 counters to gain 10 {{GOLD}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Thorn_Ring",
+      "cost": 1000,
+      "legendary": true,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

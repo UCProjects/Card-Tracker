@@ -2,10 +2,23 @@
   "artifact": {
     "id": 7,
     "name": "Experience",
+    "image": "Experience",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "Increase XP reward by 50%."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Experience",
+      "cost": 300,
+      "legendary": false,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

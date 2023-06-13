@@ -2,10 +2,23 @@
   "artifact": {
     "id": 34,
     "name": "Dark Fountain",
+    "image": "Dark_Fountain",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
     "description": "Whenever you play a card you haven't played this game, gain a counter (max 20). When this reaches 20 counters, add 20 random Deltarune monsters (max {{RARITY:EPIC}}) to your deck. {{KW:TURN_START}}: If this has 20 counters, draw 2 cards and reduce their {{COST}} by 2."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Dark_Fountain",
+      "cost": 999,
+      "legendary": false,
+      "unavailable": true,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -2,10 +2,23 @@
   "artifact": {
     "id": 2,
     "name": "Draw",
+    "image": "Draw",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "At the start of the game and every 6 turns, draw a card unless your hand is full."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Draw",
+      "cost": 300,
+      "legendary": false,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

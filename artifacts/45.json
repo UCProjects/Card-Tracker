@@ -2,10 +2,23 @@
   "artifact": {
     "id": 45,
     "name": "Freedom",
+    "image": "Freedom",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
     "description": "Whenever an ally {{CARD:715|1}} is played, increase its counter by 1. When this is disabled, remove all counters from this and add a random {{TRIBE:CHAOS_WEAPON|2}} to your deck for every counter removed."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Freedom",
+      "cost": 999,
+      "legendary": false,
+      "unavailable": true,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

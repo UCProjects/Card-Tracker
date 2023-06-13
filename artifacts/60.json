@@ -2,10 +2,23 @@
   "artifact": {
     "id": 60,
     "name": "Worn Dagger",
+    "image": "Worn_Dagger",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
     "description": "Whenever a monster dies (except {{TRIBE:LOST_SOUL|2}}), gain a counter. {{KW:TURN_END}}: Spend 5 counters to summon the next {{TRIBE:LOST_SOUL|1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Worn_Dagger",
+      "cost": 999,
+      "legendary": false,
+      "unavailable": true,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

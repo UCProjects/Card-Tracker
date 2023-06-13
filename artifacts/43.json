@@ -2,10 +2,23 @@
   "artifact": {
     "id": 43,
     "name": "Ultimate Fusion",
+    "image": "Ultimate_Fusion",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 7,
+    "disabled": false,
     "description": "Starts with 7 counters. At the start of every even turn until turn 15, send the rightmost card in your hand to the top of your deck and add the next {{TRIBE:THRASHING_PART|1}} to your hand (from lowest to highest {{COST}}). Whenever you summon a {{TRIBE:THRASHING_PART|1}} (except all tribes) for the first time, spend 1 counter. {{KW:TURN_END}}: If this has 0 counters, add {{CARD:696|1}} to your deck and disable this."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Ultimate_Fusion",
+      "cost": 999,
+      "legendary": false,
+      "unavailable": true,
+      "custom": 7,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

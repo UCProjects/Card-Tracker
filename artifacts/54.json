@@ -2,10 +2,23 @@
   "artifact": {
     "id": 54,
     "name": "Generous Gifts",
+    "image": "Generous_Gifts",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "Whenever you take {{DMG}} during the enemy turn, gain counters equal to {{DMG}} taken. When this reaches 10+ counters, spend them to summon a 3/2 {{CARD:355|1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Generous_Gifts",
+      "cost": 300,
+      "legendary": false,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

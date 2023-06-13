@@ -2,10 +2,23 @@
   "artifact": {
     "id": 39,
     "name": "Reverberation",
+    "image": "Reverberation",
+    "cost": 1000,
+    "legendary": true,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "Your {{KW:TURBO}} monsters activate their {{KW:TURBO}} effects when played."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Reverberation",
+      "cost": 1000,
+      "legendary": true,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

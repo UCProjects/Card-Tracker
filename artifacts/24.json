@@ -2,10 +2,23 @@
   "artifact": {
     "id": 24,
     "name": "Torn Notebook",
+    "image": "Torn_Notebook",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
     "description": "{{KW:TURN_START}}: Give {{KR}} and -1/-1 to the highest {{ATK}} enemy monster without {{KR}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Torn_Notebook",
+      "cost": 999,
+      "legendary": false,
+      "unavailable": true,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

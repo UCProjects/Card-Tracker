@@ -2,10 +2,23 @@
   "artifact": {
     "id": 31,
     "name": "Noodles",
+    "image": "Noodles",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "At the start of the game, add {{CARD:461|1}} to your hand."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Noodles",
+      "cost": 300,
+      "legendary": false,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

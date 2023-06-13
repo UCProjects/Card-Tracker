@@ -2,10 +2,23 @@
   "artifact": {
     "id": 41,
     "name": "Seap",
+    "image": "Seap",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
     "description": "After you summon a non-{{KW:GENERATED}} monster, give it +3/+3."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Seap",
+      "cost": 999,
+      "legendary": false,
+      "unavailable": true,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

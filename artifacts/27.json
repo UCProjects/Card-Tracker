@@ -2,10 +2,23 @@
   "artifact": {
     "id": 27,
     "name": "Doom",
+    "image": "Doom",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 12,
+    "disabled": false,
     "description": "At the start of every 12th turn, {{KW:SILENCE}} and kill all monsters."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Doom",
+      "cost": 300,
+      "legendary": false,
+      "unavailable": false,
+      "custom": 12,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

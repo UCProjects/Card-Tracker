@@ -2,10 +2,23 @@
   "artifact": {
     "id": 1,
     "name": "Health",
+    "image": "Health",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "Start the game with 35/35 {{HP}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Health",
+      "cost": 300,
+      "legendary": false,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

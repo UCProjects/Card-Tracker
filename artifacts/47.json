@@ -2,10 +2,23 @@
   "artifact": {
     "id": 47,
     "name": "Endgame",
+    "image": "Endgame",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
     "description": "Ally {{TRIBE:PIECE|2}} trigger both {{KW:SWITCH}} effects regardless of position."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Endgame",
+      "cost": 999,
+      "legendary": false,
+      "unavailable": true,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -2,10 +2,23 @@
   "artifact": {
     "id": 15,
     "name": "Mines",
+    "image": "Mines",
+    "cost": 1000,
+    "legendary": true,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "Whenever you cast a spell you haven't cast this game, shuffle a {{CARD:367|1}} into enemy deck."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Mines",
+      "cost": 1000,
+      "legendary": true,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

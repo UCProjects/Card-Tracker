@@ -2,10 +2,23 @@
   "artifact": {
     "id": 38,
     "name": "Economics",
+    "image": "Economics",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
     "description": "Whenever you play a monster, lose 1 counter and spend 1 {{GOLD}} to give it +1/+2."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Economics",
+      "cost": 999,
+      "legendary": false,
+      "unavailable": true,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

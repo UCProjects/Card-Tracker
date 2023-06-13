@@ -2,10 +2,23 @@
   "artifact": {
     "id": 61,
     "name": "Will",
+    "image": "Will",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "At the start of the game and turn 4 add a {{CARD:452|1}} to your hand."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Will",
+      "cost": 300,
+      "legendary": false,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {
       "description": {

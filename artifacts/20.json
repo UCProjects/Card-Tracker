@@ -1,11 +1,26 @@
 {
   "artifact": {
     "id": 20,
+    "counter": 4,
     "name": "Hourglass",
+    "image": "Hourglass",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 4,
+    "disabled": false,
     "description": "Counter starts at 4. Whenever you spend {{GOLD}} on a {{KW:GENERATED}} card, reduce the counter by 1. When the counter reaches 0, add a {{CARD:575|1}} to your hand and set the counter to 4."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "counter": 4,
+      "image": "Hourglass",
+      "cost": 300,
+      "legendary": false,
+      "unavailable": false,
+      "custom": 4,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -2,10 +2,23 @@
   "artifact": {
     "id": 44,
     "name": "Hail",
+    "image": "Hail",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 3,
+    "disabled": false,
     "description": "Paralyzed monsters take +1 {{DMG}}. {{KW:TURN_START}}: Spend a counter to deal 1 {{DMG}} to all monsters."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Hail",
+      "cost": 999,
+      "legendary": false,
+      "unavailable": true,
+      "custom": 3,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -2,10 +2,23 @@
   "artifact": {
     "id": 42,
     "name": "IQ",
+    "image": "IQ",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
     "description": "Your {{RARITY:TOKEN}} cards cost 1 less (min. 1)."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "IQ",
+      "cost": 999,
+      "legendary": false,
+      "unavailable": true,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

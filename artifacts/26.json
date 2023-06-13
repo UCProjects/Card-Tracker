@@ -2,10 +2,23 @@
   "artifact": {
     "id": 26,
     "name": "Parachutism",
+    "image": "Parachutism",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "At the start of your 5th turn and every 3 turns after that, summon a {{CARD:359|1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Parachutism",
+      "cost": 300,
+      "legendary": false,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

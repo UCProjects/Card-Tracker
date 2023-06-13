@@ -2,10 +2,23 @@
   "artifact": {
     "id": 3,
     "name": "Poke",
+    "image": "Poke",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "At the start of the game, reduce your opponent’s {{HP}} by 5."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Poke",
+      "cost": 300,
+      "legendary": false,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -2,10 +2,23 @@
   "artifact": {
     "id": 40,
     "name": "Good Food",
+    "image": "Good_Food",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
     "description": "{{KW:SHOCK}}: Heal 1 {{HP}} to you."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "image": "Good_Food",
+      "cost": 300,
+      "legendary": false,
+      "unavailable": false,
+      "custom": 0,
+      "disabled": false
+    },
     "removed": {},
     "changed": {}
   }

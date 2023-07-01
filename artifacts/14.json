@@ -11,14 +11,7 @@
     "description": "At the start of the game reveal the first 3 cards in opponent's hand and shuffle a copy of them into your deck with -1 {{COST}}."
   },
   "diffs": {
-    "added": {
-      "image": "Copycat",
-      "cost": 300,
-      "legendary": false,
-      "unavailable": false,
-      "custom": 0,
-      "disabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

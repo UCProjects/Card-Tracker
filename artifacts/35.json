@@ -11,14 +11,7 @@
     "description": "At the start of every 6 turns, give all ally monsters +1 {{ATK}} wherever they are."
   },
   "diffs": {
-    "added": {
-      "image": "Criticals",
-      "cost": 1000,
-      "legendary": true,
-      "unavailable": false,
-      "custom": 0,
-      "disabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

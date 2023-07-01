@@ -11,14 +11,7 @@
     "description": "Whenever a non-{{RARITY:TOKEN}} monster costing more than 0 dies, gain a counter. When this reaches 4, spend them to earn 1 {{GOLD}}."
   },
   "diffs": {
-    "added": {
-      "image": "Dealmaker",
-      "cost": 1000,
-      "legendary": true,
-      "unavailable": false,
-      "custom": 0,
-      "disabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

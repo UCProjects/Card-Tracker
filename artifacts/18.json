@@ -11,14 +11,7 @@
     "description": "Whenever an ally monster attacks and kills a monster, it gains +1 {{ATK}}."
   },
   "diffs": {
-    "added": {
-      "image": "Veteran",
-      "cost": 300,
-      "legendary": false,
-      "unavailable": false,
-      "custom": 0,
-      "disabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

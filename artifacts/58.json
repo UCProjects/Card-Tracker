@@ -11,14 +11,7 @@
     "description": "{{KW:TURN_END}}: Heal 1 {{HP}} to you and 2 {{HP}} to all damaged ally monsters. If there are none, give the rightmost ally monster +1/+1."
   },
   "diffs": {
-    "added": {
-      "image": "Burnt_Pan",
-      "cost": 999,
-      "legendary": false,
-      "unavailable": true,
-      "custom": 0,
-      "disabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

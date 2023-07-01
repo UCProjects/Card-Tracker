@@ -11,14 +11,7 @@
     "description": "{{KW:TURN_START}}: Restore {{HP:3}} to a random damaged ally monster."
   },
   "diffs": {
-    "added": {
-      "image": "Sea_Tea",
-      "cost": 999,
-      "legendary": false,
-      "unavailable": true,
-      "custom": 0,
-      "disabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

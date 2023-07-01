@@ -12,15 +12,7 @@
     "description": "{{kW:TURN_START}}: Add a {{CARD:537|1}} to your hand. {{KW:TURN_END}}: Remove all {{CARD:537|2}} from your hand."
   },
   "diffs": {
-    "added": {
-      "counter": 0,
-      "image": "Genocide",
-      "cost": 9999,
-      "legendary": true,
-      "unavailable": true,
-      "custom": 0,
-      "disabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

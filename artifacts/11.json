@@ -11,14 +11,7 @@
     "description": "Starts with 5 counters. Whenever you would overdraw a card, spend 1 counter to prevent this."
   },
   "diffs": {
-    "added": {
-      "image": "Preservation",
-      "cost": 300,
-      "legendary": false,
-      "unavailable": false,
-      "custom": 5,
-      "disabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

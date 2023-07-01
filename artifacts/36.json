@@ -11,14 +11,7 @@
     "description": "At the start of the game, burn an ally {{CARD:688|1}} wherever it is. Draw a card if it's in your hand. Transform into the {{ARTIFACT:43}} artifact. Otherwise, add {{CARD:535|1}} to your hand and deck."
   },
   "diffs": {
-    "added": {
-      "image": "Evil_Plan",
-      "cost": 300,
-      "legendary": false,
-      "unavailable": false,
-      "custom": 0,
-      "disabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

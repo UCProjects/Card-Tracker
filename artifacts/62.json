@@ -1,0 +1,20 @@
+{
+  "artifact": {
+    "id": 62,
+    "name": "Underground Army",
+    "image": "Underground_Army",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "description": "{{KW:TURN_START}}: Send the most expensive non-{{KW:GENERATED}} non-{{RARITY:DETERMINATION}} monster from your dustpile to your board."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

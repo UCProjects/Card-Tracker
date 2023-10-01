@@ -1,0 +1,51 @@
+{
+  "card": {
+    "attack": 6,
+    "hp": 9,
+    "maxHp": 9,
+    "originalAttack": 6,
+    "originalHp": 9,
+    "dodge": 0,
+    "armor": false,
+    "paralyzed": 0,
+    "silence": false,
+    "kr": false,
+    "burn": 0,
+    "cantAttack": false,
+    "charge": false,
+    "taunt": true,
+    "invulnerable": false,
+    "haste": false,
+    "transparency": false,
+    "candy": false,
+    "shockEnabled": false,
+    "supportEnabled": false,
+    "id": 791,
+    "fixedId": 791,
+    "typeCard": 0,
+    "name": "Giant Toilet",
+    "image": "Giant_Toilet",
+    "baseImage": "Giant_Toilet",
+    "cost": 9,
+    "rarity": "EPIC",
+    "originalCost": 9,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "loop": 0,
+    "program": 0,
+    "description": ""
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

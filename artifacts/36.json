@@ -13,11 +13,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "The first time your hand is empty after playing a card, add all {{TRIBE:THRASHING_PART|2}} to your hand and disable this. If you have {{CARD:688|1}} at the start of the game, burn it wherever it is, draw a card if it's in hand, and transform into {{ARTIFACT:43}}.",
-        "prev": "At the start of the game, burn an ally {{CARD:688|1}} wherever it is. Draw a card if it's in your hand. Transform into the {{ARTIFACT:43}} artifact. Otherwise, add {{CARD:535|1}} to your hand and deck."
-      }
-    }
+    "changed": {}
   }
 }

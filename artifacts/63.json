@@ -1,0 +1,20 @@
+{
+  "artifact": {
+    "id": 63,
+    "name": "GIGA Batteries",
+    "image": "GIGA_Batteries",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "description": "{{KW:TURN_START}}: If there's no ally {{CARD:794|1}}, gain a counter to summon one and add {{CARD:795|1}} to your hand, or two if this has a counter. At 2 counters disable this artifact."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

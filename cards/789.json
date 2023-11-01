@@ -6,9 +6,9 @@
     "name": "Chaos Bomb",
     "image": "Chaos_Bomb",
     "baseImage": "Chaos_Bomb",
-    "cost": 5,
+    "cost": 0,
     "rarity": "TOKEN",
-    "originalCost": 5,
+    "originalCost": 0,
     "shiny": false,
     "quantity": 1,
     "extension": "DELTARUNE",
@@ -24,6 +24,15 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 0,
+        "prev": 5
+      },
+      "originalCost": {
+        "now": 0,
+        "prev": 5
+      }
+    }
   }
 }

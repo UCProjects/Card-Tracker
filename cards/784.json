@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:TRANSPARENCY}}. {{KW:MAGIC}}: Cast all non-{{RARITY:TOKEN}} spells (max. 10 {{COST}}) you've cast this game on random targets. Can only cast the same spell once."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TRANSPARENCY}}. {{KW:MAGIC}}: Cast all non-{{RARITY:TOKEN}} spells (max. 10 {{COST}}) you've cast this game on random targets. Can only cast the same spell once.",
+        "prev": ""
+      }
+    }
   }
 }

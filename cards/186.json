@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 1,
     "program": 0,
-    "description": ""
+    "description": "{{KW:LOOP}} (1). {{KW:TAUNT}}. {{KW:MAGIC}}: Shuffle the copy into your deck with +1/+1."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:LOOP}} (1). {{KW:TAUNT}}. {{KW:MAGIC}}: Shuffle the copy into your deck with +1/+1.",
+        "prev": ""
+      }
+    }
   }
 }

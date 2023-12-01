@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:NEED}}: You've cast 4 different spells (min. 1 {{GOLD}}) this game. {{KW:MAGIC}}: Cast the most expensive spell in your deck on the monster in front (max. 10 {{COST}})."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:NEED}}: You've cast 4 different spells (min. 1 {{GOLD}}) this game. {{KW:MAGIC}}: Cast the most expensive spell in your deck on the monster in front (max. 10 {{COST}}).",
+        "prev": ""
+      }
+    }
   }
 }

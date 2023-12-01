@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:SHOCK}}: Fill your board with {{CARD:359|2}}. This takes 2 {{DMG}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:SHOCK}}: Fill your board with {{CARD:359|2}}. This takes 2 {{DMG}}.",
+        "prev": ""
+      }
+    }
   }
 }

@@ -40,11 +40,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 2,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Catch a copy of a non-{{RARITY:DETERMINATION}} ally monster. {{KW:DUST}}: Release a 1/1/1 copy of it to your hand. {{KW:PROGRAM}} (2): Gain {{KW:HASTE}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Catch a copy of a non-{{RARITY:DETERMINATION}} ally monster. {{KW:DUST}}: Release a 1/1/1 copy of it to your hand. {{KW:PROGRAM}} (2): Gain {{KW:HASTE}}.",
+        "prev": ""
+      }
+    }
   }
 }

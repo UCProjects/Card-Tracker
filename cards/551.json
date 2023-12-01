@@ -24,11 +24,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Kill a monster. Kill all paralyzed enemy monsters."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Kill a monster. Kill all paralyzed enemy monsters.",
+        "prev": ""
+      }
+    }
   }
 }

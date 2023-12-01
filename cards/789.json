@@ -19,11 +19,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Cast {{CARD:449|1}}, {{CARD:445|1}}, {{CARD:448|1}}, and {{CARD:446|1}}!"
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Cast {{CARD:449|1}}, {{CARD:445|1}}, {{CARD:448|1}}, and {{CARD:446|1}}!",
+        "prev": ""
+      }
+    }
   }
 }

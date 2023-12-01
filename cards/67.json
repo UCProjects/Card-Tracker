@@ -24,11 +24,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Look at 3 non-{{KW:GENERATED}} monsters in your Dustpile. Choose one to burn and add a copy of it to your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Look at 3 non-{{KW:GENERATED}} monsters in your Dustpile. Choose one to burn and add a copy of it to your hand.",
+        "prev": ""
+      }
+    }
   }
 }

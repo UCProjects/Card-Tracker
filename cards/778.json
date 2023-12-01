@@ -41,11 +41,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:CHARGE}}. Running over your opponents with the power of luck!"
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:CHARGE}}. Running over your opponents with the power of luck!",
+        "prev": ""
+      }
+    }
   }
 }

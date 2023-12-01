@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Burn up to 9 monsters in your Dustpile. Draw a card for each 3 burned."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Burn up to 9 monsters in your Dustpile. Draw a card for each 3 burned.",
+        "prev": ""
+      }
+    }
   }
 }

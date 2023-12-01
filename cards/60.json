@@ -26,9 +26,9 @@
     "name": "Papyrus",
     "image": "Papyrus",
     "baseImage": "Papyrus",
-    "cost": 11,
+    "cost": 12,
     "rarity": "LEGENDARY",
-    "originalCost": 11,
+    "originalCost": 12,
     "shiny": false,
     "quantity": 1,
     "extension": "BASE",
@@ -39,11 +39,24 @@
     "ownerId": 0,
     "loop": 0,
     "program": 2,
-    "description": ""
+    "description": "{{KW:CHARGE}}. Whenever this attacks and kills a monster, it can attack another monster. {{KW:MAGIC}}: {{KW:PROGRAM}} (2): Gain {{KW:ARMOR}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 12,
+        "prev": 11
+      },
+      "originalCost": {
+        "now": 12,
+        "prev": 11
+      },
+      "description": {
+        "now": "{{KW:CHARGE}}. Whenever this attacks and kills a monster, it can attack another monster. {{KW:MAGIC}}: {{KW:PROGRAM}} (2): Gain {{KW:ARMOR}}.",
+        "prev": ""
+      }
+    }
   }
 }

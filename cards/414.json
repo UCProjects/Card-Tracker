@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 2,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Give all enemy monsters {{KR}}. {{KW:PROGRAM}} (2): Give them -1/-1."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Give all enemy monsters {{KR}}. {{KW:PROGRAM}} (2): Give them -1/-1.",
+        "prev": ""
+      }
+    }
   }
 }

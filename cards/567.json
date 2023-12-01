@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Whenever you cast a spell costing 1 or more, return to your hand with +1/+1 (keep buffs)."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Whenever you cast a spell costing 1 or more, return to your hand with +1/+1 (keep buffs).",
+        "prev": ""
+      }
+    }
   }
 }

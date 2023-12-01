@@ -23,11 +23,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "Give all ally monsters with 3 or less {{HP}} +2 {{HP}}. {{KW:DELAY}}: Give all ally monsters with 3 or less {{ATK}} +2 {{ATK}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Give all ally monsters with 3 or less {{HP}} +2 {{HP}}. {{KW:DELAY}}: Give all ally monsters with 3 or less {{ATK}} +2 {{ATK}}.",
+        "prev": ""
+      }
+    }
   }
 }

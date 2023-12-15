@@ -22,15 +22,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "An Ally Monster Gains {{KW:DODGE}} (1) And Attacks The Highest {{ATK}} Enemy Monster."
+    "description": "An Ally Monster Gains {{KW:DODGE}} (1), +3 {{ATK}} And Attacks The Highest {{ATK}} Enemy Monster."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "An Ally Monster Gains {{KW:DODGE}} (1) And Attacks The Highest {{ATK}} Enemy Monster.",
-        "prev": ""
+        "now": "An Ally Monster Gains {{KW:DODGE}} (1), +3 {{ATK}} And Attacks The Highest {{ATK}} Enemy Monster.",
+        "prev": "An Ally Monster Gains {{KW:DODGE}} (1) And Attacks The Highest {{ATK}} Enemy Monster."
       }
     }
   }

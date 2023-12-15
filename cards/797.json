@@ -22,15 +22,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "An Ally Monster Attacks A Random Enemy Monster. Excess {{DMG}} Is Dealt To The Enemy."
+    "description": "An Ally Monster Attacks A Random Enemy Monster. Excess {{DMG}} Is Dealt To The Enemy (Max. 7)."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "An Ally Monster Attacks A Random Enemy Monster. Excess {{DMG}} Is Dealt To The Enemy.",
-        "prev": ""
+        "now": "An Ally Monster Attacks A Random Enemy Monster. Excess {{DMG}} Is Dealt To The Enemy (Max. 7).",
+        "prev": "An Ally Monster Attacks A Random Enemy Monster. Excess {{DMG}} Is Dealt To The Enemy."
       }
     }
   }

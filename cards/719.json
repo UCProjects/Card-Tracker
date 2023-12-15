@@ -19,11 +19,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Choose a {{TRIBE:BARGAIN|1}} to cast. Add a counter to {{ARTIFACT:46}}."
+    "description": "Choose a {{TRIBE:BARGAIN}} to cast. Add a counter to {{ARTIFACT:46}}. Accept the deal or you will DIE."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Choose a {{TRIBE:BARGAIN}} to cast. Add a counter to {{ARTIFACT:46}}. Accept the deal or you will DIE.",
+        "prev": "Choose a {{TRIBE:BARGAIN|1}} to cast. Add a counter to {{ARTIFACT:46}}."
+      }
+    }
   }
 }

@@ -39,15 +39,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:TAUNT}}. {{KW:NEED}}: You played 10+ unique {{RARITY:TOKEN}} cards. {{KW:MAGIC}}: Turn all cards in your hand and deck into {{TRIBE:GIGA_ATTACK|2}} and equip {{ARTIFACT:63}}."
+    "description": "{{KW:NEED}}: You played 10+ unique {{RARITY:TOKEN}} cards this game. {{KW:MAGIC}}: Burn your hand and deck to add {{CARD:795|1}} to your hand. Equip {{ARTIFACT:63}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "{{KW:TAUNT}}. {{KW:NEED}}: You played 10+ unique {{RARITY:TOKEN}} cards. {{KW:MAGIC}}: Turn all cards in your hand and deck into {{TRIBE:GIGA_ATTACK|2}} and equip {{ARTIFACT:63}}.",
-        "prev": ""
+        "now": "{{KW:NEED}}: You played 10+ unique {{RARITY:TOKEN}} cards this game. {{KW:MAGIC}}: Burn your hand and deck to add {{CARD:795|1}} to your hand. Equip {{ARTIFACT:63}}.",
+        "prev": "{{KW:TAUNT}}. {{KW:NEED}}: You played 10+ unique {{RARITY:TOKEN}} cards. {{KW:MAGIC}}: Turn all cards in your hand and deck into {{TRIBE:GIGA_ATTACK|2}} and equip {{ARTIFACT:63}}."
       }
     }
   }

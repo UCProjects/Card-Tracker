@@ -39,13 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Deal {{DMG}} to the lowest {{HP}} player equal to the number of monsters in the smallest dustpile."
   },
   "diffs": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Deal {{DMG}} to the lowest {{HP}} player equal to the number of monsters in the smallest dustpile.",
+        "prev": ""
+      }
+    }
   }
 }

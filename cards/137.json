@@ -39,27 +39,15 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "After this survives {{DMG}} during your turn, summon a 0-{{COST}} {{CARD:137|1}}."
+    "description": "{{KW:ARMOR}}. After this survives {{DMG}} during your turn, summon a {{CARD:137|1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
-      "armor": {
-        "now": true,
-        "prev": false
-      },
-      "cost": {
-        "now": 4,
-        "prev": 3
-      },
-      "originalCost": {
-        "now": 4,
-        "prev": 3
-      },
       "description": {
-        "now": "After this survives {{DMG}} during your turn, summon a 0-{{COST}} {{CARD:137|1}}.",
-        "prev": ""
+        "now": "{{KW:ARMOR}}. After this survives {{DMG}} during your turn, summon a {{CARD:137|1}}.",
+        "prev": "After this survives {{DMG}} during your turn, summon a 0-{{COST}} {{CARD:137|1}}."
       }
     }
   }

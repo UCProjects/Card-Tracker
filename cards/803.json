@@ -41,13 +41,16 @@
     "ownerId": 0,
     "loop": 1,
     "program": 0,
-    "description": ""
+    "description": "{{KW:LOOP}} (1). {{KW:DELAY}}: Give the copy this card's stat buffs."
   },
   "diffs": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:LOOP}} (1). {{KW:DELAY}}: Give the copy this card's stat buffs.",
+        "prev": ""
+      }
+    }
   }
 }

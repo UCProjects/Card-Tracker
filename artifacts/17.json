@@ -6,13 +6,18 @@
     "cost": 300,
     "legendary": false,
     "unavailable": false,
-    "custom": 0,
+    "custom": 10,
     "disabled": false,
     "description": "At the start of every 10th turn, gain +7 {{HP}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "custom": {
+        "now": 10,
+        "prev": 0
+      }
+    }
   }
 }

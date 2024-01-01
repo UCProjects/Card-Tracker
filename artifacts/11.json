@@ -6,13 +6,22 @@
     "cost": 300,
     "legendary": false,
     "unavailable": false,
-    "custom": 5,
+    "custom": 7,
     "disabled": false,
-    "description": "Starts with 5 counters. Whenever you would overdraw a card, spend 1 counter to prevent this."
+    "description": "Starts with 7 counters. Whenever you would overdraw a card, spend 1 counter to prevent this."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "custom": {
+        "now": 7,
+        "prev": 5
+      },
+      "description": {
+        "now": "Starts with 7 counters. Whenever you would overdraw a card, spend 1 counter to prevent this.",
+        "prev": "Starts with 5 counters. Whenever you would overdraw a card, spend 1 counter to prevent this."
+      }
+    }
   }
 }

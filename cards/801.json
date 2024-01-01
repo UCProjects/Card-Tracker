@@ -26,9 +26,9 @@
     "name": "The Barrier",
     "image": "The_Barrier",
     "baseImage": "The_Barrier",
-    "cost": 25,
+    "cost": 40,
     "rarity": "DETERMINATION",
-    "originalCost": 25,
+    "originalCost": 40,
     "shiny": false,
     "quantity": 1,
     "extension": "BASE",
@@ -45,9 +45,13 @@
     "added": {},
     "removed": {},
     "changed": {
-      "description": {
-        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Deal {{DMG}} to the lowest {{HP}} player equal to the number of monsters in the smallest dustpile.",
-        "prev": ""
+      "cost": {
+        "now": 40,
+        "prev": 25
+      },
+      "originalCost": {
+        "now": 40,
+        "prev": 25
       }
     }
   }

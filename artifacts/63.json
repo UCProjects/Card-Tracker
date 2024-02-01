@@ -8,11 +8,16 @@
     "unavailable": true,
     "custom": 0,
     "disabled": false,
-    "description": "{{KW:TURN_START}}: If there's no ally {{CARD:794|1}}, gain a counter to summon one and add {{CARD:795|1}} to your hand, or two if this has a counter. At 2 counters disable this artifact."
+    "description": "You are immune to {{KW:FATIGUE}}. {{KW:TURN_START}}: If there's no ally {{CARD:794|1}}, gain a counter to summon one and add {{CARD:795|1}} to your hand, or two if this has a counter. At 2 counters disable this artifact."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "You are immune to {{KW:FATIGUE}}. {{KW:TURN_START}}: If there's no ally {{CARD:794|1}}, gain a counter to summon one and add {{CARD:795|1}} to your hand, or two if this has a counter. At 2 counters disable this artifact.",
+        "prev": "{{KW:TURN_START}}: If there's no ally {{CARD:794|1}}, gain a counter to summon one and add {{CARD:795|1}} to your hand, or two if this has a counter. At 2 counters disable this artifact."
+      }
+    }
   }
 }

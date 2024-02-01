@@ -1,10 +1,10 @@
 {
   "card": {
-    "attack": 9,
-    "hp": 9,
-    "maxHp": 9,
-    "originalAttack": 9,
-    "originalHp": 9,
+    "attack": 13,
+    "hp": 13,
+    "maxHp": 13,
+    "originalAttack": 13,
+    "originalHp": 13,
     "dodge": 0,
     "armor": false,
     "paralyzed": 0,
@@ -26,9 +26,9 @@
     "name": "DT Extractor",
     "image": "DT_Extractor",
     "baseImage": "DT_Extractor",
-    "cost": 9,
+    "cost": 13,
     "rarity": "LEGENDARY",
-    "originalCost": 9,
+    "originalCost": 13,
     "shiny": false,
     "quantity": 1,
     "extension": "BASE",
@@ -39,11 +39,44 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: Shuffle your hand into your deck. Add a copy of each unique {{TRIBE:AMALGAMATE|1}} in your Dustpile to your hand with -1/+1/+1."
+    "description": "{{KW:MAGIC}}: Swap your deck and Dustpile. If your Dustpile had more cards, take {{DMG}} and lose max {{HP}} equal to the difference."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 13,
+        "prev": 9
+      },
+      "hp": {
+        "now": 13,
+        "prev": 9
+      },
+      "maxHp": {
+        "now": 13,
+        "prev": 9
+      },
+      "originalAttack": {
+        "now": 13,
+        "prev": 9
+      },
+      "originalHp": {
+        "now": 13,
+        "prev": 9
+      },
+      "cost": {
+        "now": 13,
+        "prev": 9
+      },
+      "originalCost": {
+        "now": 13,
+        "prev": 9
+      },
+      "description": {
+        "now": "{{KW:MAGIC}}: Swap your deck and Dustpile. If your Dustpile had more cards, take {{DMG}} and lose max {{HP}} equal to the difference.",
+        "prev": "{{KW:MAGIC}}: Shuffle your hand into your deck. Add a copy of each unique {{TRIBE:AMALGAMATE|1}} in your Dustpile to your hand with -1/+1/+1."
+      }
+    }
   }
 }

@@ -29,7 +29,7 @@
     "cost": 7,
     "rarity": "COMMON",
     "originalCost": 7,
-    "target": "MONSTER",
+    "target": "ALLY",
     "shiny": false,
     "quantity": 1,
     "extension": "BASE",
@@ -40,11 +40,20 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: Heal 7 {{HP}} to a damaged monster. Deal excess healing as {{DMG}} to the monster in front of this."
+    "description": "{{KW:MAGIC}}: Heal 7 {{HP}} to an ally monster. Excess healing is dealt as {{DMG}} to the monster in front of this."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "target": {
+        "now": "ALLY",
+        "prev": "MONSTER"
+      },
+      "description": {
+        "now": "{{KW:MAGIC}}: Heal 7 {{HP}} to an ally monster. Excess healing is dealt as {{DMG}} to the monster in front of this.",
+        "prev": "{{KW:MAGIC}}: Heal 7 {{HP}} to a damaged monster. Deal excess healing as {{DMG}} to the monster in front of this."
+      }
+    }
   }
 }

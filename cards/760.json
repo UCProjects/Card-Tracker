@@ -26,9 +26,9 @@
     "name": "Butler Ralsei",
     "image": "Butler_Ralsei",
     "baseImage": "Butler_Ralsei",
-    "cost": 5,
+    "cost": 4,
     "rarity": "LEGENDARY",
-    "originalCost": 5,
+    "originalCost": 4,
     "shiny": false,
     "quantity": 1,
     "extension": "DELTARUNE",
@@ -38,12 +38,29 @@
     "playedTurn": 0,
     "ownerId": 0,
     "loop": 0,
-    "program": 0,
-    "description": "{{KW:SHOCK}}: Give +2 {{HP}} to you. {{KW:SUPPORT}}: Give the attacker +2 {{HP}} and trigger the {{KW:SHOCK}}."
+    "program": 1,
+    "description": "{{KW:SUPPORT}}: {{KW:PROGRAM}} (1): Give the attacker +2 {{HP}} and trigger the {{KW:SHOCK}}. {{KW:SHOCK}}: Give +2 {{HP}} to you."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 4,
+        "prev": 5
+      },
+      "originalCost": {
+        "now": 4,
+        "prev": 5
+      },
+      "program": {
+        "now": 1,
+        "prev": 0
+      },
+      "description": {
+        "now": "{{KW:SUPPORT}}: {{KW:PROGRAM}} (1): Give the attacker +2 {{HP}} and trigger the {{KW:SHOCK}}. {{KW:SHOCK}}: Give +2 {{HP}} to you.",
+        "prev": "{{KW:SHOCK}}: Give +2 {{HP}} to you. {{KW:SUPPORT}}: Give the attacker +2 {{HP}} and trigger the {{KW:SHOCK}}."
+      }
+    }
   }
 }

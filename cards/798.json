@@ -9,7 +9,7 @@
     "cost": 0,
     "rarity": "TOKEN",
     "originalCost": 0,
-    "target": "ALLY_MONSTER",
+    "target": "ENEMY_MONSTER",
     "shiny": false,
     "quantity": 1,
     "extension": "DELTARUNE",
@@ -22,11 +22,20 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "An Ally Monster Steals 3 {{HP}} From All Enemy Monsters."
+    "description": "Kill An Enemy Monster."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "target": {
+        "now": "ENEMY_MONSTER",
+        "prev": "ALLY_MONSTER"
+      },
+      "description": {
+        "now": "Kill An Enemy Monster.",
+        "prev": "An Ally Monster Steals 3 {{HP}} From All Enemy Monsters."
+      }
+    }
   }
 }

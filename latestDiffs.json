@@ -165,12 +165,12 @@
     "changed": {
       "tribes": {
         "now": [
-          "AMALGAMATE",
-          "DOG"
-        ],
-        "prev": [
           "DOG",
           "AMALGAMATE"
+        ],
+        "prev": [
+          "AMALGAMATE",
+          "DOG"
         ]
       }
     }
@@ -298,7 +298,16 @@
   "58": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 6,
+        "prev": 7
+      },
+      "originalCost": {
+        "now": 6,
+        "prev": 7
+      }
+    }
   },
   "59": {
     "added": {},
@@ -393,7 +402,16 @@
   "77": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 0,
+        "prev": 1
+      },
+      "originalCost": {
+        "now": 0,
+        "prev": 1
+      }
+    }
   },
   "78": {
     "added": {},
@@ -478,7 +496,12 @@
   "94": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Give all ally monsters with 4 or less {{HP}} +2 {{HP}}. {{KW:DELAY}}: Give all ally monsters with 4 or less {{ATK}} +2 {{ATK}}.",
+        "prev": "Give all ally monsters with 3 or less {{HP}} +2 {{HP}}. {{KW:DELAY}}: Give all ally monsters with 3 or less {{ATK}} +2 {{ATK}}."
+      }
+    }
   },
   "95": {
     "added": {},
@@ -563,12 +586,7 @@
   "111": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "Whenever this attacks a monster, {{KW:SILENCE}} it. {{KW:MAGIC}}: If you have equal or less monsters than the opponent, gain {{KW:HASTE}}.",
-        "prev": "Whenever this attacks a monster, silence it. {{KW:MAGIC}}: If you have equal or less monsters than the opponent, gain {{KW:HASTE}}."
-      }
-    }
+    "changed": {}
   },
   "112": {
     "added": {},
@@ -813,7 +831,12 @@
   "165": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:NEED}}: A non-{{RARITY:TOKEN}} spell of another SOUL in your hand. {{KW:MAGIC}}: Summon a {{CARD:175|1}}.",
+        "prev": "{{KW:TURN_END}}: If you have a non-{{RARITY:TOKEN}} spell from another soul in your hand, summon a {{CARD:175|1}}."
+      }
+    }
   },
   "166": {
     "added": {},
@@ -966,9 +989,28 @@
     "changed": {}
   },
   "198": {
-    "added": {},
+    "added": {
+      "target": "MONSTER"
+    },
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 4,
+        "prev": 3
+      },
+      "maxHp": {
+        "now": 4,
+        "prev": 3
+      },
+      "originalHp": {
+        "now": 4,
+        "prev": 3
+      },
+      "description": {
+        "now": "{{KW:MAGIC}}: Turn a monster into a random other monster of the same {{COST}}.",
+        "prev": "{{KW:MAGIC}}: Look at 3 monsters with {{COST}} equal to the most expensive other ally. Choose one to turn the ally into."
+      }
+    }
   },
   "199": {
     "added": {},
@@ -1378,7 +1420,20 @@
   "299": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 3,
+        "prev": 4
+      },
+      "maxHp": {
+        "now": 3,
+        "prev": 4
+      },
+      "originalHp": {
+        "now": 3,
+        "prev": 4
+      }
+    }
   },
   "300": {
     "added": {},
@@ -1513,7 +1568,16 @@
   "358": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 12,
+        "prev": 14
+      },
+      "originalCost": {
+        "now": 12,
+        "prev": 14
+      }
+    }
   },
   "359": {
     "added": {},
@@ -1668,12 +1732,7 @@
   "393": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:MAGIC}}: Draw 2 monsters. Give them +1/+1/+1.",
-        "prev": "{{KW:MAGIC}}: Draw 2 cards. Give drawn monsters +1/+1/+1."
-      }
-    }
+    "changed": {}
   },
   "394": {
     "added": {},
@@ -1688,7 +1747,20 @@
   "396": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 5,
+        "prev": 6
+      },
+      "maxHp": {
+        "now": 5,
+        "prev": 6
+      },
+      "originalHp": {
+        "now": 5,
+        "prev": 6
+      }
+    }
   },
   "397": {
     "added": {},
@@ -1803,12 +1875,7 @@
   "419": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:MAGIC}}: {{KW:SWITCH}}: {{KW:SILENCE}} all enemy monsters or kill all enemy monsters with 2 {{HP}} or less.",
-        "prev": "{{KW:MAGIC}}: {{KW:SWITCH}}: Silence all enemy monsters or kill all enemy monsters with 2 {{HP}} or less."
-      }
-    }
+    "changed": {}
   },
   "420": {
     "added": {},
@@ -1898,7 +1965,16 @@
   "437": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "target": {
+        "now": "ALLY",
+        "prev": "MONSTER"
+      },
+      "description": {
+        "now": "{{KW:MAGIC}}: Heal 7 {{HP}} to an ally monster. Excess healing is dealt as {{DMG}} to the monster in front of this.",
+        "prev": "{{KW:MAGIC}}: Heal 7 {{HP}} to a damaged monster. Deal excess healing as {{DMG}} to the monster in front of this."
+      }
+    }
   },
   "438": {
     "added": {},
@@ -1913,7 +1989,16 @@
   "440": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 4,
+        "prev": 3
+      },
+      "originalAttack": {
+        "now": 4,
+        "prev": 3
+      }
+    }
   },
   "441": {
     "added": {},
@@ -1988,7 +2073,16 @@
   "455": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 8,
+        "prev": 9
+      },
+      "originalCost": {
+        "now": 8,
+        "prev": 9
+      }
+    }
   },
   "456": {
     "added": {},
@@ -2101,12 +2195,12 @@
     "changed": {
       "tribes": {
         "now": [
-          "PLANT",
-          "ARACHNID"
-        ],
-        "prev": [
           "ARACHNID",
           "PLANT"
+        ],
+        "prev": [
+          "PLANT",
+          "ARACHNID"
         ]
       }
     }
@@ -2479,7 +2573,16 @@
   "551": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 7,
+        "prev": 6
+      },
+      "originalCost": {
+        "now": 7,
+        "prev": 6
+      }
+    }
   },
   "552": {
     "added": {},
@@ -2709,7 +2812,40 @@
   "597": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 13,
+        "prev": 9
+      },
+      "hp": {
+        "now": 13,
+        "prev": 9
+      },
+      "maxHp": {
+        "now": 13,
+        "prev": 9
+      },
+      "originalAttack": {
+        "now": 13,
+        "prev": 9
+      },
+      "originalHp": {
+        "now": 13,
+        "prev": 9
+      },
+      "cost": {
+        "now": 13,
+        "prev": 9
+      },
+      "originalCost": {
+        "now": 13,
+        "prev": 9
+      },
+      "description": {
+        "now": "{{KW:MAGIC}}: Swap your deck and Dustpile. If your Dustpile had more cards, take {{DMG}} and lose max {{HP}} equal to the difference.",
+        "prev": "{{KW:MAGIC}}: Shuffle your hand into your deck. Add a copy of each unique {{TRIBE:AMALGAMATE|1}} in your Dustpile to your hand with -1/+1/+1."
+      }
+    }
   },
   "598": {
     "added": {},
@@ -2759,12 +2895,7 @@
   "607": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:MAGIC}}: {{KW:SWITCH}}: Give all monsters with 9 or more {{COST}} in your hand or deck -1 {{COST}}. {{KW:DELAY}}: Draw a card.",
-        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: {{KW:SWITCH}}: Give -1 {{COST}} to cards with 9 or more base {{COST}} in your deck or hand. {{KW:DELAY}}: Draw a card."
-      }
-    }
+    "changed": {}
   },
   "608": {
     "added": {},
@@ -3304,12 +3435,7 @@
   "715": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "Give all ally monsters +1/+2. Give all monsters in your hand +1/+1.",
-        "prev": "Give all ally monsters +2/+2. Give all monsters in your hand +1/+1."
-      }
-    }
+    "changed": {}
   },
   "716": {
     "added": {},
@@ -3534,7 +3660,24 @@
   "760": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 4,
+        "prev": 5
+      },
+      "originalCost": {
+        "now": 4,
+        "prev": 5
+      },
+      "program": {
+        "now": 1,
+        "prev": 0
+      },
+      "description": {
+        "now": "{{KW:SUPPORT}}: {{KW:PROGRAM}} (1): Give the attacker +2 {{HP}} and trigger the {{KW:SHOCK}}. {{KW:SHOCK}}: Give +2 {{HP}} to you.",
+        "prev": "{{KW:SHOCK}}: Give +2 {{HP}} to you. {{KW:SUPPORT}}: Give the attacker +2 {{HP}} and trigger the {{KW:SHOCK}}."
+      }
+    }
   },
   "761": {
     "added": {},
@@ -3579,12 +3722,7 @@
   "769": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:HASTE}}. {{KW:MAGIC}}: {{KW:SILENCE}} a monster, then give it -2/-1.",
-        "prev": "{{KW:HASTE}}. {{KW:MAGIC}}: {{KW:SILENCE}} a monster, then give it -2/-2."
-      }
-    }
+    "changed": {}
   },
   "770": {
     "added": {},
@@ -3639,7 +3777,28 @@
   "780": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 6,
+        "prev": 7
+      },
+      "maxHp": {
+        "now": 6,
+        "prev": 7
+      },
+      "originalHp": {
+        "now": 6,
+        "prev": 7
+      },
+      "cost": {
+        "now": 3,
+        "prev": 4
+      },
+      "originalCost": {
+        "now": 3,
+        "prev": 4
+      }
+    }
   },
   "781": {
     "added": {},
@@ -3659,7 +3818,44 @@
   "784": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 9,
+        "prev": 3
+      },
+      "hp": {
+        "now": 9,
+        "prev": 3
+      },
+      "maxHp": {
+        "now": 9,
+        "prev": 3
+      },
+      "originalAttack": {
+        "now": 9,
+        "prev": 3
+      },
+      "originalHp": {
+        "now": 9,
+        "prev": 3
+      },
+      "transparency": {
+        "now": false,
+        "prev": true
+      },
+      "cost": {
+        "now": 9,
+        "prev": 11
+      },
+      "originalCost": {
+        "now": 9,
+        "prev": 11
+      },
+      "description": {
+        "now": "{{KW:MAGIC}}: Shuffle your hand into your deck. Add every unique {{TRIBE:AMALGAMATE|1}} from your Dustpile to your hand and give them -1/+1/+1.",
+        "prev": "{{KW:TRANSPARENCY}}. {{KW:MAGIC}}: Cast all non-{{RARITY:TOKEN}} spells (max. 10 {{COST}}) you've cast this game on random targets. Can only cast the same spell once."
+      }
+    }
   },
   "785": {
     "added": {},
@@ -3694,7 +3890,44 @@
   "791": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 9,
+        "prev": 1
+      },
+      "hp": {
+        "now": 9,
+        "prev": 1
+      },
+      "maxHp": {
+        "now": 9,
+        "prev": 1
+      },
+      "originalAttack": {
+        "now": 9,
+        "prev": 1
+      },
+      "originalHp": {
+        "now": 9,
+        "prev": 1
+      },
+      "taunt": {
+        "now": true,
+        "prev": false
+      },
+      "cost": {
+        "now": 30,
+        "prev": 40
+      },
+      "originalCost": {
+        "now": 30,
+        "prev": 40
+      },
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:NEED}}: You have no other cards in your hand or deck. {{KW:MAGIC}}: Gain +90/+90 and {{KW:CHARGE}}.",
+        "prev": "{{KW:MAGIC}}: If this is non-{{KW:GENERATED}} gain +98/+98 base stats."
+      }
+    }
   },
   "792": {
     "added": {},
@@ -3710,36 +3943,59 @@
     "added": {},
     "removed": {},
     "changed": {
-      "description": {
-        "now": "{{KW:NEED}}: You played 7+ unique {{RARITY:TOKEN}} cards this game. {{KW:MAGIC}}: Burn your hand and deck to add {{CARD:795|1}} to your hand. Equip {{ARTIFACT:63}}.",
-        "prev": "{{KW:NEED}}: You played 10+ unique {{RARITY:TOKEN}} cards this game. {{KW:MAGIC}}: Burn your hand and deck to add {{CARD:795|1}} to your hand. Equip {{ARTIFACT:63}}."
+      "cost": {
+        "now": 17,
+        "prev": 15
+      },
+      "originalCost": {
+        "now": 17,
+        "prev": 15
       }
     }
   },
   "795": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Add one of each {{TRIBE:GIGA_ATTACK:2}} to your hand.",
+        "prev": "Add one of each {{TRIBE:GIGA_ATTACK|2}} to your hand and deck."
+      }
+    }
   },
   "796": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "An Ally Monster Gains {{KW:DODGE}} (1) And Attacks The Lowest {{ATK}} Enemy Monster.",
+        "prev": "An Ally Monster Gains {{KW:DODGE}} (1), +3 {{ATK}} And Attacks The Highest {{ATK}} Enemy Monster."
+      }
+    }
   },
   "797": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "An Ally Monster Attacks A Random Enemy Monster. Excess {{DMG}} Is Dealt To The Enemy.",
-        "prev": "An Ally Monster Attacks A Random Enemy Monster. Excess {{DMG}} Is Dealt To The Enemy (Max. 7)."
+        "now": "An Ally Monster Attacks A Random Enemy Monster. Excess {{DMG}} Is Dealt To The Enemy. (Max: 7)",
+        "prev": "An Ally Monster Attacks A Random Enemy Monster. Excess {{DMG}} Is Dealt To The Enemy."
       }
     }
   },
   "798": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "target": {
+        "now": "ENEMY_MONSTER",
+        "prev": "ALLY_MONSTER"
+      },
+      "description": {
+        "now": "Kill An Enemy Monster.",
+        "prev": "An Ally Monster Steals 3 {{HP}} From All Enemy Monsters."
+      }
+    }
   },
   "799": {
     "added": {},
@@ -3749,17 +4005,44 @@
   "800": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "haste": {
+        "now": false,
+        "prev": true
+      },
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:TURN_START}}: Die to heal 3 {{HP}} to all allies and deal 2 {{DMG}} to all enemies.",
+        "prev": "{{KW:TAUNT}}. {{KW:HASTE}}. {{KW:TURN_START}}: Die to deal 2 {{DMG}} to all enemies."
+      }
+    }
   },
   "801": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Deal {{DMG}} to the opponent equal to half the amount of monsters in both dustpiles.",
+        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: Deal {{DMG}} to the lowest {{HP}} player equal to the number of monsters in the smallest dustpile."
+      }
+    }
   },
   "802": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 6,
+        "prev": 5
+      },
+      "maxHp": {
+        "now": 6,
+        "prev": 5
+      },
+      "originalHp": {
+        "now": 6,
+        "prev": 5
+      }
+    }
   },
   "803": {
     "added": {},
@@ -3774,21 +4057,11 @@
   "805": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:HASTE}}. {{KW:TURN_END}}: If this didn't attack this turn, kill this to deal 3 {{DMG}} to all enemies.",
-        "prev": ""
-      }
-    }
+    "changed": {}
   },
   "806": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "Whenever a non-{{KW:GENERATED}} monster dies, deal 1 {{DMG}} to your opponent.",
-        "prev": ""
-      }
-    }
+    "changed": {}
   }
 }

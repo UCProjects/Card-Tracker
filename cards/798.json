@@ -27,15 +27,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "target": {
-        "now": "ENEMY_MONSTER",
-        "prev": "ALLY_MONSTER"
-      },
-      "description": {
-        "now": "Kill An Enemy Monster.",
-        "prev": "An Ally Monster Steals 3 {{HP}} From All Enemy Monsters."
-      }
-    }
+    "changed": {}
   }
 }

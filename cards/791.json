@@ -44,43 +44,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 9,
-        "prev": 1
-      },
-      "hp": {
-        "now": 9,
-        "prev": 1
-      },
-      "maxHp": {
-        "now": 9,
-        "prev": 1
-      },
-      "originalAttack": {
-        "now": 9,
-        "prev": 1
-      },
-      "originalHp": {
-        "now": 9,
-        "prev": 1
-      },
-      "taunt": {
-        "now": true,
-        "prev": false
-      },
-      "cost": {
-        "now": 30,
-        "prev": 40
-      },
-      "originalCost": {
-        "now": 30,
-        "prev": 40
-      },
-      "description": {
-        "now": "{{KW:TAUNT}}. {{KW:NEED}}: You have no other cards in your hand or deck. {{KW:MAGIC}}: Gain +90/+90 and {{KW:CHARGE}}.",
-        "prev": "{{KW:MAGIC}}: If this is non-{{KW:GENERATED}} gain +98/+98 base stats."
-      }
-    }
+    "changed": {}
   }
 }

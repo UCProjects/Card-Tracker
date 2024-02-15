@@ -44,15 +44,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "haste": {
-        "now": false,
-        "prev": true
-      },
-      "description": {
-        "now": "{{KW:TAUNT}}. {{KW:TURN_START}}: Die to heal 3 {{HP}} to all allies and deal 2 {{DMG}} to all enemies.",
-        "prev": "{{KW:TAUNT}}. {{KW:HASTE}}. {{KW:TURN_START}}: Die to deal 2 {{DMG}} to all enemies."
-      }
-    }
+    "changed": {}
   }
 }

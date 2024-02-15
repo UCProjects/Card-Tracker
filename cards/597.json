@@ -44,39 +44,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 13,
-        "prev": 9
-      },
-      "hp": {
-        "now": 13,
-        "prev": 9
-      },
-      "maxHp": {
-        "now": 13,
-        "prev": 9
-      },
-      "originalAttack": {
-        "now": 13,
-        "prev": 9
-      },
-      "originalHp": {
-        "now": 13,
-        "prev": 9
-      },
-      "cost": {
-        "now": 13,
-        "prev": 9
-      },
-      "originalCost": {
-        "now": 13,
-        "prev": 9
-      },
-      "description": {
-        "now": "{{KW:MAGIC}}: Swap your deck and Dustpile. If your Dustpile had more cards, take {{DMG}} and lose max {{HP}} equal to the difference.",
-        "prev": "{{KW:MAGIC}}: Shuffle your hand into your deck. Add a copy of each unique {{TRIBE:AMALGAMATE|1}} in your Dustpile to your hand with -1/+1/+1."
-      }
-    }
+    "changed": {}
   }
 }

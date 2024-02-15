@@ -43,27 +43,8 @@
     "description": "{{KW:MAGIC}}: Turn a monster into a random other monster of the same {{COST}}."
   },
   "diffs": {
-    "added": {
-      "target": "MONSTER"
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 4,
-        "prev": 3
-      },
-      "maxHp": {
-        "now": 4,
-        "prev": 3
-      },
-      "originalHp": {
-        "now": 4,
-        "prev": 3
-      },
-      "description": {
-        "now": "{{KW:MAGIC}}: Turn a monster into a random other monster of the same {{COST}}.",
-        "prev": "{{KW:MAGIC}}: Look at 3 monsters with {{COST}} equal to the most expensive other ally. Choose one to turn the ally into."
-      }
-    }
+    "changed": {}
   }
 }

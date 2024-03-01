@@ -23,11 +23,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Choose a card from your hand. Burn it and draw 3 cards."
+    "description": "{{KW:BURN}} a card in your hand. Draw 3 cards."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:BURN}} a card in your hand. Draw 3 cards.",
+        "prev": "Choose a card from your hand. Burn it and draw 3 cards."
+      }
+    }
   }
 }

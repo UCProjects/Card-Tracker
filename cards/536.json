@@ -19,11 +19,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Look at your hand and choose a card. Return it to your deck and draw 2 cards."
+    "description": "Send a card in your hand to your deck. Draw 2 cards."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Send a card in your hand to your deck. Draw 2 cards.",
+        "prev": "Look at your hand and choose a card. Return it to your deck and draw 2 cards."
+      }
+    }
   }
 }

@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:ARMOR}}. {{KW:DISARMED}}. {{KW:SUPPORT}}: Attack the rightmost enemy monster."
+    "description": "{{KW:DISARMED}}. {{KW:ARMOR}}. {{KW:SUPPORT}}: Attack the rightmost enemy monster."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:DISARMED}}. {{KW:ARMOR}}. {{KW:SUPPORT}}: Attack the rightmost enemy monster.",
+        "prev": "{{KW:ARMOR}}. {{KW:DISARMED}}. {{KW:SUPPORT}}: Attack the rightmost enemy monster."
+      }
+    }
   }
 }

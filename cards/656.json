@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 2,
-    "description": "{{KW:MAGIC}}: {{KW:PROGRAM}} (2): Look at all spells of the enemy soul. Add one to your hand. {{KW:DELAY}}: Give it -2 cost."
+    "description": "{{KW:MAGIC}}: {{KW:PROGRAM}} (2): Look at all spells of the enemy SOUL and choose one to add to your hand. {{KW:DELAY}}: Give it -2 {{COST}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: {{KW:PROGRAM}} (2): Look at all spells of the enemy SOUL and choose one to add to your hand. {{KW:DELAY}}: Give it -2 {{COST}}.",
+        "prev": "{{KW:MAGIC}}: {{KW:PROGRAM}} (2): Look at all spells of the enemy soul. Add one to your hand. {{KW:DELAY}}: Give it -2 cost."
+      }
+    }
   }
 }

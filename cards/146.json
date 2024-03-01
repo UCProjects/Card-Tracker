@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Your opponent takes 2 less {{DMG}}."
+    "description": "The opponent takes 2 less {{DMG}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "The opponent takes 2 less {{DMG}}.",
+        "prev": "Your opponent takes 2 less {{DMG}}."
+      }
+    }
   }
 }

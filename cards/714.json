@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:NEED}}: You cast a spell of every soul this game. {{KW:MAGIC}}: Add {{CARD:789|1}} to your hand."
+    "description": "{{KW:NEED}}: You cast a spell of every SOUL this game. {{KW:MAGIC}}: Add a {{CARD:789|1}} to your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:NEED}}: You cast a spell of every SOUL this game. {{KW:MAGIC}}: Add a {{CARD:789|1}} to your hand.",
+        "prev": "{{KW:NEED}}: You cast a spell of every soul this game. {{KW:MAGIC}}: Add {{CARD:789|1}} to your hand."
+      }
+    }
   }
 }

@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:HASTE}}. {{KW:TAUNT}}. {{KW:CANDY}}. {{KW:DUST}}: Restore 5 {{HP}} to all allies."
+    "description": "{{KW:CANDY}}. {{KW:HASTE}}. {{KW:TAUNT}}. {{KW:DUST}}: Heal 5 {{HP}} to all allies."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:CANDY}}. {{KW:HASTE}}. {{KW:TAUNT}}. {{KW:DUST}}: Heal 5 {{HP}} to all allies.",
+        "prev": "{{KW:HASTE}}. {{KW:TAUNT}}. {{KW:CANDY}}. {{KW:DUST}}: Restore 5 {{HP}} to all allies."
+      }
+    }
   }
 }

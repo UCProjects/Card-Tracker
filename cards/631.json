@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 1,
     "program": 4,
-    "description": "{{KW:HASTE}}. {{KW:LOOP}} (1). {{KW:PROGRAM}} (4): If a copy with no {{KW:LOOP}} is in your hand, burn it to gain +4/+4."
+    "description": "{{KW:HASTE}}. {{KW:LOOP}} (1). {{KW:MAGIC}}: {{KW:PROGRAM}} (4): If a copy with no {{KW:LOOP}} is in your hand, {{KW:BURN}} it to gain +4/+4."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:HASTE}}. {{KW:LOOP}} (1). {{KW:MAGIC}}: {{KW:PROGRAM}} (4): If a copy with no {{KW:LOOP}} is in your hand, {{KW:BURN}} it to gain +4/+4.",
+        "prev": "{{KW:HASTE}}. {{KW:LOOP}} (1). {{KW:PROGRAM}} (4): If a copy with no {{KW:LOOP}} is in your hand, burn it to gain +4/+4."
+      }
+    }
   }
 }

@@ -42,11 +42,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: Deal this monster's {{ATK}} as {{DMG}} to an enemy monster."
+    "description": "{{KW:MAGIC}}: Deal its {{ATK}} as {{DMG}} to an enemy monster."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Deal its {{ATK}} as {{DMG}} to an enemy monster.",
+        "prev": "{{KW:MAGIC}}: Deal this monster's {{ATK}} as {{DMG}} to an enemy monster."
+      }
+    }
   }
 }

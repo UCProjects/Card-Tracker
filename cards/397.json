@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:TAUNT}}. {{KW:TRANSPARENCY}}."
+    "description": "{{KW:TRANSPARENCY}}. {{KW:TAUNT}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TRANSPARENCY}}. {{KW:TAUNT}}.",
+        "prev": "{{KW:TAUNT}}. {{KW:TRANSPARENCY}}."
+      }
+    }
   }
 }

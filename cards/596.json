@@ -19,11 +19,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:TURBO}}: Burn this, heal 2 {{HP}} to you and draw a card."
+    "description": "{{KW:TURBO}}: {{KW:BURN}} this, heal 2 {{HP}} to you and draw a card."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURBO}}: {{KW:BURN}} this, heal 2 {{HP}} to you and draw a card.",
+        "prev": "{{KW:TURBO}}: Burn this, heal 2 {{HP}} to you and draw a card."
+      }
+    }
   }
 }

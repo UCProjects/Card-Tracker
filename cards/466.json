@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:NEED}}: Your deck has no non-{{KW:GENERATED}} Spells. {{KW:MAGIC}}: Look at all spells of your Soul and choose one to add to your hand. Give it -2 {{COST}}."
+    "description": "{{KW:NEED}}: Your deck has no non-{{KW:GENERATED}} spells. {{KW:MAGIC}}: Choose a spell of your SOUL to add to your hand with -2 {{COST}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:NEED}}: Your deck has no non-{{KW:GENERATED}} spells. {{KW:MAGIC}}: Choose a spell of your SOUL to add to your hand with -2 {{COST}}.",
+        "prev": "{{KW:NEED}}: Your deck has no non-{{KW:GENERATED}} Spells. {{KW:MAGIC}}: Look at all spells of your Soul and choose one to add to your hand. Give it -2 {{COST}}."
+      }
+    }
   }
 }

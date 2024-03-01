@@ -26,9 +26,9 @@
     "name": "Tombstone",
     "image": "Tombstone",
     "baseImage": "Tombstone",
-    "cost": 12,
+    "cost": 11,
     "rarity": "EPIC",
-    "originalCost": 12,
+    "originalCost": 11,
     "shiny": false,
     "quantity": 1,
     "extension": "DELTARUNE",
@@ -39,11 +39,24 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: Summon two non-{{KW:GENERATED}} {{KW:DUST}} monsters from your dustpile costing 7 or less."
+    "description": "{{KW:MAGIC}}: Summon 2 random non-{{KW:GENERATED}} {{KW:DUST}} monsters costing 7 or less {{GOLD}} from your dustpile."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 11,
+        "prev": 12
+      },
+      "originalCost": {
+        "now": 11,
+        "prev": 12
+      },
+      "description": {
+        "now": "{{KW:MAGIC}}: Summon 2 random non-{{KW:GENERATED}} {{KW:DUST}} monsters costing 7 or less {{GOLD}} from your dustpile.",
+        "prev": "{{KW:MAGIC}}: Summon two non-{{KW:GENERATED}} {{KW:DUST}} monsters from your dustpile costing 7 or less."
+      }
+    }
   }
 }

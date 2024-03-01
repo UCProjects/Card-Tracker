@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Whenever you summon a monster, give +1/+1 to the summoned monster."
+    "description": "Whenever you summon a monster, give it +1/+1."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Whenever you summon a monster, give it +1/+1.",
+        "prev": "Whenever you summon a monster, give +1/+1 to the summoned monster."
+      }
+    }
   }
 }

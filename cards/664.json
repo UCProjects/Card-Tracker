@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: Burn all {{CARD:753|2}} in your Dustpile to add them to your hand with {{KW:HASTE}}. Give them +1/+1 for each {{CARD:753|1}} that didn't fit."
+    "description": "{{KW:MAGIC}}: {{KW:BURN}} all {{CARD:753|2}} in your dustpile. Add a {{CARD:753|1}} with {{KW:HASTE}} to your hand for each burned. Give them +1/+1 for each one not added."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: {{KW:BURN}} all {{CARD:753|2}} in your dustpile. Add a {{CARD:753|1}} with {{KW:HASTE}} to your hand for each burned. Give them +1/+1 for each one not added.",
+        "prev": "{{KW:MAGIC}}: Burn all {{CARD:753|2}} in your Dustpile to add them to your hand with {{KW:HASTE}}. Give them +1/+1 for each {{CARD:753|1}} that didn't fit."
+      }
+    }
   }
 }

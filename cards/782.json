@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:NEED}}: Your Dustpile has monsters costing 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10. {{KW:MAGIC}}: Burn them to add 3 {{CARD:783|3}} to your deck."
+    "description": "{{KW:NEED}}: Your dustpile has monsters costing from 1 to 10. {{KW:MAGIC}}: {{KW:BURN}} them to add 3 {{CARD:783|3}} to your deck."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:NEED}}: Your dustpile has monsters costing from 1 to 10. {{KW:MAGIC}}: {{KW:BURN}} them to add 3 {{CARD:783|3}} to your deck.",
+        "prev": "{{KW:NEED}}: Your Dustpile has monsters costing 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10. {{KW:MAGIC}}: Burn them to add 3 {{CARD:783|3}} to your deck."
+      }
+    }
   }
 }

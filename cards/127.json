@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}} and {{KW:DUST}}: Add the {{RARITY:BASE}} spell of your soul to your hand."
+    "description": "{{KW:MAGIC}} and {{KW:DUST}}: Add the {{RARITY:BASE}} spell of your SOUL to your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}} and {{KW:DUST}}: Add the {{RARITY:BASE}} spell of your SOUL to your hand.",
+        "prev": "{{KW:MAGIC}} and {{KW:DUST}}: Add the {{RARITY:BASE}} spell of your soul to your hand."
+      }
+    }
   }
 }

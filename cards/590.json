@@ -41,11 +41,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:TAUNT}}. {{KW:MAGIC}} and {{KW:DUST}}: Burn 4 {{TRIBE:MOLD|4}} in your dustpile to summon a {{CARD:19|1}} and trigger its {{KW:MAGIC}}."
+    "description": "{{KW:TAUNT}}. {{KW:MAGIC}} and {{KW:DUST}}: {{KW:BURN}} 4 {{TRIBE:MOLD|4}} in your dustpile to summon a {{CARD:19|1}} and trigger its {{KW:MAGIC}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}} and {{KW:DUST}}: {{KW:BURN}} 4 {{TRIBE:MOLD|4}} in your dustpile to summon a {{CARD:19|1}} and trigger its {{KW:MAGIC}}.",
+        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}} and {{KW:DUST}}: Burn 4 {{TRIBE:MOLD|4}} in your dustpile to summon a {{CARD:19|1}} and trigger its {{KW:MAGIC}}."
+      }
+    }
   }
 }

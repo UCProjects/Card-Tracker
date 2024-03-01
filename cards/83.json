@@ -23,11 +23,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Draw 3 cards costing 5 or less from your deck."
+    "description": "Draw 3 cards costing 5 {{GOLD}} or less."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Draw 3 cards costing 5 {{GOLD}} or less.",
+        "prev": "Draw 3 cards costing 5 or less from your deck."
+      }
+    }
   }
 }

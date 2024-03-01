@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: Heal its owner by 30 {{HP}}."
+    "description": "{{KW:MAGIC}}: Heal 30 {{HP}} to you."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Heal 30 {{HP}} to you.",
+        "prev": "{{KW:MAGIC}}: Heal its owner by 30 {{HP}}."
+      }
+    }
   }
 }

@@ -42,11 +42,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: {{KW:SWITCH}}: Catch a {{CARD:115|1}} or a {{CARD:451|1}}. {{KW:DUST}}: Release it to your hand with -1 {{COST}}."
+    "description": "{{KW:MAGIC}}: {{KW:SWITCH}}: {{KW:CATCH}} a {{SWITCH_LEFT:1|{{CARD:115|1}}}} or {{SWITCH_RIGHT:1|a {{CARD:451|1}}}}. {{KW:DUST}}: Release it to your hand with -1 {{COST}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: {{KW:SWITCH}}: {{KW:CATCH}} a {{SWITCH_LEFT:1|{{CARD:115|1}}}} or {{SWITCH_RIGHT:1|a {{CARD:451|1}}}}. {{KW:DUST}}: Release it to your hand with -1 {{COST}}.",
+        "prev": "{{KW:MAGIC}}: {{KW:SWITCH}}: Catch a {{CARD:115|1}} or a {{CARD:451|1}}. {{KW:DUST}}: Release it to your hand with -1 {{COST}}."
+      }
+    }
   }
 }

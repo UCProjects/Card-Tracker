@@ -41,11 +41,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:TRANSPARENCY}}. {{KW:MAGIC}}: Heal 2 {{HP}} to all ally monsters. {{KW:SYNERGY}}: Give them +2 {{HP}} as well."
+    "description": "{{KW:TRANSPARENCY}}. {{KW:MAGIC}}: Heal 2 {{HP}} to all ally monsters. {{KW:SYNERGY}}: Give all ally monsters +2 {{HP}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TRANSPARENCY}}. {{KW:MAGIC}}: Heal 2 {{HP}} to all ally monsters. {{KW:SYNERGY}}: Give all ally monsters +2 {{HP}}.",
+        "prev": "{{KW:TRANSPARENCY}}. {{KW:MAGIC}}: Heal 2 {{HP}} to all ally monsters. {{KW:SYNERGY}}: Give them +2 {{HP}} as well."
+      }
+    }
   }
 }

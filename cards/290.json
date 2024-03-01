@@ -40,11 +40,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: Deal {{DMG:2}}. If the target dies, add a random spell to your hand with the same {{COST}}."
+    "description": "{{KW:MAGIC}}: Deal 2 {{DMG}}. If the target dies, add a random spell of the same {{COST}} to your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Deal 2 {{DMG}}. If the target dies, add a random spell of the same {{COST}} to your hand.",
+        "prev": "{{KW:MAGIC}}: Deal {{DMG:2}}. If the target dies, add a random spell to your hand with the same {{COST}}."
+      }
+    }
   }
 }

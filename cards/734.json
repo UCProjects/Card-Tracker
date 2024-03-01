@@ -24,11 +24,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Look at all non-{{RARITY:DETERMINATION}} monsters in your opponents hand and choose one to copy to your hand."
+    "description": "Look at all non-{{RARITY:DETERMINATION}} monsters in the enemy hand and choose one. Add a copy of it to your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Look at all non-{{RARITY:DETERMINATION}} monsters in the enemy hand and choose one. Add a copy of it to your hand.",
+        "prev": "Look at all non-{{RARITY:DETERMINATION}} monsters in your opponents hand and choose one to copy to your hand."
+      }
+    }
   }
 }

@@ -41,11 +41,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: Choose another non-{{RARITY:TOKEN}} {{TRIBE:PIECE|1}} in your hand. {{KW:SWITCH}}: Add a copy of it into your hand or add 2 in your deck."
+    "description": "{{KW:MAGIC}}: Choose another non-{{RARITY:TOKEN}} {{TRIBE:PIECE|1}} in your hand. {{KW:SWITCH}}: {{SWITCH_LEFT:1|Add a copy of it into your hand}} or {{SWITCH_RIGHT:1|Add 2 in your deck}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Choose another non-{{RARITY:TOKEN}} {{TRIBE:PIECE|1}} in your hand. {{KW:SWITCH}}: {{SWITCH_LEFT:1|Add a copy of it into your hand}} or {{SWITCH_RIGHT:1|Add 2 in your deck}}.",
+        "prev": "{{KW:MAGIC}}: Choose another non-{{RARITY:TOKEN}} {{TRIBE:PIECE|1}} in your hand. {{KW:SWITCH}}: Add a copy of it into your hand or add 2 in your deck."
+      }
+    }
   }
 }

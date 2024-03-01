@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: {{KW:SWITCH}}: Draw a monster or draw a spell from your deck."
+    "description": "{{KW:MAGIC}}: {{KW:SWITCH}}: Draw {{SWITCH_LEFT:1|a monster}} or {{SWITCH_RIGHT:1|a spell}} from your deck."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: {{KW:SWITCH}}: Draw {{SWITCH_LEFT:1|a monster}} or {{SWITCH_RIGHT:1|a spell}} from your deck.",
+        "prev": "{{KW:MAGIC}}: {{KW:SWITCH}}: Draw a monster or draw a spell from your deck."
+      }
+    }
   }
 }

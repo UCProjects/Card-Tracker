@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Gain {{GOLD:1}} whenever you summon a monster costing 2 or more."
+    "description": "Whenever you summon a monster costing 2 or more {{GOLD}}, earn 1 {{GOLD}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Whenever you summon a monster costing 2 or more {{GOLD}}, earn 1 {{GOLD}}.",
+        "prev": "Gain {{GOLD:1}} whenever you summon a monster costing 2 or more."
+      }
+    }
   }
 }

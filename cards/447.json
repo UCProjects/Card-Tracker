@@ -21,11 +21,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Cast 7 random spells costing <= {{GOLD:4}} on random targets."
+    "description": "Cast 7 random spells costing 4 or less {{GOLD}} on random targets."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Cast 7 random spells costing 4 or less {{GOLD}} on random targets.",
+        "prev": "Cast 7 random spells costing <= {{GOLD:4}} on random targets."
+      }
+    }
   }
 }

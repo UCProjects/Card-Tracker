@@ -24,11 +24,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Heal 3 {{HP}}. If this targeted you, draw a card. If this targeted a monster, remove negative effects from it."
+    "description": "Heal 3 {{HP}}. If this targeted a player, draw a card. If this targeted a monster, remove negative effects from it."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Heal 3 {{HP}}. If this targeted a player, draw a card. If this targeted a monster, remove negative effects from it.",
+        "prev": "Heal 3 {{HP}}. If this targeted you, draw a card. If this targeted a monster, remove negative effects from it."
+      }
+    }
   }
 }

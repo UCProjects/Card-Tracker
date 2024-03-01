@@ -19,11 +19,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Look at 5 random different non-{{RARITY:LEGENDARY}} monsters costing 5-6 {{GOLD}} and add one to your hand with -1 {{COST}}."
+    "description": "Look at 5 random different monsters (max. {{RARITY:EPIC}}) costing 5-6 {{GOLD}} and choose one. Add it to your hand with -1 {{COST}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Look at 5 random different monsters (max. {{RARITY:EPIC}}) costing 5-6 {{GOLD}} and choose one. Add it to your hand with -1 {{COST}}.",
+        "prev": "Look at 5 random different non-{{RARITY:LEGENDARY}} monsters costing 5-6 {{GOLD}} and add one to your hand with -1 {{COST}}."
+      }
+    }
   }
 }

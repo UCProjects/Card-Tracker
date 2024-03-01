@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:DUST}}: Restore {{HP:3}} to its owner."
+    "description": "{{KW:DUST}}: Heal 3 {{HP}} to you."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:DUST}}: Heal 3 {{HP}} to you.",
+        "prev": "{{KW:DUST}}: Restore {{HP:3}} to its owner."
+      }
+    }
   }
 }

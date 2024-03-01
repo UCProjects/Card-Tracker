@@ -24,11 +24,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Look at all non-{{RARITY:TOKEN}} {{KW:DUST}} monsters costing 9 or less {{GOLD}} in your dustpile and choose one. Burn it to trigger its {{KW:DUST}}."
+    "description": "Look at all non-{{RARITY:TOKEN}} {{KW:DUST}} monsters costing 9 or less {{GOLD}} in your dustpile and choose one. {{KW:BURN}} it to trigger its {{KW:DUST}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Look at all non-{{RARITY:TOKEN}} {{KW:DUST}} monsters costing 9 or less {{GOLD}} in your dustpile and choose one. {{KW:BURN}} it to trigger its {{KW:DUST}}.",
+        "prev": "Look at all non-{{RARITY:TOKEN}} {{KW:DUST}} monsters costing 9 or less {{GOLD}} in your dustpile and choose one. Burn it to trigger its {{KW:DUST}}."
+      }
+    }
   }
 }

@@ -25,11 +25,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Kill an enemy monster. Deal dead monster's {{COST}} as {{DMG}} to yourself."
+    "description": "Kill an enemy monster. Deal its {{COST}} as {{DMG}} to you."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Kill an enemy monster. Deal its {{COST}} as {{DMG}} to you.",
+        "prev": "Kill an enemy monster. Deal dead monster's {{COST}} as {{DMG}} to yourself."
+      }
+    }
   }
 }

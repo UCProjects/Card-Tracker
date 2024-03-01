@@ -1,9 +1,9 @@
 {
   "card": {
-    "attack": 2,
+    "attack": 4,
     "hp": 4,
     "maxHp": 4,
-    "originalAttack": 2,
+    "originalAttack": 4,
     "originalHp": 4,
     "dodge": 0,
     "armor": false,
@@ -39,11 +39,24 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Whenever an enemy monster is summoned, deal {{DMG:1}} to it."
+    "description": "{{KW:TURN_END}}: Deal 1 {{DMG}} to everything except itself."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 4,
+        "prev": 2
+      },
+      "originalAttack": {
+        "now": 4,
+        "prev": 2
+      },
+      "description": {
+        "now": "{{KW:TURN_END}}: Deal 1 {{DMG}} to everything except itself.",
+        "prev": "Whenever an enemy monster is summoned, deal {{DMG:1}} to it."
+      }
+    }
   }
 }

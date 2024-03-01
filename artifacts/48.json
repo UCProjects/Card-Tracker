@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "Whenever a non-{{RARITY:TOKEN}} monster costing more than 0 dies, gain a counter. When this reaches 4, spend them to earn 1 {{GOLD}}."
+    "description": "Whenever a non-{{RARITY:TOKEN}} monster costing more than 0 dies, gain a counter. Whenever this reaches 4, spend them to earn 1 {{GOLD}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Whenever a non-{{RARITY:TOKEN}} monster costing more than 0 dies, gain a counter. Whenever this reaches 4, spend them to earn 1 {{GOLD}}.",
+        "prev": "Whenever a non-{{RARITY:TOKEN}} monster costing more than 0 dies, gain a counter. When this reaches 4, spend them to earn 1 {{GOLD}}."
+      }
+    }
   }
 }

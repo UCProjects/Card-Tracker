@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "Start the game with 35/35 {{HP}}."
+    "description": "At the start of the game, gain +5 {{HP}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "At the start of the game, gain +5 {{HP}}.",
+        "prev": "Start the game with 35/35 {{HP}}."
+      }
+    }
   }
 }

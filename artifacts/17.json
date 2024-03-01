@@ -1,18 +1,35 @@
 {
   "artifact": {
     "id": 17,
-    "name": "Vitality",
-    "image": "Vitality",
+    "name": "Spike Band",
+    "image": "Spike_Band",
     "cost": 300,
     "legendary": false,
     "unavailable": false,
-    "custom": 10,
+    "custom": 0,
     "disabled": false,
-    "description": "At the start of every 10th turn, gain +7 {{HP}}."
+    "description": "After you take {{DMG}}, if you have 10 or less {{HP}}, deal 3 {{DMG}} to all enemies and disable this artifact."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "name": {
+        "now": "Spike Band",
+        "prev": "Vitality"
+      },
+      "image": {
+        "now": "Spike_Band",
+        "prev": "Vitality"
+      },
+      "custom": {
+        "now": 0,
+        "prev": 10
+      },
+      "description": {
+        "now": "After you take {{DMG}}, if you have 10 or less {{HP}}, deal 3 {{DMG}} to all enemies and disable this artifact.",
+        "prev": "At the start of every 10th turn, gain +7 {{HP}}."
+      }
+    }
   }
 }

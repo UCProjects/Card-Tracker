@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "Whenever an ally monster attacks and kills a monster, it gains +1 {{ATK}}."
+    "description": "Whenever an ally monster attacks and kills a monster, give it +1 {{ATK}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Whenever an ally monster attacks and kills a monster, give it +1 {{ATK}}.",
+        "prev": "Whenever an ally monster attacks and kills a monster, it gains +1 {{ATK}}."
+      }
+    }
   }
 }

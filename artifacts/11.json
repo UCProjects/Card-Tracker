@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 7,
     "disabled": false,
-    "description": "Starts with 7 counters. Whenever you would overdraw a card, spend 1 counter to prevent this."
+    "description": "Counter starts at 7. Whenever you would overdraw a card, spend a counter instead."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Counter starts at 7. Whenever you would overdraw a card, spend a counter instead.",
+        "prev": "Starts with 7 counters. Whenever you would overdraw a card, spend 1 counter to prevent this."
+      }
+    }
   }
 }

@@ -6,13 +6,22 @@
     "cost": 1000,
     "legendary": true,
     "unavailable": false,
-    "custom": 7,
+    "custom": 5,
     "disabled": false,
-    "description": "Starts with 7 counters. {{KW:TURN_END}}: If you have less than 4 cards in hand, spend a counter to draw a card. Repeat until you have 4 or more cards in hand."
+    "description": "Starts with 5 counters. {{KW:TURN_END}}: If you have less than 4 cards in hand, spend a counter to draw a card. Repeat until you have 4 or more cards in hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "custom": {
+        "now": 5,
+        "prev": 7
+      },
+      "description": {
+        "now": "Starts with 5 counters. {{KW:TURN_END}}: If you have less than 4 cards in hand, spend a counter to draw a card. Repeat until you have 4 or more cards in hand.",
+        "prev": "Starts with 7 counters. {{KW:TURN_END}}: If you have less than 4 cards in hand, spend a counter to draw a card. Repeat until you have 4 or more cards in hand."
+      }
+    }
   }
 }

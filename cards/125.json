@@ -44,19 +44,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 4,
-        "prev": 2
-      },
-      "originalAttack": {
-        "now": 4,
-        "prev": 2
-      },
-      "description": {
-        "now": "{{KW:TURN_END}}: Deal 1 {{DMG}} to everything except itself.",
-        "prev": "Whenever an enemy monster is summoned, deal {{DMG:1}} to it."
-      }
-    }
+    "changed": {}
   }
 }

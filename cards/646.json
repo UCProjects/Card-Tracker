@@ -44,11 +44,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:MAGIC}}: {{KW:SWITCH}}: Gain {{SWITCH_LEFT:1|+2 {{ATK}}}} or {{SWITCH_RIGHT:1|+2 {{HP}}}}. If this is in the center of the board, swap its stats.",
-        "prev": "{{KW:MAGIC}}: {{KW:SWITCH}}: Gain +2 {{ATK}} or +2 {{HP}}. If this is in the center of the board, swap its stats."
-      }
-    }
+    "changed": {}
   }
 }

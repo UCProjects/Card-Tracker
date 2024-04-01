@@ -14,11 +14,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "Counter starts at 4. Whenever you spend {{GOLD}} on a {{KW:GENERATED}} card, reduce the counter by 1. Whenever the counter reaches 0, add a {{CARD:575|1}} to your hand and set the counter to 4.",
-        "prev": "Counter starts at 4. Whenever you spend {{GOLD}} on a {{KW:GENERATED}} card, reduce the counter by 1. When the counter reaches 0, add a {{CARD:575|1}} to your hand and set the counter to 4."
-      }
-    }
+    "changed": {}
   }
 }

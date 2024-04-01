@@ -8,11 +8,16 @@
     "unavailable": true,
     "custom": 0,
     "disabled": false,
-    "description": "Your {{RARITY:TOKEN}} cards cost 1 less (min. 1)."
+    "description": "Your {{RARITY:TOKEN}} cards cost 1 less {{GOLD}} (min: 1 {{COST}})."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Your {{RARITY:TOKEN}} cards cost 1 less {{GOLD}} (min: 1 {{COST}}).",
+        "prev": "Your {{RARITY:TOKEN}} cards cost 1 less (min. 1)."
+      }
+    }
   }
 }

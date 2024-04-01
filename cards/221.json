@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:HASTE}}. {{KW:DELAY}}: If this attacked and survived, return to your hand."
+    "description": "{{KW:HASTE}}. {{KW:DELAY}}: If this attacked and survived, return it to your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:HASTE}}. {{KW:DELAY}}: If this attacked and survived, return it to your hand.",
+        "prev": "{{KW:HASTE}}. {{KW:DELAY}}: If this attacked and survived, return to your hand."
+      }
+    }
   }
 }

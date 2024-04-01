@@ -19,11 +19,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Send a card in your hand to your deck. Draw 2 cards."
+    "description": "Choose a card in your hand to send to your deck. Draw 2 cards."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Choose a card in your hand to send to your deck. Draw 2 cards.",
+        "prev": "Send a card in your hand to your deck. Draw 2 cards."
+      }
+    }
   }
 }

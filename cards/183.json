@@ -23,11 +23,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Summon 2 1/1 enemy {{CARD:490|2}}."
+    "description": "Summon two 1/1 enemy {{CARD:490|2}} for the opponent."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Summon two 1/1 enemy {{CARD:490|2}} for the opponent.",
+        "prev": "Summon 2 1/1 enemy {{CARD:490|2}}."
+      }
+    }
   }
 }

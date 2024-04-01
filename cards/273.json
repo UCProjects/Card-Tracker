@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:NEED}}: You spent {{GOLD}} on spells last turn. Magic: Cast the most expensive spell from your deck on the monster in front of this (max. {{COST}}: 10)."
+    "description": "{{KW:NEED}}: You spent {{GOLD}} on spells last turn. {{KW:MAGIC}}: Cast the most expensive spell from your deck on the monster in front of this (max. {{COST}}: 10)."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:NEED}}: You spent {{GOLD}} on spells last turn. {{KW:MAGIC}}: Cast the most expensive spell from your deck on the monster in front of this (max. {{COST}}: 10).",
+        "prev": "{{KW:NEED}}: You spent {{GOLD}} on spells last turn. Magic: Cast the most expensive spell from your deck on the monster in front of this (max. {{COST}}: 10)."
+      }
+    }
   }
 }

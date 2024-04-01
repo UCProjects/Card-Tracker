@@ -19,11 +19,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Cast all {{TRIBE:CHAOS_WEAPON|2}} (except {{CARD:447|1}})."
+    "description": "Cast all {{TRIBE:CHAOS_WEAPON|2}} (except {{CARD:447|1}})!"
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Cast all {{TRIBE:CHAOS_WEAPON|2}} (except {{CARD:447|1}})!",
+        "prev": "Cast all {{TRIBE:CHAOS_WEAPON|2}} (except {{CARD:447|1}})."
+      }
+    }
   }
 }

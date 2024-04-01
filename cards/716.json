@@ -41,11 +41,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:HASTE}}. {{KW:NEED}}: 10+ non-{{KW:GENERATED}} monsters costing 9 or more in your dustpile. {{KW:MAGIC}}: Add the {{ARTIFACT:62}} artifact."
+    "description": "{{KW:HASTE}}. {{KW:NEED}}: 10+ non-{{KW:GENERATED}} monsters costing 9 or more {{GOLD}} in your dustpile. {{KW:MAGIC}}: Add the {{ARTIFACT:62}} artifact."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:HASTE}}. {{KW:NEED}}: 10+ non-{{KW:GENERATED}} monsters costing 9 or more {{GOLD}} in your dustpile. {{KW:MAGIC}}: Add the {{ARTIFACT:62}} artifact.",
+        "prev": "{{KW:HASTE}}. {{KW:NEED}}: 10+ non-{{KW:GENERATED}} monsters costing 9 or more in your dustpile. {{KW:MAGIC}}: Add the {{ARTIFACT:62}} artifact."
+      }
+    }
   }
 }

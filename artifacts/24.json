@@ -8,11 +8,16 @@
     "unavailable": true,
     "custom": 0,
     "disabled": false,
-    "description": "{{KW:TURN_START}}: Give {{KR}} and -1/-1 to the highest {{ATK}} enemy monster without {{KR}}."
+    "description": "{{KW:TURN_START}}: Give {{KR}} and {{STATS:-1|-1}} to the highest {{ATK}} enemy monster without {{KR}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_START}}: Give {{KR}} and {{STATS:-1|-1}} to the highest {{ATK}} enemy monster without {{KR}}.",
+        "prev": "{{KW:TURN_START}}: Give {{KR}} and -1/-1 to the highest {{ATK}} enemy monster without {{KR}}."
+      }
+    }
   }
 }

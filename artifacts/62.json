@@ -8,11 +8,16 @@
     "unavailable": true,
     "custom": 0,
     "disabled": false,
-    "description": "{{KW:TURN_START}}: Send the most expensive non-{{KW:GENERATED}} non-{{RARITY:DETERMINATION}} monster from your dustpile to your board."
+    "description": "{{KW:TURN_END}}: Send the most expensive non-{{KW:GENERATED}} non-{{RARITY:DETERMINATION}} monster from your dustpile to your board."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_END}}: Send the most expensive non-{{KW:GENERATED}} non-{{RARITY:DETERMINATION}} monster from your dustpile to your board.",
+        "prev": "{{KW:TURN_START}}: Send the most expensive non-{{KW:GENERATED}} non-{{RARITY:DETERMINATION}} monster from your dustpile to your board."
+      }
+    }
   }
 }

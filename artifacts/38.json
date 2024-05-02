@@ -8,11 +8,16 @@
     "unavailable": true,
     "custom": 0,
     "disabled": false,
-    "description": "Whenever you play a monster, lose 1 counter and spend 1 {{GOLD}} to give it +1/+2."
+    "description": "Whenever you play a monster, lose 1 counter and spend 1 {{GOLD}} to give it {{STATS:+1|+2}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Whenever you play a monster, lose 1 counter and spend 1 {{GOLD}} to give it {{STATS:+1|+2}}.",
+        "prev": "Whenever you play a monster, lose 1 counter and spend 1 {{GOLD}} to give it +1/+2."
+      }
+    }
   }
 }

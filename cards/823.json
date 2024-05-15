@@ -1,0 +1,33 @@
+{
+  "card": {
+    "id": 823,
+    "fixedId": 823,
+    "typeCard": 1,
+    "name": "The Final Round",
+    "image": "The_Final_Round",
+    "baseImage": "The_Final_Round",
+    "cost": 6,
+    "rarity": "TOKEN",
+    "originalCost": 6,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "BASE",
+    "tribes": [
+      "ROUND"
+    ],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "loop": 0,
+    "program": 0,
+    "description": "Deal 6 {{DMG}} to all enemies. If you have a {{CARD:808|1}}, add {{CARD:818|1}} to your hand!"
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

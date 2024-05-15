@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:HASTE}}. {{KW:DUST}}: Give all ally {{TRIBE:DOG|2}} +1/+1."
+    "description": "{{KW:HASTE}}. {{KW:DUST}}: Give all ally {{TRIBE:DOG|2}} {{STATS:+1|+1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:HASTE}}. {{KW:DUST}}: Give all ally {{TRIBE:DOG|2}} {{STATS:+1|+1}}.",
+        "prev": "{{KW:HASTE}}. {{KW:DUST}}: Give all ally {{TRIBE:DOG|2}} +1/+1."
+      }
+    }
   }
 }

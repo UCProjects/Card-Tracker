@@ -12,10 +12,10 @@
     "kr": false,
     "burn": 0,
     "cantAttack": false,
-    "charge": false,
+    "charge": true,
     "taunt": false,
     "invulnerable": false,
-    "haste": true,
+    "haste": false,
     "transparency": false,
     "candy": false,
     "shockEnabled": false,
@@ -39,11 +39,24 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:HASTE}}. {{KW:MAGIC}}: If you have none, open a {{ARTIFACT:34}} and give it +1 counter for every unique card you played this game."
+    "description": "{{KW:CHARGE}}. {{KW:MAGIC}}: If you have none, open a {{ARTIFACT:34}} and give it +1 counter for every unique card you played this game."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "charge": {
+        "now": true,
+        "prev": false
+      },
+      "haste": {
+        "now": false,
+        "prev": true
+      },
+      "description": {
+        "now": "{{KW:CHARGE}}. {{KW:MAGIC}}: If you have none, open a {{ARTIFACT:34}} and give it +1 counter for every unique card you played this game.",
+        "prev": "{{KW:HASTE}}. {{KW:MAGIC}}: If you have none, open a {{ARTIFACT:34}} and give it +1 counter for every unique card you played this game."
+      }
+    }
   }
 }

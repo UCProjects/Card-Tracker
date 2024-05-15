@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:HASTE}}. {{KW:TAUNT}}. {{KW:DUST}}: Give its killer {{KR}} and -1/-1."
+    "description": "{{KW:HASTE}}. {{KW:TAUNT}}. {{KW:DUST}}: Give its killer {{KR}} and {{STATS:-1|-1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:HASTE}}. {{KW:TAUNT}}. {{KW:DUST}}: Give its killer {{KR}} and {{STATS:-1|-1}}.",
+        "prev": "{{KW:HASTE}}. {{KW:TAUNT}}. {{KW:DUST}}: Give its killer {{KR}} and -1/-1."
+      }
+    }
   }
 }

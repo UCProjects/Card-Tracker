@@ -39,11 +39,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:DUST}}: Give its killer +2/+2. {{KW:TURN_END}}: Die."
+    "description": "{{KW:DUST}}: Give its killer {{STATS:+2|+2}}. {{KW:TURN_END}}: Die."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:DUST}}: Give its killer {{STATS:+2|+2}}. {{KW:TURN_END}}: Die.",
+        "prev": "{{KW:DUST}}: Give its killer +2/+2. {{KW:TURN_END}}: Die."
+      }
+    }
   }
 }

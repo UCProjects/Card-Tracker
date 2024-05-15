@@ -13,7 +13,7 @@
     "burn": 0,
     "cantAttack": false,
     "charge": false,
-    "taunt": false,
+    "taunt": true,
     "invulnerable": false,
     "haste": false,
     "transparency": false,
@@ -39,11 +39,20 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: Look at 3 random different non-{{RARITY:DETERMINATION}} monsters in your dustpile and choose one. Add it to your hand."
+    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Look at 3 random different non-{{RARITY:DETERMINATION}} monsters in your dustpile and choose one. Add it to your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "taunt": {
+        "now": true,
+        "prev": false
+      },
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Look at 3 random different non-{{RARITY:DETERMINATION}} monsters in your dustpile and choose one. Add it to your hand.",
+        "prev": "{{KW:MAGIC}}: Look at 3 random different non-{{RARITY:DETERMINATION}} monsters in your dustpile and choose one. Add it to your hand."
+      }
+    }
   }
 }

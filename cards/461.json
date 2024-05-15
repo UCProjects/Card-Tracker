@@ -19,11 +19,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "In your hand, this has -1 {{COST}} for each monster in both players' dustpiles. Give all monsters in your hand +1/+1."
+    "description": "In your hand, this has -1 {{COST}} for each monster in both players' dustpiles. Give all monsters in your hand {{STATS:+1|+1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "In your hand, this has -1 {{COST}} for each monster in both players' dustpiles. Give all monsters in your hand {{STATS:+1|+1}}.",
+        "prev": "In your hand, this has -1 {{COST}} for each monster in both players' dustpiles. Give all monsters in your hand +1/+1."
+      }
+    }
   }
 }

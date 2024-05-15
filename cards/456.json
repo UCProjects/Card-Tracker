@@ -23,11 +23,16 @@
     "ownerId": 0,
     "loop": 0,
     "program": 0,
-    "description": "Heal 3 {{HP}} randomly split among all ally monsters. Give 3 random monsters in your hand +1/+1."
+    "description": "Heal 3 {{HP}} randomly split among all ally monsters. Give 3 random monsters in your hand {{STATS:+1|+1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Heal 3 {{HP}} randomly split among all ally monsters. Give 3 random monsters in your hand {{STATS:+1|+1}}.",
+        "prev": "Heal 3 {{HP}} randomly split among all ally monsters. Give 3 random monsters in your hand +1/+1."
+      }
+    }
   }
 }

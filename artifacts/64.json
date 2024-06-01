@@ -1,0 +1,20 @@
+{
+  "artifact": {
+    "id": 64,
+    "name": "Unstable Serum",
+    "image": "Unstable_Serum",
+    "cost": 1000,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "description": "{{KW:TURN_START}}: Gain a counter. If it's 3 or above, you lose the game."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

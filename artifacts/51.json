@@ -13,11 +13,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:TURN_END}}: If you have 3 or less cards in your deck, add 3 random non-{{RARITY:DETERMINATION}} monsters to your hand and 4 to your deck with {{STATS:-2|+2|+2}} and disable this.",
-        "prev": "{{KW:TURN_END}}: If you have 3 or less cards in your deck, add 3 random non-{{RARITY:DETERMINATION}} monsters to your hand and 4 to your deck with -2/+2/+2 and disable this."
-      }
-    }
+    "changed": {}
   }
 }

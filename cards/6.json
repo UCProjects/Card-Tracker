@@ -39,12 +39,15 @@
     "typeSkin": 0,
     "playedTurn": 0,
     "ownerId": 0,
+    "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
     "description": "{{KW:TURN_START}}: Heal 5 {{HP}} to you."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "bullseyeEnabled": false
+    },
     "removed": {},
     "changed": {}
   }

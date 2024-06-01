@@ -37,12 +37,15 @@
     "typeSkin": 0,
     "playedTurn": 0,
     "ownerId": 0,
+    "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
     "description": "{{KW:MAGIC}}: Kill all enemy monsters costing less than the amount of non-{{RARITY:TOKEN}} cards you played this turn."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "bullseyeEnabled": false
+    },
     "removed": {},
     "changed": {}
   }

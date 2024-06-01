@@ -37,18 +37,16 @@
     "typeSkin": 0,
     "playedTurn": 0,
     "ownerId": 0,
+    "bullseyeEnabled": false,
     "loop": 1,
     "program": 4,
     "description": "{{KW:HASTE}}. {{KW:LOOP}} (1). {{KW:MAGIC}}: {{KW:PROGRAM}} (4): If a copy with no {{KW:LOOP}} is in your hand, {{KW:BURN}} it to gain {{STATS:+4|+4}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "bullseyeEnabled": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:HASTE}}. {{KW:LOOP}} (1). {{KW:MAGIC}}: {{KW:PROGRAM}} (4): If a copy with no {{KW:LOOP}} is in your hand, {{KW:BURN}} it to gain {{STATS:+4|+4}}.",
-        "prev": "{{KW:HASTE}}. {{KW:LOOP}} (1). {{KW:MAGIC}}: {{KW:PROGRAM}} (4): If a copy with no {{KW:LOOP}} is in your hand, {{KW:BURN}} it to gain +4/+4."
-      }
-    }
+    "changed": {}
   }
 }

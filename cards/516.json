@@ -18,18 +18,16 @@
     "typeSkin": 0,
     "playedTurn": 0,
     "ownerId": 0,
+    "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
     "description": "Give -1/-1 to a monster. Draw a card."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "bullseyeEnabled": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "Give -1/-1 to a monster. Draw a card.",
-        "prev": "Give a monster -2/-1. Draw a card."
-      }
-    }
+    "changed": {}
   }
 }

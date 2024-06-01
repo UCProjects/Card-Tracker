@@ -39,12 +39,15 @@
     "typeSkin": 0,
     "playedTurn": 0,
     "ownerId": 0,
+    "bullseyeEnabled": false,
     "loop": 1,
     "program": 0,
     "description": "{{KW:LOOP}} (1). {{KW:DELAY}}: Give the copy this card's stat buffs."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "bullseyeEnabled": false
+    },
     "removed": {},
     "changed": {}
   }

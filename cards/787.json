@@ -37,12 +37,15 @@
     "typeSkin": 0,
     "playedTurn": 0,
     "ownerId": 0,
+    "bullseyeEnabled": false,
     "loop": 0,
     "program": 1,
     "description": "{{KW:TAUNT}}. {{KW:MAGIC}} and {{KW:TURN_START}}: {{KW:PROGRAM}} (1): Cast {{CARD:575:1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "bullseyeEnabled": false
+    },
     "removed": {},
     "changed": {}
   }

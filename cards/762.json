@@ -39,12 +39,15 @@
     "typeSkin": 0,
     "playedTurn": 0,
     "ownerId": 0,
+    "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
     "description": "{{KW:TRANSPARENCY}}. {{KW:MAGIC}}: Heal 2 {{HP}} to all other ally monsters. {{KW:SYNERGY}}: Give all other ally monsters +2 {{HP}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "bullseyeEnabled": false
+    },
     "removed": {},
     "changed": {}
   }

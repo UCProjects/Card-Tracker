@@ -40,18 +40,16 @@
     "typeSkin": 0,
     "playedTurn": 0,
     "ownerId": 0,
+    "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
     "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: {{KW:SWITCH}}: {{SWITCH_LEFT:1|Set a monster's stats to {{STATS:3|3}}}} or {{SWITCH_RIGHT:1|Deal 3 {{DMG}} to it}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "bullseyeEnabled": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: {{KW:SWITCH}}: {{SWITCH_LEFT:1|Set a monster's stats to {{STATS:3|3}}}} or {{SWITCH_RIGHT:1|Deal 3 {{DMG}} to it}}.",
-        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: {{KW:SWITCH}}: {{SWITCH_LEFT:1|Set a monster's stats to 3/3}} or {{SWITCH_RIGHT:1|Deal 3 {{DMG}} to it}}."
-      }
-    }
+    "changed": {}
   }
 }

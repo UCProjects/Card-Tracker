@@ -24,18 +24,16 @@
     "typeSkin": 0,
     "playedTurn": 0,
     "ownerId": 0,
+    "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
     "description": "{{KW:BURN}} your dustpile. For every 7 monsters burned, summon the next {{TRIBE:LOST_SOUL|1}} with {{STATS:+1|+1}}, {{KW:HASTE}} and {{KW:TAUNT}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "bullseyeEnabled": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:BURN}} your dustpile. For every 7 monsters burned, summon the next {{TRIBE:LOST_SOUL|1}} with {{STATS:+1|+1}}, {{KW:HASTE}} and {{KW:TAUNT}}.",
-        "prev": "{{KW:BURN}} your dustpile. For every 7 monsters burned, summon the next {{TRIBE:LOST_SOUL|1}} with +1/+1, {{KW:HASTE}} and {{KW:TAUNT}}."
-      }
-    }
+    "changed": {}
   }
 }

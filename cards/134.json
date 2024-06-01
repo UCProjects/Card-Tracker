@@ -22,18 +22,16 @@
     "typeSkin": 0,
     "playedTurn": 0,
     "ownerId": 0,
+    "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
     "description": "Give an enemy monster {{KR}} and {{STATS:-1|-1}}. {{KW:DELAY}}: If it's dead, summon 3 {{CARD:115|3}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "bullseyeEnabled": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "Give an enemy monster {{KR}} and {{STATS:-1|-1}}. {{KW:DELAY}}: If it's dead, summon 3 {{CARD:115|3}}.",
-        "prev": "Give an enemy monster {{KR}} and -1/-1. {{KW:DELAY}}: If it's dead, summon 3 {{CARD:115|3}}."
-      }
-    }
+    "changed": {}
   }
 }

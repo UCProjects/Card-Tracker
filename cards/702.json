@@ -25,13 +25,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "Summon a copy of the last ally non-{{RARITY:DETERMINATION}} monster that died this game."
+    "description": "{{KW:DELAY}}: Summon a copy of the last ally non-{{RARITY:DETERMINATION}} monster that died this game."
   },
   "diffs": {
-    "added": {
-      "bullseyeEnabled": false
-    },
+    "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:DELAY}}: Summon a copy of the last ally non-{{RARITY:DETERMINATION}} monster that died this game.",
+        "prev": "Summon a copy of the last ally non-{{RARITY:DETERMINATION}} monster that died this game."
+      }
+    }
   }
 }

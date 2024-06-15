@@ -44,9 +44,7 @@
     "description": "{{KW:MAGIC}}: Heal 7 {{HP}} to an ally monster. Excess healing is dealt as {{DMG}} to the monster in front of this."
   },
   "diffs": {
-    "added": {
-      "bullseyeEnabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

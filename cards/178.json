@@ -28,9 +28,7 @@
     "description": "Kill an ally monster. Deal its {{ATK}} as {{DMG}} to all enemy monsters."
   },
   "diffs": {
-    "added": {
-      "bullseyeEnabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

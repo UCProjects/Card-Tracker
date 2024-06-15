@@ -27,9 +27,7 @@
     "description": "Give all non-{{RARITY:TOKEN}} spells in your hand +1 {{KW:LOOP}} (except {{CARD:99|1}})."
   },
   "diffs": {
-    "added": {
-      "bullseyeEnabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

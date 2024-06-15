@@ -27,9 +27,7 @@
     "description": "Look at 5 random different monsters (max. {{RARITY:EPIC}}) costing 4-5 {{GOLD}} and choose one. Add it to your hand with +1 {{HP}}."
   },
   "diffs": {
-    "added": {
-      "bullseyeEnabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

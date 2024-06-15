@@ -25,9 +25,7 @@
     "description": "Give the highest {{HP}} ally monster -6 {{HP}}. Excess {{HP}} loss is converted as {{DMG}} to you."
   },
   "diffs": {
-    "added": {
-      "bullseyeEnabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

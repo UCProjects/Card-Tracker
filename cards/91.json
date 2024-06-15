@@ -28,9 +28,7 @@
     "description": "Heal 3 {{HP}}. If this targeted a player, draw a card. If this targeted a monster, remove negative effects from it."
   },
   "diffs": {
-    "added": {
-      "bullseyeEnabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

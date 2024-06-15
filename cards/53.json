@@ -43,9 +43,7 @@
     "description": "{{KW:TURN_END}}: Gain -1 {{ATK}}. If this has 0 {{ATK}}, kill this."
   },
   "diffs": {
-    "added": {
-      "bullseyeEnabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

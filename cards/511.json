@@ -24,9 +24,7 @@
     "description": "Heal 4 {{HP}}. If this targeted a monster also give it {{STATS:+1|+1}}."
   },
   "diffs": {
-    "added": {
-      "bullseyeEnabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

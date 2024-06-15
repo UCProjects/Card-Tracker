@@ -43,9 +43,7 @@
     "description": "Whenever you summon a monster with a base {{COST}} less than this, trigger its {{KW:DUST}}."
   },
   "diffs": {
-    "added": {
-      "bullseyeEnabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

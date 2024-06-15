@@ -23,9 +23,7 @@
     "description": "Deal 5 {{DMG}} to your opponent. Draw a card. {{KW:DELAY}}: Give all ally monsters {{STATS:+1|+1}}."
   },
   "diffs": {
-    "added": {
-      "bullseyeEnabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

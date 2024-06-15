@@ -44,9 +44,7 @@
     "description": "{{KW:MAGIC}}: Set a monster's {{HP}} to 2 and give it {{KW:DODGE}} (1). {{KW:SHOCK}}: Deal 2 {{DMG}} to the highest {{HP}} enemy monster."
   },
   "diffs": {
-    "added": {
-      "bullseyeEnabled": false
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

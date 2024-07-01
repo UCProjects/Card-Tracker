@@ -102,7 +102,24 @@
   "21": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 4,
+        "prev": 3
+      },
+      "maxHp": {
+        "now": 4,
+        "prev": 3
+      },
+      "originalHp": {
+        "now": 4,
+        "prev": 3
+      },
+      "description": {
+        "now": "{{KW:HASTE}}. {{KW:MAGIC}}: Deal 1 {{DMG}} to all enemy monsters and 3 {{DMG}} to the opponent.",
+        "prev": "{{KW:HASTE}}. {{KW:DUST}}: Deal {{DMG:1}} to all enemy monsters and {{DMG:3}} to the opponent."
+      }
+    }
   },
   "22": {
     "added": {},
@@ -170,12 +187,12 @@
     "changed": {
       "tribes": {
         "now": [
-          "FROGGIT",
-          "AMALGAMATE"
-        ],
-        "prev": [
           "AMALGAMATE",
           "FROGGIT"
+        ],
+        "prev": [
+          "FROGGIT",
+          "AMALGAMATE"
         ]
       }
     }
@@ -186,12 +203,12 @@
     "changed": {
       "tribes": {
         "now": [
-          "MOLD",
-          "AMALGAMATE"
-        ],
-        "prev": [
           "AMALGAMATE",
           "MOLD"
+        ],
+        "prev": [
+          "MOLD",
+          "AMALGAMATE"
         ]
       }
     }
@@ -559,7 +576,12 @@
   "108": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:DUST}}: Summon a {{CARD:352|1}}.",
+        "prev": "{{KW:TAUNT}}. {{KW:DUST}}: Summon a {{CARD:352|1}} in its place."
+      }
+    }
   },
   "109": {
     "added": {},
@@ -3219,12 +3241,7 @@
   "702": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:DELAY}}: Summon a copy of the last ally non-{{RARITY:DETERMINATION}} monster that died this game.",
-        "prev": "Summon a copy of the last ally non-{{RARITY:DETERMINATION}} monster that died this game."
-      }
-    }
+    "changed": {}
   },
   "703": {
     "added": {},
@@ -3854,7 +3871,12 @@
   "828": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Whenever an enemy monster is played or attacks during the enemy turn, give the opponent -2 {{HP}}. {{KW:MAGIC}}: {{KW:PARALYZE}} an enemy monster.",
+        "prev": "Whenever an enemy monster is summoned or attacks during the enemy turn, the opponent loses 2 {{HP}}. {{KW:MAGIC}}: {{KW:PARALYZE}} an enemy monster."
+      }
+    }
   },
   "829": {
     "added": {},
@@ -3898,6 +3920,41 @@
   },
   "837": {
     "added": {},
+    "removed": {},
+    "changed": {}
+  },
+  "838": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "839": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "840": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "841": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "842": {
+    "added": {
+      "new": true
+    },
     "removed": {},
     "changed": {}
   }

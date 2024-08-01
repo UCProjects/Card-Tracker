@@ -162,7 +162,18 @@
   "33": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "tribes": {
+        "now": [
+          "DOG",
+          "AMALGAMATE"
+        ],
+        "prev": [
+          "AMALGAMATE",
+          "DOG"
+        ]
+      }
+    }
   },
   "34": {
     "added": {},
@@ -407,7 +418,20 @@
   "82": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 12,
+        "prev": 8
+      },
+      "originalCost": {
+        "now": 12,
+        "prev": 8
+      },
+      "description": {
+        "now": "Summon every 9-{{COST}} {{TRIBE:ROYAL_GUARD|1}}. Give them {{STATS:-4|-4}}.",
+        "prev": "Summon copies of your non-{{RARITY:DETERMINATION}} monsters on the board. {{KW:DELAY}}: Add any that didn't fit to your hand with -1 {{COST}}."
+      }
+    }
   },
   "83": {
     "added": {},
@@ -2075,12 +2099,12 @@
     "changed": {
       "tribes": {
         "now": [
-          "PLANT",
-          "ARACHNID"
-        ],
-        "prev": [
           "ARACHNID",
           "PLANT"
+        ],
+        "prev": [
+          "PLANT",
+          "ARACHNID"
         ]
       }
     }
@@ -3573,7 +3597,16 @@
   "775": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "shockEnabled": {
+        "now": false,
+        "prev": true
+      },
+      "description": {
+        "now": "{{KW:DISARMED}}. {{KW:CANDY}}. After you cast a spell with a base {{cost}} of 2 or more {{GOLD}}, attack the lowest {{HP}} enemy monster.",
+        "prev": "{{KW:DISARMED}}. {{KW:CANDY}}. {{KW:SHOCK}}: Attack the lowest {{HP}} enemy monster."
+      }
+    }
   },
   "776": {
     "added": {},
@@ -3907,6 +3940,41 @@
   },
   "842": {
     "added": {},
+    "removed": {},
+    "changed": {}
+  },
+  "843": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "844": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "845": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "846": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "847": {
+    "added": {
+      "new": true
+    },
     "removed": {},
     "changed": {}
   }

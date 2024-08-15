@@ -45,15 +45,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "shockEnabled": {
-        "now": false,
-        "prev": true
-      },
-      "description": {
-        "now": "{{KW:DISARMED}}. {{KW:CANDY}}. After you cast a spell with a base {{cost}} of 2 or more {{GOLD}}, attack the lowest {{HP}} enemy monster.",
-        "prev": "{{KW:DISARMED}}. {{KW:CANDY}}. {{KW:SHOCK}}: Attack the lowest {{HP}} enemy monster."
-      }
-    }
+    "changed": {}
   }
 }

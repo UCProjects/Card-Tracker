@@ -40,11 +40,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Draw a card."
+    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Draw up to 2 cards."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Draw up to 2 cards.",
+        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: Draw a card."
+      }
+    }
   }
 }

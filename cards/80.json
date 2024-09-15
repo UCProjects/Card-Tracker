@@ -25,13 +25,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "Summon 4 random {{KW:GENERATED}} monsters from your hand. Give them {{KW:HASTE}}."
+    "description": "Choose an enemy monster. Summon 2 random monsters with 7 or less base {{COST}} from your deck to attack it."
   },
   "diffs": {
-    "added": {
-      "target": "ENEMY_MONSTER"
-    },
+    "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Choose an enemy monster. Summon 2 random monsters with 7 or less base {{COST}} from your deck to attack it.",
+        "prev": "Summon 4 random {{KW:GENERATED}} monsters from your hand. Give them {{KW:HASTE}}."
+      }
+    }
   }
 }

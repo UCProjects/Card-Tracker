@@ -132,28 +132,7 @@
   "27": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 5,
-        "prev": 4
-      },
-      "maxHp": {
-        "now": 5,
-        "prev": 4
-      },
-      "originalHp": {
-        "now": 5,
-        "prev": 4
-      },
-      "cost": {
-        "now": 4,
-        "prev": 3
-      },
-      "originalCost": {
-        "now": 4,
-        "prev": 3
-      }
-    }
+    "changed": {}
   },
   "28": {
     "added": {},
@@ -188,7 +167,18 @@
   "34": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "tribes": {
+        "now": [
+          "AMALGAMATE",
+          "FROGGIT"
+        ],
+        "prev": [
+          "FROGGIT",
+          "AMALGAMATE"
+        ]
+      }
+    }
   },
   "35": {
     "added": {},
@@ -198,17 +188,7 @@
   "36": {
     "added": {},
     "removed": {},
-    "changed": {
-      "tribes": {
-        "now": [
-          "AMALGAMATE",
-          "PLANT"
-        ],
-        "prev": [
-          "AMALGAMATE"
-        ]
-      }
-    }
+    "changed": {}
   },
   "37": {
     "added": {},
@@ -248,7 +228,12 @@
   "44": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Draw up to 2 cards.",
+        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: Draw a card."
+      }
+    }
   },
   "45": {
     "added": {},
@@ -426,11 +411,14 @@
     "changed": {}
   },
   "80": {
-    "added": {
-      "target": "ENEMY_MONSTER"
-    },
+    "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Choose an enemy monster. Summon 2 random monsters with 7 or less base {{COST}} from your deck to attack it.",
+        "prev": "Summon 4 random {{KW:GENERATED}} monsters from your hand. Give them {{KW:HASTE}}."
+      }
+    }
   },
   "81": {
     "added": {},
@@ -440,7 +428,12 @@
   "82": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Summon every 9-{{COST}} {{TRIBE:ROYAL_GUARD|1}}. Give them {{STATS:-4|-4}} base stats.",
+        "prev": "Summon every 9-{{COST}} {{TRIBE:ROYAL_GUARD|1}}. Give them {{STATS:-4|-4}}."
+      }
+    }
   },
   "83": {
     "added": {},
@@ -458,18 +451,12 @@
     "changed": {}
   },
   "86": {
-    "added": {
-      "target": "MONSTER"
-    },
+    "added": {},
     "removed": {},
     "changed": {
-      "cost": {
-        "now": 2,
-        "prev": 5
-      },
-      "originalCost": {
-        "now": 2,
-        "prev": 5
+      "description": {
+        "now": "Give a monster {{STATS:-2|-2}}. {{KW:DELAY}}: If it's dead and this is non-{{KW:GENERATED}}, add a {{CARD:86|1}} to your hand.",
+        "prev": "Halve the stats of all enemy monsters with {{KR}} (rounded up)."
       }
     }
   },
@@ -831,16 +818,7 @@
   "163": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalCost": {
-        "now": 5,
-        "prev": 6
-      }
-    }
+    "changed": {}
   },
   "164": {
     "added": {},
@@ -986,25 +964,9 @@
     "added": {},
     "removed": {},
     "changed": {
-      "attack": {
-        "now": 4,
-        "prev": 3
-      },
-      "hp": {
-        "now": 5,
-        "prev": 6
-      },
-      "maxHp": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalAttack": {
-        "now": 4,
-        "prev": 3
-      },
-      "originalHp": {
-        "now": 5,
-        "prev": 6
+      "description": {
+        "now": "{{KW:MAGIC}}: Kill an ally monster to gain {{KW:HASTE}} and {{KW:ARMOR}}.",
+        "prev": "{{KW:MAGIC}}: Kill an ally monster to gain {{KW:HASTE}} and {{KW:CANDY}}."
       }
     }
   },
@@ -1121,24 +1083,7 @@
   "227": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalAttack": {
-        "now": 5,
-        "prev": 6
-      },
-      "cost": {
-        "now": 7,
-        "prev": 8
-      },
-      "originalCost": {
-        "now": 7,
-        "prev": 8
-      }
-    }
+    "changed": {}
   },
   "228": {
     "added": {},
@@ -1158,20 +1103,7 @@
   "236": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 7,
-        "prev": 6
-      },
-      "maxHp": {
-        "now": 7,
-        "prev": 6
-      },
-      "originalHp": {
-        "now": 7,
-        "prev": 6
-      }
-    }
+    "changed": {}
   },
   "237": {
     "added": {},
@@ -1861,7 +1793,12 @@
   "414": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Give all enemy monsters {{KR}}. {{KW:PROGRAM}} (2): Give them {{STATS:-1|-1}} (min. 1 {{HP}}).",
+        "prev": "{{KW:MAGIC}}: Give all enemy monsters {{KR}}. {{KW:PROGRAM}} (2): Give them {{STATS:-1|-1}}."
+      }
+    }
   },
   "415": {
     "added": {},
@@ -1996,16 +1933,7 @@
   "441": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 6,
-        "prev": 5
-      },
-      "originalAttack": {
-        "now": 6,
-        "prev": 5
-      }
-    }
+    "changed": {}
   },
   "442": {
     "added": {},
@@ -2766,9 +2694,9 @@
     "added": {},
     "removed": {},
     "changed": {
-      "transparency": {
-        "now": false,
-        "prev": true
+      "description": {
+        "now": "{{KW:TURN_START}}: Die to deal 3 {{DMG}} to all enemies.",
+        "prev": "{{KW:TRANSPARENCY}}. Whenever the opponent summons a monster, gain -1 {{ATK}}. At 2 {{ATK}} or less, kill this to deal 3 {{DMG}} to all enemies."
       }
     }
   },
@@ -2790,36 +2718,7 @@
   "597": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 10,
-        "prev": 13
-      },
-      "hp": {
-        "now": 10,
-        "prev": 13
-      },
-      "maxHp": {
-        "now": 10,
-        "prev": 13
-      },
-      "originalAttack": {
-        "now": 10,
-        "prev": 13
-      },
-      "originalHp": {
-        "now": 10,
-        "prev": 13
-      },
-      "cost": {
-        "now": 10,
-        "prev": 13
-      },
-      "originalCost": {
-        "now": 10,
-        "prev": 13
-      }
-    }
+    "changed": {}
   },
   "598": {
     "added": {},
@@ -2859,7 +2758,12 @@
   "605": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Draw up to 3 cards. {{KW:DELAY}}: Send any still in your hand back to your deck.",
+        "prev": "{{KW:DUST}}: Both players draw a card."
+      }
+    }
   },
   "606": {
     "added": {},
@@ -2895,25 +2799,9 @@
     "added": {},
     "removed": {},
     "changed": {
-      "attack": {
-        "now": 5,
-        "prev": 3
-      },
-      "hp": {
-        "now": 5,
-        "prev": 3
-      },
-      "maxHp": {
-        "now": 5,
-        "prev": 3
-      },
-      "originalAttack": {
-        "now": 5,
-        "prev": 3
-      },
-      "originalHp": {
-        "now": 5,
-        "prev": 3
+      "description": {
+        "now": "{{KW:DUST}}: Give all allies +2 {{HP}}.",
+        "prev": "After an ally monster dies (except {{CARD:612|1}}), summon a copy of it and {{KW:SILENCE}} this."
       }
     }
   },
@@ -2976,9 +2864,9 @@
     "added": {},
     "removed": {},
     "changed": {
-      "haste": {
-        "now": true,
-        "prev": false
+      "description": {
+        "now": "{{KW:HASTE}}. {{KW:MAGIC}}: Gain {{STATS:+1|+1}} for each other card with a base cost of 1 or more you played this turn.",
+        "prev": "Whenever you play a card with a base {{COST}} of 1 or more {{GOLD}}, gain {{STATS:+1|+1}}."
       }
     }
   },
@@ -3025,20 +2913,7 @@
   "633": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 3,
-        "prev": 2
-      },
-      "maxHp": {
-        "now": 3,
-        "prev": 2
-      },
-      "originalHp": {
-        "now": 3,
-        "prev": 2
-      }
-    }
+    "changed": {}
   },
   "634": {
     "added": {},
@@ -3718,28 +3593,7 @@
   "769": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 5,
-        "prev": 7
-      },
-      "hp": {
-        "now": 6,
-        "prev": 5
-      },
-      "maxHp": {
-        "now": 6,
-        "prev": 5
-      },
-      "originalAttack": {
-        "now": 5,
-        "prev": 7
-      },
-      "originalHp": {
-        "now": 6,
-        "prev": 5
-      }
-    }
+    "changed": {}
   },
   "770": {
     "added": {},
@@ -3834,28 +3688,7 @@
   "788": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 3,
-        "prev": 2
-      },
-      "hp": {
-        "now": 2,
-        "prev": 3
-      },
-      "maxHp": {
-        "now": 2,
-        "prev": 3
-      },
-      "originalAttack": {
-        "now": 3,
-        "prev": 2
-      },
-      "originalHp": {
-        "now": 2,
-        "prev": 3
-      }
-    }
+    "changed": {}
   },
   "789": {
     "added": {},
@@ -3875,7 +3708,12 @@
   "792": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Has +1 {{COST}} in hand for each spell you cast (min 2 {{GOLD}}). {{KW:MAGIC}}: Gain {{STATS:+1|+1}} for each and look at 3 spells with equal {{COST}}. Cast one on the monster in front.",
+        "prev": "Has +1 {{COST}} in hand for each spell you cast (min 2 {{GOLD}}). {{KW:MAGIC}}: Gain {{STATS:+1|+1}} for each and look at 2 spells with equal {{COST}}. Cast one on the monster in front."
+      }
+    }
   },
   "793": {
     "added": {},
@@ -4105,16 +3943,7 @@
   "838": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 12,
-        "prev": 15
-      },
-      "originalCost": {
-        "now": 12,
-        "prev": 15
-      }
-    }
+    "changed": {}
   },
   "839": {
     "added": {},
@@ -4162,10 +3991,13 @@
     "changed": {}
   },
   "848": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:DODGE}} (3). {{KW:MAGIC}}: Summon/Cast a random {{RARITY:TOKEN}} card.",
+        "prev": ""
+      }
+    }
   }
 }

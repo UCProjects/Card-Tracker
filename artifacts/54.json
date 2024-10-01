@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "Whenever you take {{DMG}} during the enemy turn, gain counters equal to {{DMG}} taken. At 10 counters, earn 2 {{GOLD}}."
+    "description": "Whenever you take {{DMG}} during the enemy turn, gain counters equal to {{DMG}} taken. At 12 counters, earn 2 {{GOLD}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Whenever you take {{DMG}} during the enemy turn, gain counters equal to {{DMG}} taken. At 12 counters, earn 2 {{GOLD}}.",
+        "prev": "Whenever you take {{DMG}} during the enemy turn, gain counters equal to {{DMG}} taken. At 10 counters, earn 2 {{GOLD}}."
+      }
+    }
   }
 }

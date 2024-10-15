@@ -40,13 +40,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": ""
+    "description": "{{KW:MAGIC}}: Add 3 different non-{{KW:GENERATED}} cards costing 3 or less {{GOLD}} from your dustpile to your hand with -3 {{COST}}."
   },
   "diffs": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Add 3 different non-{{KW:GENERATED}} cards costing 3 or less {{GOLD}} from your dustpile to your hand with -3 {{COST}}.",
+        "prev": ""
+      }
+    }
   }
 }

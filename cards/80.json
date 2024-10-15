@@ -25,11 +25,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "Choose an enemy monster. Summon 2 random monsters with 7 or less base {{COST}} from your deck to attack it."
+    "description": "Choose an enemy monster. Summon two random monsters from your deck costing 5-7 {{GOLD}} to attack it."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Choose an enemy monster. Summon two random monsters from your deck costing 5-7 {{GOLD}} to attack it.",
+        "prev": "Choose an enemy monster. Summon 2 random monsters with 7 or less base {{COST}} from your deck to attack it."
+      }
+    }
   }
 }

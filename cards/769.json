@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 769,
     "fixedId": 769,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:HASTE}}. {{KW:MAGIC}}: {{KW:SILENCE}} a monster, then give it {{STATS:-2|-1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

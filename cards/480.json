@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 480,
     "fixedId": 480,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Summon a {{CARD:312|1}} for every 3 {{TRIBE:PIECE|2}} in your dustpile and trigger their {{KW:MAGIC}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

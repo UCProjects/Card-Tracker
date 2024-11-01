@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 782,
     "fixedId": 782,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:NEED}}: Your dustpile has monsters costing from 1 to 10. {{KW:MAGIC}}: {{KW:BURN}} them to add 3 {{CARD:783|3}} to your deck."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

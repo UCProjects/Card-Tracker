@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 513,
     "fixedId": 513,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:DUST}}: Deal 1 {{DMG}} to a random enemy monster and the opponent."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

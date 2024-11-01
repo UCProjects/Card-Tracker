@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 685,
     "fixedId": 685,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "{{KW:MAGIC}}: Summon a {{STATS:1|1}} exact copy of a {{TRIBE:PLUG|1}} from your hand. Copy any stat buffs it had."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 530,
     "fixedId": 530,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:DODGE}} (1). {{KW:HASTE}}. Whenever this attacks and kills a monster, deal 1 {{DMG}} to a random enemy monster."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

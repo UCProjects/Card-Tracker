@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 27,
     "fixedId": 27,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:MAGIC}}: Give all monsters in your hand {{STATS:-1|-1|-1}} (min {{STATS:1|1}})."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

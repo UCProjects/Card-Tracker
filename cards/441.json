@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 441,
     "fixedId": 441,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "Whenever this takes {{DMG}}, {{KW:SWITCH}}: Gain {{SWITCH_LEFT:1|+1 {{KW:DODGE}}}} or {{SWITCH_RIGHT:1|{{KW:TRANSPARENCY}}}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

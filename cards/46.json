@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 46,
     "fixedId": 46,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "{{KW:MAGIC}}: If you have an ally {{CARD:47|1}}, give all ally {{TRIBE:DOG|2}} on board and in hand {{STATS:+1|+1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

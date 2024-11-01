@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 215,
     "fixedId": 215,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:MAGIC}}: Look at 2 other cheapest monsters in your dustpile and choose one to {{KW:CATCH}}. {{KW:DUST}}: Release it."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

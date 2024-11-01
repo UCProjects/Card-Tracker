@@ -1,0 +1,36 @@
+{
+  "card": {
+    "soul": {
+      "id": 6,
+      "name": "PATIENCE"
+    },
+    "id": 861,
+    "fixedId": 861,
+    "typeCard": 1,
+    "name": "Oasis",
+    "image": "Oasis",
+    "baseImage": "Oasis",
+    "cost": 7,
+    "rarity": "RARE",
+    "originalCost": 7,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "UTY",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "bullseyeEnabled": false,
+    "loop": 0,
+    "program": 0,
+    "description": "Send your hand to your deck. Add 6 {{CARD:552|1}} to your hand. {{KW:DELAY}}: Burn any still in your hand to heal 3 {{HP}} for each."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

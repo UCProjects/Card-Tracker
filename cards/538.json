@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": true,
+    "wanted": false,
     "id": 538,
     "fixedId": 538,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:SUPPORT}}: Kill this to give 2 random monsters in your hand {{STATS:+1|+1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

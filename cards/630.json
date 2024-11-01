@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 630,
     "fixedId": 630,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:TURN_END}}: Turn the cheapest non-{{KW:GENERATED}} card in your hand into a {{CARD:631|1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

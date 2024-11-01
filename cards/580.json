@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 580,
     "fixedId": 580,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:TAUNT}}. {{KW:DELAY}}: If you have 3 or more 6-{{COST}} monsters in your hand or dustpile, heal 5 {{HP}} to you."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

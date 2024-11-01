@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 200,
     "fixedId": 200,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "{{KW:CHARGE}}. {{KW:MAGIC}}: Add a copy of all other different {{TRIBE:TEMMIE|2}} from your dustpile to your hand (from cheapest to most expensive)."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

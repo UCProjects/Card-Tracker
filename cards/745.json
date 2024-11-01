@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 745,
     "fixedId": 745,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:MAGIC}}: Add a copy of the most expensive other non-{{RARITY:DETERMINATION}} monster in the enemy hand to your hand."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

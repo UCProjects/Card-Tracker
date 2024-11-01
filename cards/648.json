@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": true,
+    "wanted": false,
     "id": 648,
     "fixedId": 648,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:TURN_END}}: Give all other ally monsters {{KW:TAUNT}}. {{KW:SUPPORT}}: Turn into {{CARD:647|1}} with the same base stats as this."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

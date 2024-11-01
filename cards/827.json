@@ -1,14 +1,18 @@
 {
   "card": {
+    "soul": {
+      "id": 3,
+      "name": "INTEGRITY"
+    },
     "id": 827,
     "fixedId": 827,
     "typeCard": 1,
     "name": "Lasso",
     "image": "Lasso",
     "baseImage": "Lasso",
-    "cost": 0,
-    "rarity": "TOKEN",
-    "originalCost": 0,
+    "cost": 2,
+    "rarity": "RARE",
+    "originalCost": 2,
     "shiny": false,
     "quantity": 1,
     "extension": "UTY",
@@ -20,11 +24,33 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "Look at the enemy hand. Choose a non-{{RARITY:DETERMINATION}} monster to summon and {{KW:PARALYZE}}."
+    "description": "Summon the cheapest monster from the enemy hand. {{KW:PARALYZE}} it and make it {{KW:WANTED}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "soul": {
+        "id": 3,
+        "name": "INTEGRITY"
+      }
+    },
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 2,
+        "prev": 0
+      },
+      "rarity": {
+        "now": "RARE",
+        "prev": "TOKEN"
+      },
+      "originalCost": {
+        "now": 2,
+        "prev": 0
+      },
+      "description": {
+        "now": "Summon the cheapest monster from the enemy hand. {{KW:PARALYZE}} it and make it {{KW:WANTED}}.",
+        "prev": "Look at the enemy hand. Choose a non-{{RARITY:DETERMINATION}} monster to summon and {{KW:PARALYZE}}."
+      }
+    }
   }
 }

@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 472,
     "fixedId": 472,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:MAGIC}}: {{KW:CATCH}} a monster. {{KW:DUST}}: Release it. {{KW:TURN_START}}: {{KW:SILENCE}} this and add a {{CARD:725|1}} to your hand."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

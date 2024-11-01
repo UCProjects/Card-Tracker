@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 564,
     "fixedId": 564,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:NEED}}: 6 or less cards in your deck. {{KW:MAGIC}}: Summon a {{STATS:5|5}} {{CARD:431|1}} and two {{STATS:3|3}} {{CARD:459|2}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

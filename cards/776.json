@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 776,
     "fixedId": 776,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Give a random {{RARITY:DETERMINATION}}, {{RARITY:LEGENDARY}} and {{RARITY:TOKEN}} card in your hand or deck -2 {{COST}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

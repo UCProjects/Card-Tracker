@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 400,
     "fixedId": 400,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:TURN_END}}: Send the most expensive card in your hand to your deck and draw a card."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

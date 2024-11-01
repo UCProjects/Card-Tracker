@@ -10,9 +10,9 @@
     "name": "Vasebreaker",
     "image": "Vasebreaker",
     "baseImage": "Vasebreaker",
-    "cost": 2,
+    "cost": 1,
     "rarity": "RARE",
-    "originalCost": 2,
+    "originalCost": 1,
     "target": "ENEMY_MONSTER",
     "shiny": false,
     "quantity": 1,
@@ -23,13 +23,30 @@
     "playedTurn": 0,
     "ownerId": 0,
     "bullseyeEnabled": false,
-    "loop": 1,
+    "loop": 0,
     "program": 0,
-    "description": "{{KW:LOOP}} (1). Deal 1 {{DMG}} to an enemy monster. If it died, summon a {{CARD:701|1}}."
+    "description": "Deal 1 {{DMG}} to an enemy monster. If it died, summon a {{CARD:701|1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 1,
+        "prev": 2
+      },
+      "originalCost": {
+        "now": 1,
+        "prev": 2
+      },
+      "loop": {
+        "now": 0,
+        "prev": 1
+      },
+      "description": {
+        "now": "Deal 1 {{DMG}} to an enemy monster. If it died, summon a {{CARD:701|1}}.",
+        "prev": "{{KW:LOOP}} (1). Deal 1 {{DMG}} to an enemy monster. If it died, summon a {{CARD:701|1}}."
+      }
+    }
   }
 }

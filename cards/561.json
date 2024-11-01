@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 561,
     "fixedId": 561,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "Whenever you summon a monster costing 6 or more {{GOLD}}, trigger this monster's {{KW:MAGIC}}. {{KW:MAGIC}}: Deal 1 {{DMG}} to all enemies."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

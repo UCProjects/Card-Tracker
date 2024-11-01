@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 169,
     "fixedId": 169,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:MAGIC}}: Summon a {{CARD:357|1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

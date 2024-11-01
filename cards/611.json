@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 611,
     "fixedId": 611,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:HASTE}}. {{KW:DUST}}: Give all ally {{TRIBE:DOG|2}} {{STATS:+1|+1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

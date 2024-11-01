@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 167,
     "fixedId": 167,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "Whenever this takes {{DMG}}, give a random card in your hand -1 {{COST}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

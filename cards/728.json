@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 728,
     "fixedId": 728,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "{{KW:MAGIC}}: Add {{ARTIFACT:47}}. {{KW:BURN}} 18 {{TRIBE:PIECE|18}} in your dustpile to fill your hand with {{CARD:312|2}} with +3 {{ATK}} and {{KW:DODGE}} (1)."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

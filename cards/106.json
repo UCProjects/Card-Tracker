@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 106,
     "fixedId": 106,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "Instead of dying, {{KW:BURN}} 5 random monsters in your dustpile to return with {{STATS:-1|-2}}. {{KW:MAGIC}}: Gain {{KW:TAUNT}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

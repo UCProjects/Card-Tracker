@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 632,
     "fixedId": 632,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "This has +2 {{ATK}} on the enemy turn and takes no {{DMG}} while attacking."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 163,
     "fixedId": 163,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:HASTE}}. Whenever this takes {{DMG}}, heal the {{DMG}} taken as {{HP}} to you."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 494,
     "fixedId": 494,
     "typeCard": 0,
@@ -46,7 +47,9 @@
     "description": "{{KW:MAGIC}}: Deal its {{ATK}} as {{DMG}} to an enemy monster."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

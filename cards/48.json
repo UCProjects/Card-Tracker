@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 48,
     "fixedId": 48,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: If you have a {{TRIBE:DOG|1}} in your hand, gain +3 {{HP}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

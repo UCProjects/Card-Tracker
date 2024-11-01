@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 496,
     "fixedId": 496,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "Whenever an ally {{TRIBE:SNAIL|1}} dies, draw a card."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

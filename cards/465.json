@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 465,
     "fixedId": 465,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "Whenever a card is played, give its opponent +1 {{GOLD}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

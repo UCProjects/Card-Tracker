@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 317,
     "fixedId": 317,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "{{KW:DUST}}: Add 2 {{CARD:375|2}} with {{KW:HASTE}} to your hand. {{KW:SYNERGY}}: Gain {{KW:HASTE}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

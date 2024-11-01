@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 626,
     "fixedId": 626,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:NEED}}: You have played 8 other non-{{RARITY:TOKEN}} cards this turn. {{KW:MAGIC}}: Deal 9 {{DMG}} to a monster and the opponent."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

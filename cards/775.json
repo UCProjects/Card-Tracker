@@ -20,6 +20,7 @@
     "candy": true,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 775,
     "fixedId": 775,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:DISARMED}}. {{KW:CANDY}}. After you cast a spell with a base {{cost}} of 2 or more {{GOLD}}, attack the lowest {{HP}} enemy monster."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

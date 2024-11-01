@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 237,
     "fixedId": 237,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:TURBO}}: If this is {{KW:GENERATED}}, deal 4 {{DMG}} to you. {{KW:DUST}}: Add a {{CARD:237|1}} to the enemy deck."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 550,
     "fixedId": 550,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "{{KW:HASTE}}. {{KW:DUST}}: Add a silenced {{CARD:550|1}} with {{STATS:+3|+3|+3}} and {{KW:HASTE}} to your deck."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

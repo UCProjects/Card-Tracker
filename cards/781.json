@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 781,
     "fixedId": 781,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:DUST}}: Summon 2 random monsters from your hand with a base {{COST}} of 3 or less."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

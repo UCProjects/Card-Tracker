@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 492,
     "fixedId": 492,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "{{KW:HASTE}}. {{KW:MAGIC}}: Gain +1 {{ATK}} for every other ally {{TRIBE:SNAIL|1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

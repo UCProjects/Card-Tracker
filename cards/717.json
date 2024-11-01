@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 717,
     "fixedId": 717,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Give your opponent {{ARTIFACT:46}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

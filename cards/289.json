@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 289,
     "fixedId": 289,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:HASTE}}. {{KW:MAGIC}}: {{KW:CATCH}} an ally monster. {{KW:DUST}}: Release it to your deck with {{STATS:+3|+3}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

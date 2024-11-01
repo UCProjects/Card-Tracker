@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 226,
     "fixedId": 226,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Choose a card in your hand to {{KW:BURN}} it."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

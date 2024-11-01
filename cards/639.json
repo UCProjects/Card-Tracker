@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 639,
     "fixedId": 639,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: {{KW:BURN}} an ally monster to gain +3 {{HP}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

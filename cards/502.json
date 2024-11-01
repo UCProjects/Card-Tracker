@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 502,
     "fixedId": 502,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:MAGIC}}: {{KW:CATCH}} a copy of a non-{{RARITY:DETERMINATION}} ally monster. {{KW:PROGRAM}} (2): Gain {{KW:HASTE}}. {{KW:DUST}}: Release a {{STATS:1|1|1}} copy of it to your hand."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

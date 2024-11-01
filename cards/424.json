@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": false,
     "supportEnabled": false,
+    "wanted": false,
     "id": 424,
     "fixedId": 424,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Summon two {{CARD:355|2}}. {{KW:SYNERGY}}: Summon two {{STATS:2|2}} {{CARD:355|2}} instead."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

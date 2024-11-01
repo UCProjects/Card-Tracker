@@ -20,6 +20,7 @@
     "candy": false,
     "shockEnabled": true,
     "supportEnabled": true,
+    "wanted": false,
     "id": 807,
     "fixedId": 807,
     "typeCard": 0,
@@ -43,7 +44,9 @@
     "description": "{{KW:MAGIC}}, {{KW:DUST}}, {{KW:SHOCK}}, {{KW:SUPPORT}}, and {{KW:TURN_END}}: Add a {{CARD:665|1}} to the enemy deck."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "wanted": false
+    },
     "removed": {},
     "changed": {}
   }

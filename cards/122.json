@@ -44,23 +44,8 @@
     "description": "{{KW:MAGIC}}: Give +1 {{HP}} to monsters left of this and +1 {{ATK}} to monsters right of this."
   },
   "diffs": {
-    "added": {
-      "wanted": false
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 3,
-        "prev": 2
-      },
-      "maxHp": {
-        "now": 3,
-        "prev": 2
-      },
-      "originalHp": {
-        "now": 3,
-        "prev": 2
-      }
-    }
+    "changed": {}
   }
 }

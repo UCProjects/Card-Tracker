@@ -44,19 +44,8 @@
     "description": "{{KW:TURBO}}: If you have 6 or less cards in your hand, draw a card."
   },
   "diffs": {
-    "added": {
-      "wanted": false
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 5,
-        "prev": 4
-      },
-      "originalAttack": {
-        "now": 5,
-        "prev": 4
-      }
-    }
+    "changed": {}
   }
 }

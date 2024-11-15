@@ -44,23 +44,8 @@
     "description": "Whenever you kill a {{KW:WANTED}} monster, trigger this {{KW:MAGIC}}. {{KW:MAGIC}}: Add a {{CARD:855|1}} to your hand."
   },
   "diffs": {
-    "added": {
-      "wanted": false
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 10,
-        "prev": 11
-      },
-      "originalCost": {
-        "now": 10,
-        "prev": 11
-      },
-      "description": {
-        "now": "Whenever you kill a {{KW:WANTED}} monster, trigger this {{KW:MAGIC}}. {{KW:MAGIC}}: Add a {{CARD:855|1}} to your hand.",
-        "prev": "Time for a Dual! {{KW:MAGIC}}: Give both players a {{CARD:827|1}}."
-      }
-    }
+    "changed": {}
   }
 }

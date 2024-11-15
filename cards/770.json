@@ -45,23 +45,8 @@
     "description": "{{KW:MAGIC}}: Return another non-{{RARITY:DETERMINATION}} ally monster to your hand with -8 {{COST}}. {{KW:DELAY}}: {{KW:BURN}} it if it's not on the board."
   },
   "diffs": {
-    "added": {
-      "wanted": false
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 4,
-        "prev": 3
-      },
-      "maxHp": {
-        "now": 4,
-        "prev": 3
-      },
-      "originalHp": {
-        "now": 4,
-        "prev": 3
-      }
-    }
+    "changed": {}
   }
 }

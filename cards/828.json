@@ -45,19 +45,8 @@
     "description": "{{KW:TAUNT}}. Whenever an enemy monster is played or attacks during the enemy turn, give the opponent -2 {{HP}}. {{KW:MAGIC}}: {{KW:PARALYZE}} an enemy monster."
   },
   "diffs": {
-    "added": {
-      "wanted": false
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "taunt": {
-        "now": true,
-        "prev": false
-      },
-      "description": {
-        "now": "{{KW:TAUNT}}. Whenever an enemy monster is played or attacks during the enemy turn, give the opponent -2 {{HP}}. {{KW:MAGIC}}: {{KW:PARALYZE}} an enemy monster.",
-        "prev": "Whenever an enemy monster is played or attacks during the enemy turn, give the opponent -2 {{HP}}. {{KW:MAGIC}}: {{KW:PARALYZE}} an enemy monster."
-      }
-    }
+    "changed": {}
   }
 }

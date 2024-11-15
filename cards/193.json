@@ -44,19 +44,8 @@
     "description": "{{KW:MAGIC}}: Turn all spells in your hand into other random spells. Give them -1 {{COST}}."
   },
   "diffs": {
-    "added": {
-      "wanted": false
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 5,
-        "prev": 4
-      },
-      "originalAttack": {
-        "now": 5,
-        "prev": 4
-      }
-    }
+    "changed": {}
   }
 }

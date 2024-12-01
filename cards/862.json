@@ -1,0 +1,53 @@
+{
+  "card": {
+    "attack": 7,
+    "hp": 8,
+    "maxHp": 8,
+    "originalAttack": 7,
+    "originalHp": 8,
+    "dodge": 0,
+    "armor": false,
+    "paralyzed": 0,
+    "silence": false,
+    "kr": false,
+    "burn": 0,
+    "cantAttack": false,
+    "charge": false,
+    "taunt": false,
+    "invulnerable": false,
+    "haste": true,
+    "transparency": false,
+    "candy": false,
+    "shockEnabled": false,
+    "supportEnabled": false,
+    "wanted": false,
+    "id": 862,
+    "fixedId": 862,
+    "typeCard": 0,
+    "name": "Arcade Samurai",
+    "image": "Arcade_Samurai",
+    "baseImage": "Arcade_Samurai",
+    "cost": 6,
+    "rarity": "EPIC",
+    "originalCost": 6,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "UTY",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "bullseyeEnabled": false,
+    "loop": 0,
+    "program": 0,
+    "description": ""
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

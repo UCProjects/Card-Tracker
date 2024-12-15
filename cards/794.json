@@ -41,23 +41,15 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:TAUNT}}. {{KW:NEED}}: You Played 7+ Unique {{RARITY:TOKEN}} Cards This Game. {{KW:MAGIC}}: {{KW:BURN}} Your Hand And Deck To Add {{CARD:795|1}} To Your Hand. Equip {{ARTIFACT:63}}."
+    "description": "{{KW:TAUNT}}. {{KW:NEED}}: You Played 7+ Different {{RARITY:TOKEN}} Cards This Game. {{KW:MAGIC}}: {{KW:ERASE}} Your Hand And Deck To Add {{CARD:795|1}} To Your Hand And Equip {{ARTIFACT:63}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
-      "hp": {
-        "now": 10,
-        "prev": 15
-      },
-      "maxHp": {
-        "now": 10,
-        "prev": 15
-      },
-      "originalHp": {
-        "now": 10,
-        "prev": 15
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:NEED}}: You Played 7+ Different {{RARITY:TOKEN}} Cards This Game. {{KW:MAGIC}}: {{KW:ERASE}} Your Hand And Deck To Add {{CARD:795|1}} To Your Hand And Equip {{ARTIFACT:63}}.",
+        "prev": "{{KW:TAUNT}}. {{KW:NEED}}: You Played 7+ Unique {{RARITY:TOKEN}} Cards This Game. {{KW:MAGIC}}: {{KW:BURN}} Your Hand And Deck To Add {{CARD:795|1}} To Your Hand. Equip {{ARTIFACT:63}}."
       }
     }
   }

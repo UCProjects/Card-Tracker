@@ -25,11 +25,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "Set a monster's {{ATK}} to 3 and {{HP}} to 2."
+    "description": "Set a monster's stats to {{STATS:3|2}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Set a monster's stats to {{STATS:3|2}}.",
+        "prev": "Set a monster's {{ATK}} to 3 and {{HP}} to 2."
+      }
+    }
   }
 }

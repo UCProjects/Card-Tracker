@@ -24,11 +24,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:DELAY}}: Add the {{ARTIFACT:37}} artifact. If you have it, trigger its {{KW:TURN_END}} until it has no counters, then add six."
+    "description": "{{KW:DELAY}}: Equip the {{ARTIFACT:37}} artifact. If you have it, trigger its {{KW:TURN_END}} until it has no counters, then add 6."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:DELAY}}: Equip the {{ARTIFACT:37}} artifact. If you have it, trigger its {{KW:TURN_END}} until it has no counters, then add 6.",
+        "prev": "{{KW:DELAY}}: Add the {{ARTIFACT:37}} artifact. If you have it, trigger its {{KW:TURN_END}} until it has no counters, then add six."
+      }
+    }
   }
 }

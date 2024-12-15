@@ -41,11 +41,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: Add 3 different non-{{KW:GENERATED}} cards costing 3 or less {{GOLD}} from your dustpile to your hand with -3 {{COST}}."
+    "description": "{{KW:MAGIC}}: {{KW:SWITCH}}: Send the 3 {{SWITCH_LEFT:1|most}} or {{SWITCH_RIGHT:1|least}} expensive non-{{RARITY:DETERMINATION}} non-{{KW:GENERATED}} monsters from your dustpile to your hand with -3 {{COST}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: {{KW:SWITCH}}: Send the 3 {{SWITCH_LEFT:1|most}} or {{SWITCH_RIGHT:1|least}} expensive non-{{RARITY:DETERMINATION}} non-{{KW:GENERATED}} monsters from your dustpile to your hand with -3 {{COST}}.",
+        "prev": "{{KW:MAGIC}}: Add 3 different non-{{KW:GENERATED}} cards costing 3 or less {{GOLD}} from your dustpile to your hand with -3 {{COST}}."
+      }
+    }
   }
 }

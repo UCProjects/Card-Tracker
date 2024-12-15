@@ -24,19 +24,15 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "Summon two {{STATS:1|1}} enemy {{CARD:490|2}} for the opponent."
+    "description": "Summon a {{CARD:490|1}} for the opponent and give it {{KR}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
-      "cost": {
-        "now": 1,
-        "prev": 2
-      },
-      "originalCost": {
-        "now": 1,
-        "prev": 2
+      "description": {
+        "now": "Summon a {{CARD:490|1}} for the opponent and give it {{KR}}.",
+        "prev": "Summon two {{STATS:1|1}} enemy {{CARD:490|2}} for the opponent."
       }
     }
   }

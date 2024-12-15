@@ -24,11 +24,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:BURN}} a card in your hand. Draw 3 cards."
+    "description": "Choose a card in your hand to {{KW:ERASE}}. Draw 3 cards."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Choose a card in your hand to {{KW:ERASE}}. Draw 3 cards.",
+        "prev": "{{KW:BURN}} a card in your hand. Draw 3 cards."
+      }
+    }
   }
 }

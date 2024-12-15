@@ -41,31 +41,15 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:DUST}}: Add a copy of this to your hand with {{STATS:-1|-1|-1}} base stats."
+    "description": "{{KW:DUST}}: Add a copy of this to your hand with -1 base {{COST}} and -1 base {{HP}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
-      "attack": {
-        "now": 4,
-        "prev": 3
-      },
-      "hp": {
-        "now": 3,
-        "prev": 4
-      },
-      "maxHp": {
-        "now": 3,
-        "prev": 4
-      },
-      "originalAttack": {
-        "now": 4,
-        "prev": 3
-      },
-      "originalHp": {
-        "now": 3,
-        "prev": 4
+      "description": {
+        "now": "{{KW:DUST}}: Add a copy of this to your hand with -1 base {{COST}} and -1 base {{HP}}.",
+        "prev": "{{KW:DUST}}: Add a copy of this to your hand with {{STATS:-1|-1|-1}} base stats."
       }
     }
   }

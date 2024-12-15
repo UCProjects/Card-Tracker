@@ -41,11 +41,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: {{KW:BURN}} up to 9 monsters in your dustpile. Draw a card for each 3 burned."
+    "description": "{{KW:MAGIC}}: {{KW:ERASE}} up to 9 monsters in your dustpile. Draw a card for each 3 erased."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: {{KW:ERASE}} up to 9 monsters in your dustpile. Draw a card for each 3 erased.",
+        "prev": "{{KW:MAGIC}}: {{KW:BURN}} up to 9 monsters in your dustpile. Draw a card for each 3 burned."
+      }
+    }
   }
 }

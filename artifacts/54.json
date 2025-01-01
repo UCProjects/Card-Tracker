@@ -13,11 +13,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "Whenever you take {{DMG}} during the enemy turn, gain counters equal to {{DMG}} taken. When this reaches 12 or more counters, earn 2 {{GOLD}} and reset to 0 counters.",
-        "prev": "Whenever you take {{DMG}} during the enemy turn, gain counters equal to {{DMG}} taken. At 12 counters, earn 2 {{GOLD}}."
-      }
-    }
+    "changed": {}
   }
 }

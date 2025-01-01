@@ -1,10 +1,10 @@
 {
   "card": {
     "attack": 3,
-    "hp": 6,
-    "maxHp": 6,
+    "hp": 7,
+    "maxHp": 7,
     "originalAttack": 3,
-    "originalHp": 6,
+    "originalHp": 7,
     "dodge": 0,
     "armor": false,
     "paralyzed": 0,
@@ -15,7 +15,7 @@
     "charge": false,
     "taunt": false,
     "invulnerable": false,
-    "haste": false,
+    "haste": true,
     "transparency": false,
     "candy": false,
     "shockEnabled": false,
@@ -27,9 +27,9 @@
     "name": "Recycle Bin",
     "image": "Recycle_Bin",
     "baseImage": "Recycle_Bin",
-    "cost": 4,
+    "cost": 5,
     "rarity": "RARE",
-    "originalCost": 4,
+    "originalCost": 5,
     "shiny": false,
     "quantity": 1,
     "extension": "BASE",
@@ -41,11 +41,40 @@
     "bullseyeEnabled": false,
     "loop": 1,
     "program": 0,
-    "description": "{{KW:LOOP}} (1). {{KW:DELAY}}: {{KW:SWITCH}}: Turn the copy into a spell with a {{COST}} equal to this card's {{SWITCH_LEFT:1|{{ATK}}}} or {{SWITCH_RIGHT:1|{{HP}}}}."
+    "description": "{{KW:HASTE}}. {{KW:LOOP}} (1). {{KW:DELAY}}: {{KW:SWITCH}}: Turn the copy into a spell with a cost equal to this card's {{SWITCH_LEFT:1|{{ATK}}}} or {{SWITCH_RIGHT:1|{{HP}}}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 7,
+        "prev": 6
+      },
+      "maxHp": {
+        "now": 7,
+        "prev": 6
+      },
+      "originalHp": {
+        "now": 7,
+        "prev": 6
+      },
+      "haste": {
+        "now": true,
+        "prev": false
+      },
+      "cost": {
+        "now": 5,
+        "prev": 4
+      },
+      "originalCost": {
+        "now": 5,
+        "prev": 4
+      },
+      "description": {
+        "now": "{{KW:HASTE}}. {{KW:LOOP}} (1). {{KW:DELAY}}: {{KW:SWITCH}}: Turn the copy into a spell with a cost equal to this card's {{SWITCH_LEFT:1|{{ATK}}}} or {{SWITCH_RIGHT:1|{{HP}}}}.",
+        "prev": "{{KW:LOOP}} (1). {{KW:DELAY}}: {{KW:SWITCH}}: Turn the copy into a spell with a {{COST}} equal to this card's {{SWITCH_LEFT:1|{{ATK}}}} or {{SWITCH_RIGHT:1|{{HP}}}}."
+      }
+    }
   }
 }

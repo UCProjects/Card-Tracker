@@ -10,9 +10,10 @@
     "name": "Strafe",
     "image": "Strafe",
     "baseImage": "Strafe",
-    "cost": 4,
+    "cost": 6,
     "rarity": "COMMON",
-    "originalCost": 4,
+    "originalCost": 6,
+    "target": "ENEMY_MONSTER",
     "shiny": false,
     "quantity": 1,
     "extension": "BASE",
@@ -24,11 +25,26 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "Deal {{DMG:2}} to all enemy monsters."
+    "description": "Deal 6 {{DMG}} to an enemy monster. Excess {{DMG}} is dealt to its adjacent monsters."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "target": "ENEMY_MONSTER"
+    },
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 6,
+        "prev": 4
+      },
+      "originalCost": {
+        "now": 6,
+        "prev": 4
+      },
+      "description": {
+        "now": "Deal 6 {{DMG}} to an enemy monster. Excess {{DMG}} is dealt to its adjacent monsters.",
+        "prev": "Deal {{DMG:2}} to all enemy monsters."
+      }
+    }
   }
 }

@@ -67,20 +67,7 @@
   "14": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 5,
-        "prev": 6
-      },
-      "maxHp": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalHp": {
-        "now": 5,
-        "prev": 6
-      }
-    }
+    "changed": {}
   },
   "15": {
     "added": {},
@@ -175,7 +162,18 @@
   "33": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "tribes": {
+        "now": [
+          "DOG",
+          "AMALGAMATE"
+        ],
+        "prev": [
+          "AMALGAMATE",
+          "DOG"
+        ]
+      }
+    }
   },
   "34": {
     "added": {},
@@ -183,12 +181,12 @@
     "changed": {
       "tribes": {
         "now": [
-          "AMALGAMATE",
-          "FROGGIT"
-        ],
-        "prev": [
           "FROGGIT",
           "AMALGAMATE"
+        ],
+        "prev": [
+          "AMALGAMATE",
+          "FROGGIT"
         ]
       }
     }
@@ -196,7 +194,18 @@
   "35": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "tribes": {
+        "now": [
+          "MOLD",
+          "AMALGAMATE"
+        ],
+        "prev": [
+          "AMALGAMATE",
+          "MOLD"
+        ]
+      }
+    }
   },
   "36": {
     "added": {},
@@ -204,12 +213,12 @@
     "changed": {
       "tribes": {
         "now": [
-          "AMALGAMATE",
-          "PLANT"
-        ],
-        "prev": [
           "PLANT",
           "AMALGAMATE"
+        ],
+        "prev": [
+          "AMALGAMATE",
+          "PLANT"
         ]
       }
     }
@@ -217,12 +226,7 @@
   "37": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:MAGIC}} and {{KW:DUST}}: Draw a different {{TRIBE:MOLD|1}} and give it +1 {{ATK}}.",
-        "prev": "{{KW:MAGIC}} and {{KW:DUST}}: Draw a different {{TRIBE:MOLD|1}} and give it +1 {{HP}}."
-      }
-    }
+    "changed": {}
   },
   "38": {
     "added": {},
@@ -312,16 +316,7 @@
   "55": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 9,
-        "prev": 10
-      },
-      "originalCost": {
-        "now": 9,
-        "prev": 10
-      }
-    }
+    "changed": {}
   },
   "56": {
     "added": {},
@@ -496,16 +491,7 @@
   "90": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 6,
-        "prev": 7
-      },
-      "originalCost": {
-        "now": 6,
-        "prev": 7
-      }
-    }
+    "changed": {}
   },
   "91": {
     "added": {},
@@ -538,24 +524,9 @@
     "changed": {}
   },
   "97": {
-    "added": {
-      "target": "ENEMY_MONSTER"
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 6,
-        "prev": 4
-      },
-      "originalCost": {
-        "now": 6,
-        "prev": 4
-      },
-      "description": {
-        "now": "Deal 6 {{DMG}} to an enemy monster. Excess {{DMG}} is dealt to its adjacent monsters.",
-        "prev": "Deal {{DMG:2}} to all enemy monsters."
-      }
-    }
+    "changed": {}
   },
   "98": {
     "added": {},
@@ -860,16 +831,7 @@
   "163": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 2,
-        "prev": 1
-      },
-      "originalAttack": {
-        "now": 2,
-        "prev": 1
-      }
-    }
+    "changed": {}
   },
   "164": {
     "added": {},
@@ -984,12 +946,7 @@
   "186": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:TAUNT}}. {{KW:LOOP}} (1). {{KW:DELAY}}: Send the copy to your deck with {{STATS:+1|+1}}.",
-        "prev": "{{KW:TAUNT}}. {{KW:LOOP}} (1). {{KW:MAGIC}}: Send the copy to your deck with {{STATS:+1|+1}}."
-      }
-    }
+    "changed": {}
   },
   "187": {
     "added": {},
@@ -1019,24 +976,7 @@
   "194": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 4,
-        "prev": 5
-      },
-      "maxHp": {
-        "now": 4,
-        "prev": 5
-      },
-      "originalHp": {
-        "now": 4,
-        "prev": 5
-      },
-      "description": {
-        "now": "{{KW:MAGIC}}: {{KW:ERASE}} an ally monster to gain {{STATS:+1|+1}}, then add an exact copy of this to your hand with 5 {{COST}}.",
-        "prev": "{{KW:MAGIC}}: Kill an ally monster to gain {{KW:HASTE}} and {{KW:ARMOR}}."
-      }
-    }
+    "changed": {}
   },
   "195": {
     "added": {},
@@ -1436,12 +1376,7 @@
   "293": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:HASTE}}. {{KW:MAGIC}}: If there are 7 or more monsters in the enemy dustpile, gain +2 {{ATK}}.",
-        "prev": "{{KW:HASTE}}. {{KW:MAGIC}}: If there are 7 or more monsters in the enemy dustpile, gain +1 {{ATK}}."
-      }
-    }
+    "changed": {}
   },
   "294": {
     "added": {},
@@ -1494,16 +1429,9 @@
     "changed": {}
   },
   "306": {
-    "added": {
-      "target": "MONSTER"
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:CANDY}}. {{KW:MAGIC}}: Give a monster {{KW:CANDY}}.",
-        "prev": "{{KW:CANDY}}."
-      }
-    }
+    "changed": {}
   },
   "307": {
     "added": {},
@@ -2253,24 +2181,7 @@
   "490": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 2,
-        "prev": 1
-      },
-      "maxHp": {
-        "now": 2,
-        "prev": 1
-      },
-      "originalHp": {
-        "now": 2,
-        "prev": 1
-      },
-      "description": {
-        "now": "{{KW:DUST}}: Give its killer {{STATS:+2|+1}}. {{KW:TURN_END}}: Die.",
-        "prev": "{{KW:DUST}}: Give its killer {{STATS:+2|+2}}. {{KW:TURN_END}}: Die."
-      }
-    }
+    "changed": {}
   },
   "491": {
     "added": {},
@@ -2330,12 +2241,7 @@
   "502": {
     "added": {},
     "removed": {},
-    "changed": {
-      "program": {
-        "now": 0,
-        "prev": 2
-      }
-    }
+    "changed": {}
   },
   "503": {
     "added": {},
@@ -2370,20 +2276,7 @@
   "509": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 6,
-        "prev": 5
-      },
-      "maxHp": {
-        "now": 6,
-        "prev": 5
-      },
-      "originalHp": {
-        "now": 6,
-        "prev": 5
-      }
-    }
+    "changed": {}
   },
   "510": {
     "added": {},
@@ -2613,12 +2506,7 @@
   "555": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:MAGIC}}: Give an ally monster +2 {{HP}} and {{KW:TAUNT}} and deal 2 {{DMG}} to the monster in front of it.",
-        "prev": "{{KW:MAGIC}}: Give an ally monster +2 {{HP}} and deal 2 {{DMG}} to the monster in front of it."
-      }
-    }
+    "changed": {}
   },
   "556": {
     "added": {},
@@ -2708,16 +2596,7 @@
   "573": {
     "added": {},
     "removed": {},
-    "changed": {
-      "haste": {
-        "now": true,
-        "prev": false
-      },
-      "description": {
-        "now": "{{KW:HASTE}}. {{KW:TAUNT}}. {{KW:MAGIC}}: Turn all other monsters on the board into random other monsters of the same cost if possible.",
-        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: Turn all other monsters on the board into random other monsters of the same {{COST}} if possible."
-      }
-    }
+    "changed": {}
   },
   "574": {
     "added": {},
@@ -2837,12 +2716,7 @@
   "597": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:MAGIC}}: Look at 4 random different {{RARITY:DETERMINATION}} cards. Choose one to add to your hand.",
-        "prev": "{{KW:MAGIC}}: Swap your deck and dustpile. If your dustpile had more cards, take {{DMG}} and lose max {{HP}} equal to the difference."
-      }
-    }
+    "changed": {}
   },
   "598": {
     "added": {},
@@ -2986,35 +2860,8 @@
   },
   "626": {
     "added": {},
-    "removed": {
-      "target": "MONSTER"
-    },
-    "changed": {
-      "hp": {
-        "now": 6,
-        "prev": 5
-      },
-      "maxHp": {
-        "now": 6,
-        "prev": 5
-      },
-      "originalHp": {
-        "now": 6,
-        "prev": 5
-      },
-      "cost": {
-        "now": 7,
-        "prev": 5
-      },
-      "originalCost": {
-        "now": 7,
-        "prev": 5
-      },
-      "description": {
-        "now": "{{KW:MAGIC}}: Put the 3 least expensive non-{{RARITY:TOKEN}} cards in your deck to the top of your deck.",
-        "prev": "{{KW:NEED}}: You have played 8 other non-{{RARITY:TOKEN}} cards this turn. {{KW:MAGIC}}: Deal 9 {{DMG}} to a monster and the opponent."
-      }
-    }
+    "removed": {},
+    "changed": {}
   },
   "627": {
     "added": {},
@@ -3119,70 +2966,12 @@
   "647": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 5,
-        "prev": 6
-      },
-      "hp": {
-        "now": 7,
-        "prev": 8
-      },
-      "maxHp": {
-        "now": 7,
-        "prev": 8
-      },
-      "originalAttack": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalHp": {
-        "now": 7,
-        "prev": 8
-      },
-      "cost": {
-        "now": 10,
-        "prev": 11
-      },
-      "originalCost": {
-        "now": 10,
-        "prev": 11
-      }
-    }
+    "changed": {}
   },
   "648": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 5,
-        "prev": 6
-      },
-      "hp": {
-        "now": 7,
-        "prev": 8
-      },
-      "maxHp": {
-        "now": 7,
-        "prev": 8
-      },
-      "originalAttack": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalHp": {
-        "now": 7,
-        "prev": 8
-      },
-      "cost": {
-        "now": 10,
-        "prev": 12
-      },
-      "originalCost": {
-        "now": 10,
-        "prev": 12
-      }
-    }
+    "changed": {}
   },
   "649": {
     "added": {},
@@ -3337,14 +3126,7 @@
   "679": {
     "added": {},
     "removed": {},
-    "changed": {
-      "tribes": {
-        "now": [
-          "PLUG"
-        ],
-        "prev": []
-      }
-    }
+    "changed": {}
   },
   "680": {
     "added": {},
@@ -3454,16 +3236,7 @@
   "701": {
     "added": {},
     "removed": {},
-    "changed": {
-      "taunt": {
-        "now": false,
-        "prev": true
-      },
-      "description": {
-        "now": "{{KW:DUST}}: If this died during the enemy turn, give its killer {{STATS:-1|-1}}.",
-        "prev": "{{KW:TAUNT}}. {{KW:DUST}}: If this died during the enemy turn, give its killer {{STATS:-1|-1}}."
-      }
-    }
+    "changed": {}
   },
   "702": {
     "added": {},
@@ -3633,16 +3406,7 @@
   "735": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 11,
-        "prev": 12
-      },
-      "originalCost": {
-        "now": 11,
-        "prev": 12
-      }
-    }
+    "changed": {}
   },
   "736": {
     "added": {},
@@ -3722,16 +3486,7 @@
   "751": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 7,
-        "prev": 8
-      },
-      "originalCost": {
-        "now": 7,
-        "prev": 8
-      }
-    }
+    "changed": {}
   },
   "752": {
     "added": {},
@@ -3796,12 +3551,7 @@
   "764": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:MAGIC}}: Summon a {{CARD:701|1}} with {{KW:TAUNT}}. If you have less monsters than the opponent, give it {{KW:DODGE}} (1).",
-        "prev": "{{KW:MAGIC}}: Summon a {{CARD:701|1}}. If you have less monsters than the opponent, give it {{KW:DODGE}} (1)."
-      }
-    }
+    "changed": {}
   },
   "765": {
     "added": {},
@@ -3946,12 +3696,7 @@
   "793": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:TAUNT}}. {{KW:TURN_END}}: If you spent 5+ {{GOLD}} on spells this turn, add a {{CARD:793|1}} with {{STATS:-1|+1|+1}} base stats to your hand.",
-        "prev": "{{KW:TAUNT}}. {{KW:TURN_END}}: If you spent 6+ {{GOLD}} on spells this turn, add a {{CARD:793|1}} with {{STATS:-1|+1|+1}} base stats to your hand."
-      }
-    }
+    "changed": {}
   },
   "794": {
     "added": {},
@@ -4006,36 +3751,7 @@
   "804": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 7,
-        "prev": 6
-      },
-      "maxHp": {
-        "now": 7,
-        "prev": 6
-      },
-      "originalHp": {
-        "now": 7,
-        "prev": 6
-      },
-      "haste": {
-        "now": true,
-        "prev": false
-      },
-      "cost": {
-        "now": 5,
-        "prev": 4
-      },
-      "originalCost": {
-        "now": 5,
-        "prev": 4
-      },
-      "description": {
-        "now": "{{KW:HASTE}}. {{KW:LOOP}} (1). {{KW:DELAY}}: {{KW:SWITCH}}: Turn the copy into a spell with a cost equal to this card's {{SWITCH_LEFT:1|{{ATK}}}} or {{SWITCH_RIGHT:1|{{HP}}}}.",
-        "prev": "{{KW:LOOP}} (1). {{KW:DELAY}}: {{KW:SWITCH}}: Turn the copy into a spell with a {{COST}} equal to this card's {{SWITCH_LEFT:1|{{ATK}}}} or {{SWITCH_RIGHT:1|{{HP}}}}."
-      }
-    }
+    "changed": {}
   },
   "805": {
     "added": {},
@@ -4090,34 +3806,12 @@
   "815": {
     "added": {},
     "removed": {},
-    "changed": {
-      "taunt": {
-        "now": true,
-        "prev": false
-      },
-      "description": {
-        "now": "{{KW:TAUNT}}. {{KW:DUST}}: Summon a {{CARD:816|1}}. Give it {{STATS:+1|+1}} for each other non-{{RARITY:TOKEN}} monster that died this turn.",
-        "prev": "{{KW:DUST}}: Summon a {{CARD:816|1}}. Give it {{STATS:+1|+1}} for each other non-{{RARITY:TOKEN}} monster that died this turn."
-      }
-    }
+    "changed": {}
   },
   "816": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 3,
-        "prev": 2
-      },
-      "maxHp": {
-        "now": 3,
-        "prev": 2
-      },
-      "originalHp": {
-        "now": 3,
-        "prev": 2
-      }
-    }
+    "changed": {}
   },
   "817": {
     "added": {},
@@ -4182,16 +3876,7 @@
   "829": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 6,
-        "prev": 8
-      },
-      "originalAttack": {
-        "now": 6,
-        "prev": 8
-      }
-    }
+    "changed": {}
   },
   "830": {
     "added": {},
@@ -4364,44 +4049,32 @@
     "changed": {}
   },
   "864": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   },
   "865": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   },
   "866": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   },
   "867": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   },
   "868": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   },
   "869": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

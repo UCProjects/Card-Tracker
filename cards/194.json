@@ -47,23 +47,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 4,
-        "prev": 5
-      },
-      "maxHp": {
-        "now": 4,
-        "prev": 5
-      },
-      "originalHp": {
-        "now": 4,
-        "prev": 5
-      },
-      "description": {
-        "now": "{{KW:MAGIC}}: {{KW:ERASE}} an ally monster to gain {{STATS:+1|+1}}, then add an exact copy of this to your hand with 5 {{COST}}.",
-        "prev": "{{KW:MAGIC}}: Kill an ally monster to gain {{KW:HASTE}} and {{KW:ARMOR}}."
-      }
-    }
+    "changed": {}
   }
 }

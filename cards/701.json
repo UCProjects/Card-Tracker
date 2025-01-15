@@ -46,15 +46,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "taunt": {
-        "now": false,
-        "prev": true
-      },
-      "description": {
-        "now": "{{KW:DUST}}: If this died during the enemy turn, give its killer {{STATS:-1|-1}}.",
-        "prev": "{{KW:TAUNT}}. {{KW:DUST}}: If this died during the enemy turn, give its killer {{STATS:-1|-1}}."
-      }
-    }
+    "changed": {}
   }
 }

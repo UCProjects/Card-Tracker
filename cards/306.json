@@ -45,15 +45,8 @@
     "description": "{{KW:CANDY}}. {{KW:MAGIC}}: Give a monster {{KW:CANDY}}."
   },
   "diffs": {
-    "added": {
-      "target": "MONSTER"
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:CANDY}}. {{KW:MAGIC}}: Give a monster {{KW:CANDY}}.",
-        "prev": "{{KW:CANDY}}."
-      }
-    }
+    "changed": {}
   }
 }

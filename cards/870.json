@@ -1,0 +1,53 @@
+{
+  "card": {
+    "attack": 7,
+    "hp": 7,
+    "maxHp": 7,
+    "originalAttack": 7,
+    "originalHp": 7,
+    "dodge": 0,
+    "armor": false,
+    "paralyzed": 0,
+    "silence": false,
+    "kr": false,
+    "burn": 0,
+    "cantAttack": false,
+    "charge": false,
+    "taunt": false,
+    "invulnerable": false,
+    "haste": false,
+    "transparency": false,
+    "candy": false,
+    "shockEnabled": true,
+    "supportEnabled": false,
+    "wanted": false,
+    "id": 870,
+    "fixedId": 870,
+    "typeCard": 0,
+    "name": "Angie",
+    "image": "Angie",
+    "baseImage": "Angie",
+    "cost": 9,
+    "rarity": "EPIC",
+    "originalCost": 9,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "UTY",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "bullseyeEnabled": false,
+    "loop": 0,
+    "program": 0,
+    "description": "After an enemy monster dies on your turn, set a random other enemy monster's {{HP}} to 1. {{KW:SHOCK}}: Add a {{CARD:598|1}} to your hand."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

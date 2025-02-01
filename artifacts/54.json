@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "Whenever you take {{DMG}} during the enemy turn, gain counters equal to {{DMG}} taken. When this reaches 12 or more counters, earn 2 {{GOLD}} and reset to 0 counters."
+    "description": "Whenever you play a monster costing 3+ {{GOLD}}, gain a counter. Every 5 counters, summon a {{CARD:355|1}} and give it {{STATS:+1|+1}} for every 5 counters this has."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Whenever you play a monster costing 3+ {{GOLD}}, gain a counter. Every 5 counters, summon a {{CARD:355|1}} and give it {{STATS:+1|+1}} for every 5 counters this has.",
+        "prev": "Whenever you take {{DMG}} during the enemy turn, gain counters equal to {{DMG}} taken. When this reaches 12 or more counters, earn 2 {{GOLD}} and reset to 0 counters."
+      }
+    }
   }
 }

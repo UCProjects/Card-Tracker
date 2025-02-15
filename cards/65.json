@@ -46,23 +46,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "taunt": {
-        "now": true,
-        "prev": false
-      },
-      "cost": {
-        "now": 10,
-        "prev": 11
-      },
-      "originalCost": {
-        "now": 10,
-        "prev": 11
-      },
-      "description": {
-        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Gain an upgraded version of the enemy SOUL. Add an {{CARD:771|1}} to your hand.",
-        "prev": "{{KW:MAGIC}}: Gain an upgraded version of the enemy SOUL. Add an {{CARD:771|1}} to your hand."
-      }
-    }
+    "changed": {}
   }
 }

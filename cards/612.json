@@ -46,27 +46,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 4,
-        "prev": 5
-      },
-      "maxHp": {
-        "now": 4,
-        "prev": 5
-      },
-      "originalHp": {
-        "now": 4,
-        "prev": 5
-      },
-      "taunt": {
-        "now": true,
-        "prev": false
-      },
-      "description": {
-        "now": "{{KW:TAUNT}}. {{KW:DUST}}: Give all allies +2 {{HP}}.",
-        "prev": "{{KW:DUST}}: Give all allies +2 {{HP}}."
-      }
-    }
+    "changed": {}
   }
 }

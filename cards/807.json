@@ -46,43 +46,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 5,
-        "prev": 6
-      },
-      "hp": {
-        "now": 5,
-        "prev": 6
-      },
-      "maxHp": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalAttack": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalHp": {
-        "now": 5,
-        "prev": 6
-      },
-      "supportEnabled": {
-        "now": false,
-        "prev": true
-      },
-      "cost": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalCost": {
-        "now": 5,
-        "prev": 6
-      },
-      "description": {
-        "now": "{{KW:MAGIC}}, {{KW:DUST}}, {{KW:SHOCK}}, and {{KW:TURN_START}}: Add a {{CARD:753|1}} with {{KW:HASTE}} to your hand.",
-        "prev": "{{KW:MAGIC}}, {{KW:DUST}}, {{KW:SHOCK}}, {{KW:SUPPORT}}, and {{KW:TURN_END}}: Add a {{CARD:665|1}} to the enemy deck."
-      }
-    }
+    "changed": {}
   }
 }

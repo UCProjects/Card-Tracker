@@ -137,16 +137,7 @@
   "28": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 13,
-        "prev": 12
-      },
-      "originalCost": {
-        "now": 13,
-        "prev": 12
-      }
-    }
+    "changed": {}
   },
   "29": {
     "added": {},
@@ -176,28 +167,39 @@
   "34": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "tribes": {
+        "now": [
+          "AMALGAMATE",
+          "FROGGIT"
+        ],
+        "prev": [
+          "FROGGIT",
+          "AMALGAMATE"
+        ]
+      }
+    }
   },
   "35": {
+    "added": {},
+    "removed": {},
+    "changed": {}
+  },
+  "36": {
     "added": {},
     "removed": {},
     "changed": {
       "tribes": {
         "now": [
           "AMALGAMATE",
-          "MOLD"
+          "PLANT"
         ],
         "prev": [
-          "MOLD",
+          "PLANT",
           "AMALGAMATE"
         ]
       }
     }
-  },
-  "36": {
-    "added": {},
-    "removed": {},
-    "changed": {}
   },
   "37": {
     "added": {},
@@ -322,16 +324,7 @@
   "61": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 11,
-        "prev": 12
-      },
-      "originalCost": {
-        "now": 11,
-        "prev": 12
-      }
-    }
+    "changed": {}
   },
   "62": {
     "added": {},
@@ -341,16 +334,7 @@
   "63": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 15,
-        "prev": 17
-      },
-      "originalCost": {
-        "now": 15,
-        "prev": 17
-      }
-    }
+    "changed": {}
   },
   "64": {
     "added": {},
@@ -360,24 +344,7 @@
   "65": {
     "added": {},
     "removed": {},
-    "changed": {
-      "taunt": {
-        "now": true,
-        "prev": false
-      },
-      "cost": {
-        "now": 10,
-        "prev": 11
-      },
-      "originalCost": {
-        "now": 10,
-        "prev": 11
-      },
-      "description": {
-        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Gain an upgraded version of the enemy SOUL. Add an {{CARD:771|1}} to your hand.",
-        "prev": "{{KW:MAGIC}}: Gain an upgraded version of the enemy SOUL. Add an {{CARD:771|1}} to your hand."
-      }
-    }
+    "changed": {}
   },
   "66": {
     "added": {},
@@ -392,16 +359,7 @@
   "68": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 3,
-        "prev": 4
-      },
-      "originalCost": {
-        "now": 3,
-        "prev": 4
-      }
-    }
+    "changed": {}
   },
   "69": {
     "added": {},
@@ -436,16 +394,7 @@
   "75": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 4,
-        "prev": 3
-      },
-      "originalCost": {
-        "now": 4,
-        "prev": 3
-      }
-    }
+    "changed": {}
   },
   "76": {
     "added": {},
@@ -545,16 +494,7 @@
   "95": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 9,
-        "prev": 7
-      },
-      "originalCost": {
-        "now": 9,
-        "prev": 7
-      }
-    }
+    "changed": {}
   },
   "96": {
     "added": {},
@@ -664,24 +604,7 @@
   "117": {
     "added": {},
     "removed": {},
-    "changed": {
-      "haste": {
-        "now": true,
-        "prev": false
-      },
-      "cost": {
-        "now": 11,
-        "prev": 10
-      },
-      "originalCost": {
-        "now": 11,
-        "prev": 10
-      },
-      "description": {
-        "now": "{{KW:HASTE}}. {{KW:MAGIC}}: Save the board and add a {{CARD:358|1}} to your hand.",
-        "prev": "{{KW:MAGIC}}: Save the board and add a {{CARD:358|1}} to your hand."
-      }
-    }
+    "changed": {}
   },
   "118": {
     "added": {},
@@ -851,16 +774,7 @@
   "151": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 4,
-        "prev": 5
-      },
-      "originalCost": {
-        "now": 4,
-        "prev": 5
-      }
-    }
+    "changed": {}
   },
   "152": {
     "added": {},
@@ -1110,28 +1024,7 @@
   "218": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 4,
-        "prev": 3
-      },
-      "hp": {
-        "now": 5,
-        "prev": 7
-      },
-      "maxHp": {
-        "now": 5,
-        "prev": 7
-      },
-      "originalAttack": {
-        "now": 4,
-        "prev": 3
-      },
-      "originalHp": {
-        "now": 5,
-        "prev": 7
-      }
-    }
+    "changed": {}
   },
   "219": {
     "added": {},
@@ -1321,12 +1214,7 @@
   "261": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "Give a monster -2 {{HP}} to give the monster in front of it +3 {{HP}}. If this killed, add a {{CARD:577|1}} to your deck.",
-        "prev": "Give a monster -2 {{HP}} to give the monster in front of it +2 {{HP}}. If this killed, add a {{CARD:577|1}} to your deck."
-      }
-    }
+    "changed": {}
   },
   "262": {
     "added": {},
@@ -1921,20 +1809,7 @@
   "420": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 3,
-        "prev": 4
-      },
-      "maxHp": {
-        "now": 3,
-        "prev": 4
-      },
-      "originalHp": {
-        "now": 3,
-        "prev": 4
-      }
-    }
+    "changed": {}
   },
   "421": {
     "added": {},
@@ -2124,16 +1999,7 @@
   "458": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 3,
-        "prev": 2
-      },
-      "originalCost": {
-        "now": 3,
-        "prev": 2
-      }
-    }
+    "changed": {}
   },
   "459": {
     "added": {},
@@ -2793,12 +2659,7 @@
   "590": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:TAUNT}}. {{KW:MAGIC}} and {{KW:DUST}}: {{KW:ERASE}} 5 {{TRIBE:MOLD|1}} in your dustpile to summon a {{CARD:19|1}} and trigger its {{KW:MAGIC}}.",
-        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}} and {{KW:DUST}}: {{KW:ERASE}} 4 {{TRIBE:MOLD|4}} in your dustpile to summon a {{CARD:19|1}} and trigger its {{KW:MAGIC}}."
-      }
-    }
+    "changed": {}
   },
   "591": {
     "added": {},
@@ -2908,28 +2769,7 @@
   "612": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 4,
-        "prev": 5
-      },
-      "maxHp": {
-        "now": 4,
-        "prev": 5
-      },
-      "originalHp": {
-        "now": 4,
-        "prev": 5
-      },
-      "taunt": {
-        "now": true,
-        "prev": false
-      },
-      "description": {
-        "now": "{{KW:TAUNT}}. {{KW:DUST}}: Give all allies +2 {{HP}}.",
-        "prev": "{{KW:DUST}}: Give all allies +2 {{HP}}."
-      }
-    }
+    "changed": {}
   },
   "613": {
     "added": {},
@@ -2964,32 +2804,7 @@
   "619": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 2,
-        "prev": 3
-      },
-      "maxHp": {
-        "now": 2,
-        "prev": 3
-      },
-      "originalHp": {
-        "now": 2,
-        "prev": 3
-      },
-      "cost": {
-        "now": 1,
-        "prev": 2
-      },
-      "originalCost": {
-        "now": 1,
-        "prev": 2
-      },
-      "description": {
-        "now": "{{KW:MAGIC}}: Look at 3 random different 1-{{COST}} cards. Choose one to add to your hand.",
-        "prev": "Whenever you summon a monster with a base {{COST}} of 1 or less {{GOLD}}, give it +1 {{ATK}}."
-      }
-    }
+    "changed": {}
   },
   "620": {
     "added": {},
@@ -3024,12 +2839,7 @@
   "626": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:MAGIC}}: Put the 3 least expensive non-{{RARITY:TOKEN}} cards in your deck to the top of your deck. Give them -1 {{COST}}.",
-        "prev": "{{KW:MAGIC}}: Put the 3 least expensive non-{{RARITY:TOKEN}} cards in your deck to the top of your deck."
-      }
-    }
+    "changed": {}
   },
   "627": {
     "added": {},
@@ -3044,20 +2854,7 @@
   "629": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 5,
-        "prev": 4
-      },
-      "maxHp": {
-        "now": 5,
-        "prev": 4
-      },
-      "originalHp": {
-        "now": 5,
-        "prev": 4
-      }
-    }
+    "changed": {}
   },
   "630": {
     "added": {},
@@ -3272,16 +3069,7 @@
   "672": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 4,
-        "prev": 5
-      },
-      "originalCost": {
-        "now": 4,
-        "prev": 5
-      }
-    }
+    "changed": {}
   },
   "673": {
     "added": {},
@@ -3431,20 +3219,7 @@
   "702": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 6,
-        "prev": 5
-      },
-      "originalCost": {
-        "now": 6,
-        "prev": 5
-      },
-      "description": {
-        "now": "Summon a copy of all enemy monsters that died this turn for you.",
-        "prev": "{{KW:DELAY}}: Summon a copy of the last ally non-{{RARITY:DETERMINATION}} monster that died this game."
-      }
-    }
+    "changed": {}
   },
   "703": {
     "added": {},
@@ -3639,36 +3414,7 @@
   "741": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 5,
-        "prev": 7
-      },
-      "hp": {
-        "now": 5,
-        "prev": 7
-      },
-      "maxHp": {
-        "now": 5,
-        "prev": 7
-      },
-      "originalAttack": {
-        "now": 5,
-        "prev": 7
-      },
-      "originalHp": {
-        "now": 5,
-        "prev": 7
-      },
-      "cost": {
-        "now": 6,
-        "prev": 8
-      },
-      "originalCost": {
-        "now": 6,
-        "prev": 8
-      }
-    }
+    "changed": {}
   },
   "742": {
     "added": {},
@@ -3743,36 +3489,7 @@
   "756": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 3,
-        "prev": 5
-      },
-      "hp": {
-        "now": 4,
-        "prev": 5
-      },
-      "maxHp": {
-        "now": 4,
-        "prev": 5
-      },
-      "originalAttack": {
-        "now": 3,
-        "prev": 5
-      },
-      "originalHp": {
-        "now": 4,
-        "prev": 5
-      },
-      "cost": {
-        "now": 3,
-        "prev": 5
-      },
-      "originalCost": {
-        "now": 3,
-        "prev": 5
-      }
-    }
+    "changed": {}
   },
   "757": {
     "added": {},
@@ -3792,24 +3509,7 @@
   "760": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 2,
-        "prev": 3
-      },
-      "originalAttack": {
-        "now": 2,
-        "prev": 3
-      },
-      "cost": {
-        "now": 3,
-        "prev": 4
-      },
-      "originalCost": {
-        "now": 3,
-        "prev": 4
-      }
-    }
+    "changed": {}
   },
   "761": {
     "added": {},
@@ -3909,40 +3609,7 @@
   "780": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 5,
-        "prev": 6
-      },
-      "maxHp": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalHp": {
-        "now": 5,
-        "prev": 6
-      },
-      "armor": {
-        "now": false,
-        "prev": true
-      },
-      "taunt": {
-        "now": true,
-        "prev": false
-      },
-      "cost": {
-        "now": 6,
-        "prev": 3
-      },
-      "originalCost": {
-        "now": 6,
-        "prev": 3
-      },
-      "description": {
-        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Cast a random {{TRIBE:CHAOS_WEAPON|1}} for each 8 {{HP}} you are missing.",
-        "prev": "{{KW:ARMOR}}. Whenever this takes {{DMG}}, add a random {{TRIBE:CHAOS_WEAPON}} to your hand."
-      }
-    }
+    "changed": {}
   },
   "781": {
     "added": {},
@@ -4077,58 +3744,12 @@
   "807": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 5,
-        "prev": 6
-      },
-      "hp": {
-        "now": 5,
-        "prev": 6
-      },
-      "maxHp": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalAttack": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalHp": {
-        "now": 5,
-        "prev": 6
-      },
-      "supportEnabled": {
-        "now": false,
-        "prev": true
-      },
-      "cost": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalCost": {
-        "now": 5,
-        "prev": 6
-      },
-      "description": {
-        "now": "{{KW:MAGIC}}, {{KW:DUST}}, {{KW:SHOCK}}, and {{KW:TURN_START}}: Add a {{CARD:753|1}} with {{KW:HASTE}} to your hand.",
-        "prev": "{{KW:MAGIC}}, {{KW:DUST}}, {{KW:SHOCK}}, {{KW:SUPPORT}}, and {{KW:TURN_END}}: Add a {{CARD:665|1}} to the enemy deck."
-      }
-    }
+    "changed": {}
   },
   "808": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 9,
-        "prev": 10
-      },
-      "originalCost": {
-        "now": 9,
-        "prev": 10
-      }
-    }
+    "changed": {}
   },
   "809": {
     "added": {},
@@ -4343,12 +3964,7 @@
   "851": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:DUST}} and {{KW:TURN_END}}: Add a {{CARD:578|1}} to your hand.",
-        "prev": "{{KW:DUST}}: Add a {{CARD:578|1}} to your hand."
-      }
-    }
+    "changed": {}
   },
   "852": {
     "added": {},
@@ -4378,16 +3994,7 @@
   "857": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 3,
-        "prev": 4
-      },
-      "originalCost": {
-        "now": 3,
-        "prev": 4
-      }
-    }
+    "changed": {}
   },
   "858": {
     "added": {},
@@ -4407,16 +4014,7 @@
   "861": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 6,
-        "prev": 7
-      },
-      "originalCost": {
-        "now": 6,
-        "prev": 7
-      }
-    }
+    "changed": {}
   },
   "862": {
     "added": {},
@@ -4431,16 +4029,7 @@
   "864": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 4,
-        "prev": 3
-      },
-      "originalAttack": {
-        "now": 4,
-        "prev": 3
-      }
-    }
+    "changed": {}
   },
   "865": {
     "added": {},
@@ -4465,28 +4054,15 @@
   "869": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 3,
-        "prev": 2
-      },
-      "originalAttack": {
-        "now": 3,
-        "prev": 2
-      }
-    }
+    "changed": {}
   },
   "870": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   },
   "871": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

@@ -1,0 +1,20 @@
+{
+  "artifact": {
+    "id": 65,
+    "name": "Dark World",
+    "image": "Dark_World",
+    "cost": 1000,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 20,
+    "disabled": false,
+    "description": "Starts with 20 counters. {{KW:TURN_START}}: Spend a counter to add a random non-{{RARITY:DETERMINATION}} Deltarune monster to your hand with {{STATS:-2|+2|+1}}. Repeat until your hand is full."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

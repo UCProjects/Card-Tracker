@@ -8,11 +8,16 @@
     "unavailable": true,
     "custom": 0,
     "disabled": false,
-    "description": "{{KW:TURN_START}}: Gain a counter. If it's 3 or above, you lose the game."
+    "description": "{{KW:TURN_END}}: Take {{KW:FATIGUE}} {{DMG}}. (Increases by 1 each time!)"
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_END}}: Take {{KW:FATIGUE}} {{DMG}}. (Increases by 1 each time!)",
+        "prev": "{{KW:TURN_START}}: Gain a counter. If it's 3 or above, you lose the game."
+      }
+    }
   }
 }

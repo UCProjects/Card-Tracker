@@ -1,18 +1,31 @@
 {
   "artifact": {
     "id": 3,
-    "name": "Poke",
-    "image": "Poke",
+    "name": "Swarm",
+    "image": "Swarm",
     "cost": 300,
     "legendary": false,
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "At the start of the game, reduce your opponent’s {{HP}} by 5."
+    "description": "At the start of your third turn, add 2 {{CARD:115|2}} to your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "name": {
+        "now": "Swarm",
+        "prev": "Poke"
+      },
+      "image": {
+        "now": "Swarm",
+        "prev": "Poke"
+      },
+      "description": {
+        "now": "At the start of your third turn, add 2 {{CARD:115|2}} to your hand.",
+        "prev": "At the start of the game, reduce your opponent’s {{HP}} by 5."
+      }
+    }
   }
 }

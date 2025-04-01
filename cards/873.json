@@ -27,9 +27,9 @@
     "name": "Mo",
     "image": "Mo",
     "baseImage": "Mo",
-    "cost": 6,
+    "cost": 5,
     "rarity": "EPIC",
-    "originalCost": 6,
+    "originalCost": 5,
     "shiny": false,
     "quantity": 1,
     "extension": "UTY",
@@ -41,13 +41,24 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Add 3 random non-{{RARITY:DETERMINATION}} cards costing 3+ {{GOLD}} to your hand with -2 {{COST}}. {{KW:DELAY}}: Erase the ones still in your hand."
+    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Add 3 random non-{{RARITY:DETERMINATION}} cards costing 3+ {{GOLD}} to your hand with -3 {{COST}}. {{KW:DELAY}}: {{KW:ERASE}} the ones still in your hand."
   },
   "diffs": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 5,
+        "prev": 6
+      },
+      "originalCost": {
+        "now": 5,
+        "prev": 6
+      },
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Add 3 random non-{{RARITY:DETERMINATION}} cards costing 3+ {{GOLD}} to your hand with -3 {{COST}}. {{KW:DELAY}}: {{KW:ERASE}} the ones still in your hand.",
+        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: Add 3 random non-{{RARITY:DETERMINATION}} cards costing 3+ {{GOLD}} to your hand with -2 {{COST}}. {{KW:DELAY}}: Erase the ones still in your hand."
+      }
+    }
   }
 }

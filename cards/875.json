@@ -1,0 +1,34 @@
+{
+  "card": {
+    "id": 875,
+    "fixedId": 875,
+    "typeCard": 1,
+    "name": "Pack",
+    "image": "Pack",
+    "baseImage": "Pack",
+    "cost": 0,
+    "rarity": "TOKEN",
+    "originalCost": 0,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "BASE",
+    "tribes": [
+      "PACK"
+    ],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "bullseyeEnabled": false,
+    "loop": 0,
+    "program": 0,
+    "description": "Look at 4 random monsters. Choose one to add to your hand."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

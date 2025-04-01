@@ -46,19 +46,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 11,
-        "prev": 12
-      },
-      "originalCost": {
-        "now": 11,
-        "prev": 12
-      },
-      "description": {
-        "now": "{{KW:MAGIC}}: {{KW:SWITCH}}: Send the 3 {{SWITCH_LEFT:1|most}} or {{SWITCH_RIGHT:1|least}} expensive non-{{RARITY:DETERMINATION}} non-{{KW:GENERATED}} unique monsters from your dustpile to your hand with -3 {{COST}}.",
-        "prev": "{{KW:MAGIC}}: {{KW:SWITCH}}: Send the 3 {{SWITCH_LEFT:1|most}} or {{SWITCH_RIGHT:1|least}} expensive non-{{RARITY:DETERMINATION}} non-{{KW:GENERATED}} monsters from your dustpile to your hand with -3 {{COST}}."
-      }
-    }
+    "changed": {}
   }
 }

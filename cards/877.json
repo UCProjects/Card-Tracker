@@ -1,0 +1,34 @@
+{
+  "card": {
+    "id": 877,
+    "fixedId": 877,
+    "typeCard": 1,
+    "name": "Final Pack",
+    "image": "Final_Pack",
+    "baseImage": "Final_Pack",
+    "cost": 0,
+    "rarity": "TOKEN",
+    "originalCost": 0,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "BASE",
+    "tribes": [
+      "PACK"
+    ],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "bullseyeEnabled": false,
+    "loop": 0,
+    "program": 0,
+    "description": "Look at a {{RARITY:RARE}}, {{RARITY:EPIC}}, {{RARITY:LEGENDARY}} and {{RARITY:DETERMINATION}} monster. Choose one to add to your hand with -2 {{COST}} and {{KW:HASTE}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

@@ -48,15 +48,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "taunt": {
-        "now": true,
-        "prev": false
-      },
-      "description": {
-        "now": "{{KW:TAUNT}}. In your hand, this has -1 {{COST}} for each {{TRIBE:PLANT|1}} you've played this game. (max: -9 {{COST}}).",
-        "prev": "In your hand, this has -1 {{COST}} for each {{TRIBE:PLANT|1}} you've played this game. (max: -9 {{COST}})."
-      }
-    }
+    "changed": {}
   }
 }

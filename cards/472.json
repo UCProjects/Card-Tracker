@@ -46,19 +46,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 6,
-        "prev": 7
-      },
-      "originalCost": {
-        "now": 6,
-        "prev": 7
-      },
-      "description": {
-        "now": "{{KW:TAUNT}}. {{KW:NEED}}: Your deck has no {{RARITY:LEGENDARY}} monsters. {{KW:MAGIC}}: Add 2 {{CARD:725|2}} to your hand.",
-        "prev": "{{KW:TAUNT}}. {{KW:NEED}}: Your deck has no {{RARITY:LEGENDARY}} monsters. {{KW:MAGIC}}: Add a {{CARD:725|1}} to your hand."
-      }
-    }
+    "changed": {}
   }
 }

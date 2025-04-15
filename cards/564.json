@@ -46,23 +46,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "hp": {
-        "now": 5,
-        "prev": 6
-      },
-      "maxHp": {
-        "now": 5,
-        "prev": 6
-      },
-      "originalHp": {
-        "now": 5,
-        "prev": 6
-      },
-      "description": {
-        "now": "{{KW:MAGIC}}: Summon two {{STATS:3|3}} {{CARD:459|2}}. If you have 6 or less cards in your deck, transform them into {{STATS:5|5}} {{CARD:431|2}}.",
-        "prev": "{{KW:NEED}}: 6 or less cards in your deck. {{KW:MAGIC}}: Summon a {{STATS:5|5}} {{CARD:431|1}} and two {{STATS:3|3}} {{CARD:459|2}}."
-      }
-    }
+    "changed": {}
   }
 }

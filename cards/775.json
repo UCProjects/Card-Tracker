@@ -18,7 +18,7 @@
     "haste": false,
     "transparency": false,
     "candy": true,
-    "shockEnabled": false,
+    "shockEnabled": true,
     "supportEnabled": false,
     "wanted": false,
     "id": 775,
@@ -41,11 +41,20 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:DISARMED}}. {{KW:CANDY}}. After you cast a spell with a base {{cost}} of 2 or more {{GOLD}}, attack the lowest {{HP}} enemy monster."
+    "description": "{{KW:DISARMED}}. {{KW:CANDY}}. {{KW:SHOCK}}: Attack the lowest {{HP}} enemy monster."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "shockEnabled": {
+        "now": true,
+        "prev": false
+      },
+      "description": {
+        "now": "{{KW:DISARMED}}. {{KW:CANDY}}. {{KW:SHOCK}}: Attack the lowest {{HP}} enemy monster.",
+        "prev": "{{KW:DISARMED}}. {{KW:CANDY}}. After you cast a spell with a base {{cost}} of 2 or more {{GOLD}}, attack the lowest {{HP}} enemy monster."
+      }
+    }
   }
 }

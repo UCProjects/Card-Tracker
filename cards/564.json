@@ -41,11 +41,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: Summon two {{STATS:3|3}} {{CARD:459|2}}. If you have 6 or less cards in your deck, transform them into {{STATS:5|5}} {{CARD:431|2}}."
+    "description": "{{KW:MAGIC}}: Summon two {{STATS:3|3}} {{CARD:459|2}}. If you have 3 or less cards in your deck, transform them into {{STATS:5|5}} {{CARD:431|2}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Summon two {{STATS:3|3}} {{CARD:459|2}}. If you have 3 or less cards in your deck, transform them into {{STATS:5|5}} {{CARD:431|2}}.",
+        "prev": "{{KW:MAGIC}}: Summon two {{STATS:3|3}} {{CARD:459|2}}. If you have 6 or less cards in your deck, transform them into {{STATS:5|5}} {{CARD:431|2}}."
+      }
+    }
   }
 }

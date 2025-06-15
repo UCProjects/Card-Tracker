@@ -25,11 +25,16 @@
     "bullseyeEnabled": false,
     "loop": 1,
     "program": 0,
-    "description": "{{KW:LOOP}} (1). Spend all your {{GOLD}} and deal {{DMG}} to an enemy monster equal to the amount spent. Earn {{GOLD}} equal to excess {{DMG}} dealt."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "",
+        "prev": "{{KW:LOOP}} (1). Spend all your {{GOLD}} and deal {{DMG}} to an enemy monster equal to the amount spent. Earn {{GOLD}} equal to excess {{DMG}} dealt."
+      }
+    }
   }
 }

@@ -41,11 +41,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: Fill your hand with random {{TRIBE:PACK|2}} (The better - the rarer)."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "",
+        "prev": "{{KW:MAGIC}}: Fill your hand with random {{TRIBE:PACK|2}} (The better - the rarer)."
+      }
+    }
   }
 }

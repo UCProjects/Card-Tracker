@@ -41,11 +41,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "Whenever you kill a {{KW:WANTED}} monster, trigger this {{KW:MAGIC}}. {{KW:MAGIC}}: Add a {{CARD:855|1}} to your hand."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "",
+        "prev": "Whenever you kill a {{KW:WANTED}} monster, trigger this {{KW:MAGIC}}. {{KW:MAGIC}}: Add a {{CARD:855|1}} to your hand."
+      }
+    }
   }
 }

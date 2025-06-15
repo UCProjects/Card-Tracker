@@ -20,19 +20,15 @@
     "bullseyeEnabled": false,
     "loop": 2,
     "program": 0,
-    "description": "{{KW:LOOP}} (2). Look at all spells of the enemy SOUL (max. {{RARITY:RARE}}) and choose one. {{KW:DELAY}}: Add it to your hand."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
-      "cost": {
-        "now": 1,
-        "prev": 0
-      },
-      "originalCost": {
-        "now": 1,
-        "prev": 0
+      "description": {
+        "now": "",
+        "prev": "{{KW:LOOP}} (2). Look at all spells of the enemy SOUL (max. {{RARITY:RARE}}) and choose one. {{KW:DELAY}}: Add it to your hand."
       }
     }
   }

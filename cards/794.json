@@ -41,39 +41,15 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:TAUNT}}. {{KW:NEED}}: You Played 7+ Different {{RARITY:TOKEN}} Cards This Game. {{KW:MAGIC}}: {{KW:ERASE}} Your Hand And Deck To Add {{CARD:795|1}} To Your Hand And Equip {{ARTIFACT:63}}."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
-      "attack": {
-        "now": 5,
-        "prev": 10
-      },
-      "hp": {
-        "now": 5,
-        "prev": 10
-      },
-      "maxHp": {
-        "now": 5,
-        "prev": 10
-      },
-      "originalAttack": {
-        "now": 5,
-        "prev": 10
-      },
-      "originalHp": {
-        "now": 5,
-        "prev": 10
-      },
-      "cost": {
-        "now": 7,
-        "prev": 17
-      },
-      "originalCost": {
-        "now": 7,
-        "prev": 17
+      "description": {
+        "now": "",
+        "prev": "{{KW:TAUNT}}. {{KW:NEED}}: You Played 7+ Different {{RARITY:TOKEN}} Cards This Game. {{KW:MAGIC}}: {{KW:ERASE}} Your Hand And Deck To Add {{CARD:795|1}} To Your Hand And Equip {{ARTIFACT:63}}."
       }
     }
   }

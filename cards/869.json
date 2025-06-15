@@ -41,23 +41,15 @@
     "bullseyeEnabled": true,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:HASTE}}. {{KW:WANTED}}. {{KW:BULLSEYE}}: Make  the target's adjacent monsters {{KW:WANTED}}."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
-      "hp": {
-        "now": 3,
-        "prev": 4
-      },
-      "maxHp": {
-        "now": 3,
-        "prev": 4
-      },
-      "originalHp": {
-        "now": 3,
-        "prev": 4
+      "description": {
+        "now": "",
+        "prev": "{{KW:HASTE}}. {{KW:WANTED}}. {{KW:BULLSEYE}}: Make  the target's adjacent monsters {{KW:WANTED}}."
       }
     }
   }

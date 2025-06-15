@@ -41,35 +41,15 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:MAGIC}}: {{KW:PROGRAM}} (1) and {{KW:DUST}}: Add a {{CARD:631|1}} to your hand."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
-      "hp": {
-        "now": 6,
-        "prev": 5
-      },
-      "maxHp": {
-        "now": 6,
-        "prev": 5
-      },
-      "originalHp": {
-        "now": 6,
-        "prev": 5
-      },
-      "cost": {
-        "now": 7,
-        "prev": 6
-      },
-      "originalCost": {
-        "now": 7,
-        "prev": 6
-      },
-      "program": {
-        "now": 0,
-        "prev": 1
+      "description": {
+        "now": "",
+        "prev": "{{KW:MAGIC}}: {{KW:PROGRAM}} (1) and {{KW:DUST}}: Add a {{CARD:631|1}} to your hand."
       }
     }
   }

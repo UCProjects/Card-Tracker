@@ -24,11 +24,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "Summon a {{CARD:490|1}} for the opponent and give it {{KR}}."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "",
+        "prev": "Summon a {{CARD:490|1}} for the opponent and give it {{KR}}."
+      }
+    }
   }
 }

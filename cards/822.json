@@ -23,23 +23,15 @@
     "bullseyeEnabled": true,
     "loop": 0,
     "program": 0,
-    "description": "Deal 5 {{DMG}}. {{KW:BULLSEYE}}: Add {{CARD:823|1}} to your hand."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
-      "cost": {
-        "now": 4,
-        "prev": 5
-      },
-      "originalCost": {
-        "now": 4,
-        "prev": 5
-      },
-      "target": {
-        "now": "ENEMY",
-        "prev": "ALL"
+      "description": {
+        "now": "",
+        "prev": "Deal 5 {{DMG}}. {{KW:BULLSEYE}}: Add {{CARD:823|1}} to your hand."
       }
     }
   }

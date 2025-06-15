@@ -41,15 +41,15 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:SHOCK}}: Summon a {{CARD:811|1}} with {{KW:HASTE}}."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "{{KW:SHOCK}}: Summon a {{CARD:811|1}} with {{KW:HASTE}}.",
-        "prev": "{{KW:SHOCK}}: Summon a {{CARD:811|1}} and lose this {{KW:SHOCK}}."
+        "now": "",
+        "prev": "{{KW:SHOCK}}: Summon a {{CARD:811|1}} with {{KW:HASTE}}."
       }
     }
   }

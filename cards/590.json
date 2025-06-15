@@ -43,11 +43,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:TAUNT}}. {{KW:MAGIC}} and {{KW:DUST}}: {{KW:ERASE}} 5 {{TRIBE:MOLD|1}} in your dustpile to summon a {{CARD:19|1}} and trigger its {{KW:MAGIC}}."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "",
+        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}} and {{KW:DUST}}: {{KW:ERASE}} 5 {{TRIBE:MOLD|1}} in your dustpile to summon a {{CARD:19|1}} and trigger its {{KW:MAGIC}}."
+      }
+    }
   }
 }

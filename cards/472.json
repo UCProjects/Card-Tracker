@@ -41,11 +41,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "{{KW:TAUNT}}. {{KW:NEED}}: Your deck has no {{RARITY:LEGENDARY}} monsters. {{KW:MAGIC}}: Add 2 {{CARD:725|2}} to your hand."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "",
+        "prev": "{{KW:TAUNT}}. {{KW:NEED}}: Your deck has no {{RARITY:LEGENDARY}} monsters. {{KW:MAGIC}}: Add 2 {{CARD:725|2}} to your hand."
+      }
+    }
   }
 }

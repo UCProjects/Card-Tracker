@@ -41,11 +41,16 @@
     "bullseyeEnabled": false,
     "loop": 0,
     "program": 0,
-    "description": "Whenever you summon a monster, gain +1 {{HP}}. Whenever the opponent summons a monster, gain +1 {{ATK}}."
+    "description": ""
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "",
+        "prev": "Whenever you summon a monster, gain +1 {{HP}}. Whenever the opponent summons a monster, gain +1 {{ATK}}."
+      }
+    }
   }
 }

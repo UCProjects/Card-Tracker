@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "The first time your hand is empty after playing a card, add all {{TRIBE:THRASHING_PART|2}} to your hand and disable this. If you have {{CARD:688|1}} at the start of the game, {{KW:BURN}} it wherever it is, draw a card if it was in your hand and transform into {{ARTIFACT:43}}."
+    "description": "The first time your hand is empty after playing a card, add all {{TRIBE:THRASHING_PART|2}} to your hand and disable this. If you have {{CARD:688|1}} at the start of the game, {{KW:ERASE}} it wherever it is, draw a card if it was in your hand and transform into {{ARTIFACT:43}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "The first time your hand is empty after playing a card, add all {{TRIBE:THRASHING_PART|2}} to your hand and disable this. If you have {{CARD:688|1}} at the start of the game, {{KW:ERASE}} it wherever it is, draw a card if it was in your hand and transform into {{ARTIFACT:43}}.",
+        "prev": "The first time your hand is empty after playing a card, add all {{TRIBE:THRASHING_PART|2}} to your hand and disable this. If you have {{CARD:688|1}} at the start of the game, {{KW:BURN}} it wherever it is, draw a card if it was in your hand and transform into {{ARTIFACT:43}}."
+      }
+    }
   }
 }

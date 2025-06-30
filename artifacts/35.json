@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "At the start of every 6 turns, give all ally monsters +1 {{ATK}} wherever they are."
+    "description": "At the start of every 6th turn, give all ally monsters +1 {{ATK}} wherever they are."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "At the start of every 6th turn, give all ally monsters +1 {{ATK}} wherever they are.",
+        "prev": "At the start of every 6 turns, give all ally monsters +1 {{ATK}} wherever they are."
+      }
+    }
   }
 }

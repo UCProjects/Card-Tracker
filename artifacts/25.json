@@ -9,11 +9,16 @@
     "unavailable": true,
     "custom": 0,
     "disabled": false,
-    "description": "{{KW:TURN_START}}: Add a {{CARD:537|1}} to your hand. {{KW:TURN_END}}: {{KW:BURN}} all {{CARD:537|2}} in your hand."
+    "description": "{{KW:TURN_START}}: Add a {{CARD:537|1}} to your hand. {{KW:TURN_END}}: {{KW:ERASE}} all {{CARD:537|2}} in your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_START}}: Add a {{CARD:537|1}} to your hand. {{KW:TURN_END}}: {{KW:ERASE}} all {{CARD:537|2}} in your hand.",
+        "prev": "{{KW:TURN_START}}: Add a {{CARD:537|1}} to your hand. {{KW:TURN_END}}: {{KW:BURN}} all {{CARD:537|2}} in your hand."
+      }
+    }
   }
 }

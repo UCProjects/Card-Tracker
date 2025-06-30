@@ -8,11 +8,16 @@
     "unavailable": true,
     "custom": 0,
     "disabled": false,
-    "description": "Whenever a monster dies (except {{TRIBE:LOST_SOUL|2}}), increase the counter by 1. {{KW:TURN_END}}: Spend 8 counters to summon the next {{TRIBE:LOST_SOUL|1}} with {{STATS:1|1}} base stats. If your board is full, trigger its {{KW:DUST}} effect instead. {{TRIBE:LOST_SOUL|1}} order: {{CARD:365|1}} > {{CARD:363|1}} > {{CARD:364|1}} > {{CARD:360|1}} > {{CARD:361|1}} > {{CARD:362|1}} > Loop back to {{CARD:365|1}}."
+    "description": "After a monster dies (except {{TRIBE:LOST_SOUL|2}}), increase the counter by 1. {{KW:TURN_END}}: Spend 8 counters to summon the next {{TRIBE:LOST_SOUL|1}} with {{STATS:1|1}} base stats. If your board is full, trigger its {{KW:DUST}} effect instead. {{TRIBE:LOST_SOUL|1}} order: {{CARD:365|1}} > {{CARD:363|1}} > {{CARD:364|1}} > {{CARD:360|1}} > {{CARD:361|1}} > {{CARD:362|1}} > Loop back to {{CARD:365|1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "After a monster dies (except {{TRIBE:LOST_SOUL|2}}), increase the counter by 1. {{KW:TURN_END}}: Spend 8 counters to summon the next {{TRIBE:LOST_SOUL|1}} with {{STATS:1|1}} base stats. If your board is full, trigger its {{KW:DUST}} effect instead. {{TRIBE:LOST_SOUL|1}} order: {{CARD:365|1}} > {{CARD:363|1}} > {{CARD:364|1}} > {{CARD:360|1}} > {{CARD:361|1}} > {{CARD:362|1}} > Loop back to {{CARD:365|1}}.",
+        "prev": "Whenever a monster dies (except {{TRIBE:LOST_SOUL|2}}), increase the counter by 1. {{KW:TURN_END}}: Spend 8 counters to summon the next {{TRIBE:LOST_SOUL|1}} with {{STATS:1|1}} base stats. If your board is full, trigger its {{KW:DUST}} effect instead. {{TRIBE:LOST_SOUL|1}} order: {{CARD:365|1}} > {{CARD:363|1}} > {{CARD:364|1}} > {{CARD:360|1}} > {{CARD:361|1}} > {{CARD:362|1}} > Loop back to {{CARD:365|1}}."
+      }
+    }
   }
 }

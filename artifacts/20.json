@@ -1,19 +1,32 @@
 {
   "artifact": {
     "id": 20,
-    "counter": 4,
+    "counter": 5,
     "name": "Hourglass",
     "image": "Hourglass",
     "cost": 300,
     "legendary": false,
     "unavailable": false,
-    "custom": 4,
+    "custom": 5,
     "disabled": false,
-    "description": "Counter starts at 4. Whenever you spend {{GOLD}} on a {{KW:GENERATED}} card, reduce the counter by 1. Whenever the counter reaches 0, add a {{CARD:575|1}} to your hand and set the counter to 4."
+    "description": "Starts with 5 counters. After you spend {{GOLD}} on a {{KW:GENERATED}} card, lose a counter. At 0 counters, add a {{CARD:575|1}} to your hand and reset the counters back to 5."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "counter": {
+        "now": 5,
+        "prev": 4
+      },
+      "custom": {
+        "now": 5,
+        "prev": 4
+      },
+      "description": {
+        "now": "Starts with 5 counters. After you spend {{GOLD}} on a {{KW:GENERATED}} card, lose a counter. At 0 counters, add a {{CARD:575|1}} to your hand and reset the counters back to 5.",
+        "prev": "Counter starts at 4. Whenever you spend {{GOLD}} on a {{KW:GENERATED}} card, reduce the counter by 1. Whenever the counter reaches 0, add a {{CARD:575|1}} to your hand and set the counter to 4."
+      }
+    }
   }
 }

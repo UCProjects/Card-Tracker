@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "At the start of the game reveal the first 3 cards in opponent's hand and shuffle a copy of them into your deck with -1 {{COST}}."
+    "description": "At the start of the game, reveal the first 3 cards in opponent's hand and add a copy of each to your deck with -1 {{COST}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "At the start of the game, reveal the first 3 cards in opponent's hand and add a copy of each to your deck with -1 {{COST}}.",
+        "prev": "At the start of the game reveal the first 3 cards in opponent's hand and shuffle a copy of them into your deck with -1 {{COST}}."
+      }
+    }
   }
 }

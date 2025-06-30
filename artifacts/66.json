@@ -1,0 +1,20 @@
+{
+  "artifact": {
+    "id": 66,
+    "name": "Gachapon Machine",
+    "image": "Gachapon_Machine",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "description": "At the start of every 3rd turn, add a {{CARD:900|1}} to your hand. For each counter this has, use the next rarity for {{CARD:900|1}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

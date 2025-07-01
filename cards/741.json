@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 741,
     "fixedId": 741,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:MAGIC}}: Add a copy of all other non-{{RARITY:DETERMINATION}} enemy monsters on the board to your hand. They cost 2 less."
-      }
-    }
+    "changed": {}
   }
 }

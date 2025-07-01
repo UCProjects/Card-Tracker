@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": true,
     "wanted": false,
+    "darkspawn": false,
     "id": 648,
     "fixedId": 648,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:TURN_END}}: Give all other ally monsters {{KW:TAUNT}}. {{KW:SUPPORT}}: Turn into {{CARD:647|1}} with the same base stats as this."
-      }
-    }
+    "changed": {}
   }
 }

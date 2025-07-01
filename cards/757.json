@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 757,
     "fixedId": 757,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:MAGIC}}: {{KW:ERASE}} up to 9 {{CARD:665|9}} in the enemy deck. For every 3 erased summon a {{CARD:753|1}} with {{KW:CHARGE}}."
-      }
-    }
+    "changed": {}
   }
 }

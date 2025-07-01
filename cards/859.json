@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 859,
     "fixedId": 859,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:HASTE}}. {{KW:BULLSEYE}}: Summon a copy of this with +2 {{ATK}} (keeps buffs). {{KW:TURN_END}}: Lose this {{KW:BULLSEYE}}."
-      }
-    }
+    "changed": {}
   }
 }

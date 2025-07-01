@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 686,
     "fixedId": 686,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:MAGIC}}: Turn a {{TRIBE:PLUG|1}} in your hand into a {{CARD:684|1}} that will {{KW:CATCH}} the {{TRIBE:PLUG|1}} and gain its stat buffs."
-      }
-    }
+    "changed": {}
   }
 }

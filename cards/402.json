@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 402,
     "fixedId": 402,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:MAGIC}}: Look at 3 random spells costing 3 or less {{GOLD}} and choose one. Add it to your hand."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

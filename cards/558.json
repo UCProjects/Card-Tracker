@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 558,
     "fixedId": 558,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:NEED}}: Your deck has no non-{{KW:GENERATED}} {{KW:HASTE}} or {{KW:CHARGE}} monsters. {{KW:MAGIC}}: {{KW:PARALYZE}} the monster in front of this."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

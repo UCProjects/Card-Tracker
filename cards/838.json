@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 838,
     "fixedId": 838,
     "typeCard": 0,
@@ -46,13 +47,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:ARMOR}}. {{KW:MAGIC}}: Trigger the {{KW:DUST}} effects of all non-{{RARITY:TOKEN}} monsters costing 9 or less {{GOLD}} in your dustpile."
-      }
-    }
+    "changed": {}
   }
 }

@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 285,
     "fixedId": 285,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:MAGIC}}: Look at 3 random {{RARITY:BASE}} cards and choose one. Add it to your hand with -1 {{COST}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

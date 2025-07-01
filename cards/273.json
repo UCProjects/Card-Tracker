@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 273,
     "fixedId": 273,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:NEED}}: You've spent {{GOLD}} on 4 different spells this game. {{KW:MAGIC}}: Look at a random {{RARITY:EPIC}} spell of each SOUL. Add one to your hand with -2 {{COST}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

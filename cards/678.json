@@ -21,6 +21,7 @@
     "shockEnabled": true,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 678,
     "fixedId": 678,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:SHOCK}}: Add a {{STATS:1|1|1}} {{CARD:459|1}} with {{KW:HASTE}} to your hand. Give it {{STATS:+1|+1|+1}} for every 2 {{GOLD}} the spell cost."
-      }
-    }
+    "changed": {}
   }
 }

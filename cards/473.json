@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 473,
     "fixedId": 473,
     "typeCard": 0,
@@ -46,7 +47,9 @@
     "description": "{{KW:HASTE}}. {{KW:DUST}}: Add a {{CARD:476|1}} to your deck."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

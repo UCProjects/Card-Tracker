@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 6,
     "fixedId": 6,
     "typeCard": 0,
@@ -46,7 +47,9 @@
     "description": "{{KW:TURN_START}}: Heal 5 {{HP}} to you."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

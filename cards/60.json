@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 60,
     "fixedId": 60,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:CHARGE}}. Whenever this attacks and kills a monster, it can attack another monster. {{KW:MAGIC}}: {{KW:PROGRAM}} (2): Gain {{KW:ARMOR}}."
-      }
-    }
+    "changed": {}
   }
 }

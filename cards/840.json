@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 840,
     "fixedId": 840,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:ARMOR}}. This takes +2 {{DMG}} from enemy monsters and spells."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

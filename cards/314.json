@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 314,
     "fixedId": 314,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "{{KW:MAGIC}}: Give an ally monster {{STATS:+1|+2}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 59,
     "fixedId": 59,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:DODGE}} (3). {{KW:CHARGE}}. {{KW:MAGIC}} and {{KW:TURN_START}}: Add a {{CARD:351}} to your hand."
-      }
-    }
+    "changed": {}
   }
 }

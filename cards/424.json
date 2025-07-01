@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 424,
     "fixedId": 424,
     "typeCard": 0,
@@ -46,13 +47,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: Summon two {{CARD:355|2}}. {{KW:SYNERGY}}: Summon two {{STATS:2|2}} {{CARD:355|2}} instead."
-      }
-    }
+    "changed": {}
   }
 }

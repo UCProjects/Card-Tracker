@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 694,
     "fixedId": 694,
     "typeCard": 0,
@@ -46,7 +47,9 @@
     "description": "{{KW:ARMOR}}. {{KW:DELAY}}: Deal 4 {{DMG}} to a random enemy monster. Excess {{DMG}} is dealt to the opponent."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

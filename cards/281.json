@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 281,
     "fixedId": 281,
     "typeCard": 0,
@@ -46,7 +47,9 @@
     "description": "{{KW:MAGIC}}: Draw a {{TRIBE:TEMMIE|1}} and give it {{STATS:+1|+1}}. If you can't, gain {{STATS:+1|+1}} and {{KW:HASTE}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 814,
     "fixedId": 814,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:TAUNT}}. {{KW:DUST}}: If this was killed by a monster, {{KW:PROGRAM}} (3): Summon a {{STATS:4|4}} copy of it with {{KW:TAUNT}}."
-      }
-    }
+    "changed": {}
   }
 }

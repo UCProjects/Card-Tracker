@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 526,
     "fixedId": 526,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "This takes 1 less {{DMG}} during the enemy turn. Whenever this takes {{DMG}}, deal 1 {{DMG}} to the opponent."
-      }
-    }
+    "changed": {}
   }
 }

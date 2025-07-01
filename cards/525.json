@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 525,
     "fixedId": 525,
     "typeCard": 0,
@@ -46,13 +47,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:MAGIC}}: If you have no {{CARD:525|1}} in your hand, fill your hand with {{CARD:349|1}}."
-      }
-    }
+    "changed": {}
   }
 }

@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 267,
     "fixedId": 267,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:MAGIC}}: Summon 2 random non-{{KW:GENERATED}} {{KW:DUST}} monsters costing 7 or less {{GOLD}} from your dustpile."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

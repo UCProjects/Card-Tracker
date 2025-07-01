@@ -21,15 +21,16 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 873,
     "fixedId": 873,
     "typeCard": 0,
     "name": "Mo",
     "image": "Mo",
     "baseImage": "Mo",
-    "cost": 5,
+    "cost": 6,
     "rarity": "EPIC",
-    "originalCost": 5,
+    "originalCost": 6,
     "shiny": false,
     "quantity": 1,
     "extension": "UTY",
@@ -44,12 +45,18 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: Add 3 random non-{{RARITY:DETERMINATION}} cards costing 5+ {{GOLD}} to your hand and give them -3 {{COST}}. {{KW:DELAY}}: {{KW:ERASE}} the ones still in your hand."
+      "cost": {
+        "now": 6,
+        "prev": 5
+      },
+      "originalCost": {
+        "now": 6,
+        "prev": 5
       }
     }
   }

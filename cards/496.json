@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 496,
     "fixedId": 496,
     "typeCard": 0,
@@ -46,13 +47,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "Whenever an ally {{TRIBE:SNAIL|1}} dies, draw a card."
-      }
-    }
+    "changed": {}
   }
 }

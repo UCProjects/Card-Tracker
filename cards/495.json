@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 495,
     "fixedId": 495,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:DODGE}} (1). {{KW:TURN_START}}: If there is a monster in front of this, kill this to deal 5 {{DMG}} to it and excess to the opponent."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

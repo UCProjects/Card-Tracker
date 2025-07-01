@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 102,
     "fixedId": 102,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:MAGIC}}: Look at 2 other different most expensive monsters in your dustpile costing 5 or less {{GOLD}} and {{KW:CATCH}} one. {{KW:DUST}}: Release it."
-      }
-    }
+    "changed": {}
   }
 }

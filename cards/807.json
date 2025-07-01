@@ -21,6 +21,7 @@
     "shockEnabled": true,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 807,
     "fixedId": 807,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:MAGIC}}, {{KW:DUST}}, {{KW:SHOCK}}, and {{KW:TURN_START}}: Add a {{CARD:753|1}} with {{KW:HASTE}} to your hand."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

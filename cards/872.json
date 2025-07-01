@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 872,
     "fixedId": 872,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "After an enemy monster dies during your turn, trigger this {{KW:MAGIC}}. {{KW:MAGIC}}: Summon a {{CARD:513|1}}."
-      }
-    }
+    "changed": {}
   }
 }

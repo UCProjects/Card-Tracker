@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 758,
     "fixedId": 758,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "{{KW:NEED}}: 10+ {{CARD:665|2}} in the enemy deck. {{KW:MAGIC}}: {{KW:ERASE}} 10 to deal 10 {{DMG}} to an enemy monster and excess to all enemies."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

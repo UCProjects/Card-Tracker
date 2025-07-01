@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 497,
     "fixedId": 497,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:MAGIC}}: If you played a card with a base {{COST}} of 6 or more {{GOLD}} this turn, gain {{STATS:+1|+1}} and {{KW:HASTE}}."
-      }
-    }
+    "changed": {}
   }
 }

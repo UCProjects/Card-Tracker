@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 708,
     "fixedId": 708,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:DUST}}: {{KW:SILENCE}} and kill a random enemy {{CARD:709|1}}. If there were none, summon a {{CARD:709|1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

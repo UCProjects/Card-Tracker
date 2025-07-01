@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 280,
     "fixedId": 280,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Set the stats of all other ally monsters and the monster in front of this to {{STATS:3|3}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

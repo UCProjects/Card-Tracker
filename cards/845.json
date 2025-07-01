@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 845,
     "fixedId": 845,
     "typeCard": 0,
@@ -46,7 +47,9 @@
     "description": "{{KW:MAGIC}}: Summon a {{CARD:115|1}}. {{KW:SYNERGY}}: Summon a {{CARD:476|1}} instead."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

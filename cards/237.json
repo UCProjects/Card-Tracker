@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 237,
     "fixedId": 237,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:TURBO}}: If this is {{KW:GENERATED}}, deal 4 {{DMG}} to you. {{KW:DUST}}: Add a {{CARD:237|1}} to the enemy deck."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

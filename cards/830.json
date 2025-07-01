@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 830,
     "fixedId": 830,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:TURN_END}}: {{KW:PROGRAM}} (1): Add a random Undertale Yellow {{RARITY:LEGENDARY}} to your hand."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

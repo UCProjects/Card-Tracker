@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 172,
     "fixedId": 172,
     "typeCard": 0,
@@ -46,7 +47,9 @@
     "description": "{{KW:MAGIC}}: Deal 1 {{DMG}} to this and all enemy monsters for each other ally {{TRIBE:TEMMIE|1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 761,
     "fixedId": 761,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:HASTE}}. {{KW:TAUNT}}. In your hand, this has -1 {{COST}} for each {{RARITY:TOKEN}} card costing 1 or more {{GOLD}} you played this game. (max: -8 {{COST}})."
-      }
-    }
+    "changed": {}
   }
 }

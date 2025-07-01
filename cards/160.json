@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 160,
     "fixedId": 160,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:TAUNT}}. {{KW:DELAY}}: Draw a {{TRIBE:DOG|1}}. {{KW:DUST}}: Draw a card."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 217,
     "fixedId": 217,
     "typeCard": 0,
@@ -45,13 +46,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:MAGIC}}: Deal 3 {{DMG}} to an ally monster and the opponent."
-      }
-    }
+    "changed": {}
   }
 }

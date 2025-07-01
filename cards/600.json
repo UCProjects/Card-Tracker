@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 600,
     "fixedId": 600,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "Whenever you cast a {{CARD:598|1}}, heal 2 {{HP}} to you and add a {{CARD:576|1}} to your hand. {{KW:MAGIC}}: Add a {{CARD:598|1}} to your hand."
-      }
-    }
+    "changed": {}
   }
 }

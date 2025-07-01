@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 138,
     "fixedId": 138,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:DUST}}: Earn {{GOLD:2}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

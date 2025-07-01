@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 235,
     "fixedId": 235,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:DUST}}: Summon 2 {{CARD:370|2}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

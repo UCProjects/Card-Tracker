@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 848,
     "fixedId": 848,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:DODGE}} (3). {{KW:MAGIC}}: Summon/Cast a random {{RARITY:TOKEN}} card."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 632,
     "fixedId": 632,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "This has +2 {{ATK}} on the enemy turn and takes no {{DMG}} while attacking."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

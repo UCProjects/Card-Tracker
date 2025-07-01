@@ -21,6 +21,7 @@
     "shockEnabled": true,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 790,
     "fixedId": 790,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:SHOCK}}: Fill your board with {{CARD:359|2}}."
-      }
-    }
+    "changed": {}
   }
 }

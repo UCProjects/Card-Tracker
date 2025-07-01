@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 660,
     "fixedId": 660,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:DELAY}}: Give {{STATS:+1|+1}} to all other {{KW:GENERATED}} ally monsters. {{KW:PROGRAM}} (1): Repeat."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

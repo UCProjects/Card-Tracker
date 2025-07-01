@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 626,
     "fixedId": 626,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:MAGIC}}: Put the 3 least expensive non-{{RARITY:TOKEN}} cards in your deck to the top of your deck. Give them -1 {{COST}}."
-      }
-    }
+    "changed": {}
   }
 }

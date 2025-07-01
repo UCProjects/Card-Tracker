@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 561,
     "fixedId": 561,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "Whenever you summon a monster costing 6 or more {{GOLD}}, trigger this monster's {{KW:MAGIC}}. {{KW:MAGIC}}: Deal 1 {{DMG}} to all enemies."
-      }
-    }
+    "changed": {}
   }
 }

@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 701,
     "fixedId": 701,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:DUST}}: If this died during the enemy turn, give its killer {{STATS:-1|-1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

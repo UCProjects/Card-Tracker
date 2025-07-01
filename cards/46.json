@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 46,
     "fixedId": 46,
     "typeCard": 0,
@@ -46,13 +47,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:MAGIC}}: If you have an ally {{CARD:47|1}}, give all ally {{TRIBE:DOG|2}} on board and in hand {{STATS:+1|+1}}."
-      }
-    }
+    "changed": {}
   }
 }

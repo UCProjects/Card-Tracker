@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 802,
     "fixedId": 802,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "{{KW:LOOP}} (1). {{KW:MAGIC}}: {{KW:SWITCH}}: Give an enemy monster {{SWITCH_LEFT:1|-2 {{ATK}}}} and the copy {{SWITCH_LEFT:1|+2 {{ATK}}}} or {{SWITCH_RIGHT:1|-2 {{HP}}}} and {{SWITCH_RIGHT:1|+2 {{HP}}}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

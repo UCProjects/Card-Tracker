@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 782,
     "fixedId": 782,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:NEED}}: Your dustpile has a monster of each cost from 1 to 10 {{GOLD}}. {{KW:MAGIC}}: {{KW:ERASE}} them to add 3 {{CARD:783|3}} to your deck."
-      }
-    }
+    "changed": {}
   }
 }

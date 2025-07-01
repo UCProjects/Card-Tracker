@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 813,
     "fixedId": 813,
     "typeCard": 0,
@@ -46,7 +47,9 @@
     "description": "{{KW:DUST}}: Give {{KW:CANDY}} to its killer."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

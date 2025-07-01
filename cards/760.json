@@ -21,6 +21,7 @@
     "shockEnabled": true,
     "supportEnabled": true,
     "wanted": false,
+    "darkspawn": false,
     "id": 760,
     "fixedId": 760,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:SUPPORT}}: {{KW:PROGRAM}} (1): Give the attacker +2 {{HP}} and trigger the {{KW:SHOCK}}. {{KW:SHOCK}}: Give +2 {{HP}} to you."
-      }
-    }
+    "changed": {}
   }
 }

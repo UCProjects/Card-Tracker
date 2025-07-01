@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 443,
     "fixedId": 443,
     "typeCard": 0,
@@ -45,7 +46,9 @@
     "description": "{{KW:HASTE}}. {{KW:MAGIC}}: Deal 4 {{DMG}} to a monster. Deal 1 extra {{DMG}} for every 3 {{GOLD}} it costs."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 472,
     "fixedId": 472,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:TAUNT}}. {{KW:NEED}}: Your deck has no {{RARITY:LEGENDARY}} monsters. {{KW:MAGIC}}: Add 2 {{CARD:725|2}} to your hand."
-      }
-    }
+    "changed": {}
   }
 }

@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 846,
     "fixedId": 846,
     "typeCard": 0,
@@ -44,7 +45,9 @@
     "description": "{{KW:DUST}}: Give -4 {{COST}} to the most expensive card in both players' hands."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
     "changed": {}
   }

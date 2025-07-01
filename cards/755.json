@@ -21,6 +21,7 @@
     "shockEnabled": true,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 755,
     "fixedId": 755,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:MAGIC}}: Draw a spell. {{KW:SHOCK}}: Add {{CARD:665|1}} to the enemy deck equal to the spell's {{COST}}."
-      }
-    }
+    "changed": {}
   }
 }

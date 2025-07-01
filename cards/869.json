@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": true,
+    "darkspawn": false,
     "id": 869,
     "fixedId": 869,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:HASTE}}. {{KW:WANTED}}. {{KW:BULLSEYE}}: Make  the target's adjacent monsters {{KW:WANTED}}."
-      }
-    }
+    "changed": {}
   }
 }

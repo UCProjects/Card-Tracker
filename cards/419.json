@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 419,
     "fixedId": 419,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:MAGIC}}: {{KW:SWITCH}}: {{SWITCH_LEFT:1|{{KW:SILENCE}} all enemy monsters}} or {{SWITCH_RIGHT:1|Kill all enemy monsters with 2 {{HP}} or less}}."
-      }
-    }
+    "changed": {}
   }
 }

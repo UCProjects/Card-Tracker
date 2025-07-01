@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": true,
     "wanted": false,
+    "darkspawn": false,
     "id": 647,
     "fixedId": 647,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:HASTE}}. {{KW:SUPPORT}}: Turn into {{CARD:648|1}} with the same base stats as this."
-      }
-    }
+    "changed": {}
   }
 }

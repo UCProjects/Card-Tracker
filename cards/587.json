@@ -21,6 +21,7 @@
     "shockEnabled": false,
     "supportEnabled": false,
     "wanted": false,
+    "darkspawn": false,
     "id": 587,
     "fixedId": 587,
     "typeCard": 0,
@@ -44,13 +45,10 @@
     "description": ""
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "darkspawn": false
+    },
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "",
-        "prev": "{{KW:MAGIC}}: If played on the left, {{SWITCH_LEFT:1|swap its stats}}. Whenever you spend {{GOLD}} on spells, gain +1 {{ATK}}."
-      }
-    }
+    "changed": {}
   }
 }

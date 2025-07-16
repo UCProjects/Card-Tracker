@@ -14,19 +14,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "counter": {
-        "now": 5,
-        "prev": 4
-      },
-      "custom": {
-        "now": 5,
-        "prev": 4
-      },
-      "description": {
-        "now": "Starts with 5 counters. After you spend {{GOLD}} on a {{KW:GENERATED}} card, lose a counter. At 0 counters, add a {{CARD:575|1}} to your hand and reset the counters back to 5.",
-        "prev": "Counter starts at 4. Whenever you spend {{GOLD}} on a {{KW:GENERATED}} card, reduce the counter by 1. Whenever the counter reaches 0, add a {{CARD:575|1}} to your hand and set the counter to 4."
-      }
-    }
+    "changed": {}
   }
 }

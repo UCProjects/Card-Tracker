@@ -13,11 +13,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "After a monster dies (except {{TRIBE:LOST_SOUL|2}}), gain a counter. {{KW:TURN_END}}: Spend 5 counters to summon the next {{TRIBE:LOST_SOUL|1}} with {{STATS:2|2}} base stats.",
-        "prev": "Whenever a monster dies (except {{TRIBE:LOST_SOUL|2}}), gain a counter. {{KW:TURN_END}}: Spend 5 counters to summon the next {{TRIBE:LOST_SOUL|1}} with 2/2 base stats."
-      }
-    }
+    "changed": {}
   }
 }

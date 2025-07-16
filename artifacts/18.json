@@ -13,19 +13,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 1000,
-        "prev": 300
-      },
-      "legendary": {
-        "now": true,
-        "prev": false
-      },
-      "description": {
-        "now": "After an ally monster kills a monster, give it +1 {{ATK}}.",
-        "prev": "Whenever an ally monster kills a monster, give it +1 {{ATK}}."
-      }
-    }
+    "changed": {}
   }
 }

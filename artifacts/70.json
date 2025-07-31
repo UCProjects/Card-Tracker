@@ -1,0 +1,20 @@
+{
+  "artifact": {
+    "id": 70,
+    "name": "Odd Controller",
+    "image": "Odd_Controller",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "description": "{{KW:TURN_START}}: Gain +1 counter. {{KW:TURN_END}}: For each counter, give {{STATS:+1|+1}} to a random ally monster. If you played less monsters this turn than the amount of counters, disable this."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

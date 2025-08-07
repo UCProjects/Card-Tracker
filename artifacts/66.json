@@ -13,23 +13,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "name": {
-        "now": "Gachapon",
-        "prev": "Gachapon Machine"
-      },
-      "image": {
-        "now": "Gachapon",
-        "prev": "Gachapon_Machine"
-      },
-      "unavailable": {
-        "now": false,
-        "prev": true
-      },
-      "description": {
-        "now": "At the start of every 3rd turn, add a {{CARD:900|1}} to your hand. For each counter this has, use the next rarity for {{CARD:900|1}} ({{RARITY:COMMON}} > {{RARITY:RARE}} > {{RARITY:EPIC}} > {{RARITY:LEGENDARY}} > {{RARITY:DETERMINATION}} > Loops back to {{RARITY:COMMON}})",
-        "prev": "At the start of every 3rd turn, add a {{CARD:900|1}} to your hand. For each counter this has, use the next rarity for {{CARD:900|1}}."
-      }
-    }
+    "changed": {}
   }
 }

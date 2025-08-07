@@ -11,9 +11,7 @@
     "description": "{{KW:TURN_START}}: Gain +1 counter. {{KW:TURN_END}}: For each counter, give {{STATS:+1|+1}} to a random ally monster. If you played less monsters this turn than the amount of counters, disable this."
   },
   "diffs": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

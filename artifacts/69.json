@@ -11,9 +11,7 @@
     "description": "Starts at 25 counters. After you spend {{GOLD}} on a card, lose counters equal to the {{GOLD}} spent. At 0 counters, set this to 30 counters and summon a {{CARD:913|1}} that attacks all enemy monsters."
   },
   "diffs": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

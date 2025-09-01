@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "{{KW:TURN_END}}: {{KW:ERASE}} 6 non-{{RARITY:TOKEN}} monsters in your dustpile to summon a {{CARD:451|1}}."
+    "description": "{{KW:TURN_END}}: {{KW:ERASE}} 5 non-{{RARITY:TOKEN}} monsters in your dustpile to summon a {{CARD:451|1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_END}}: {{KW:ERASE}} 5 non-{{RARITY:TOKEN}} monsters in your dustpile to summon a {{CARD:451|1}}.",
+        "prev": "{{KW:TURN_END}}: {{KW:ERASE}} 6 non-{{RARITY:TOKEN}} monsters in your dustpile to summon a {{CARD:451|1}}."
+      }
+    }
   }
 }

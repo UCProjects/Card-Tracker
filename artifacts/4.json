@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "At the start of every 3rd turn give a random monster in your hand {{STATS:+1|+1}}."
+    "description": "At the start of every 3rd turn, give a random monster in your hand {{STATS:+1|+2}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "At the start of every 3rd turn, give a random monster in your hand {{STATS:+1|+2}}.",
+        "prev": "At the start of every 3rd turn give a random monster in your hand {{STATS:+1|+1}}."
+      }
+    }
   }
 }

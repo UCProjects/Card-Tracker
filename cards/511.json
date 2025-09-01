@@ -18,14 +18,18 @@
     "typeSkin": 0,
     "playedTurn": 0,
     "ownerId": 0,
-    "bullseyeEnabled": false,
-    "loop": 0,
-    "program": 0,
+    "statuses": [],
     "description": "Heal 4 {{HP}}. If this targeted a monster also give it {{STATS:+1|+1}}."
   },
   "diffs": {
-    "added": {},
-    "removed": {},
+    "added": {
+      "statuses": []
+    },
+    "removed": {
+      "bullseyeEnabled": false,
+      "loop": 0,
+      "program": 0
+    },
     "changed": {}
   }
 }

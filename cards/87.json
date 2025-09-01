@@ -22,14 +22,34 @@
     "typeSkin": 0,
     "playedTurn": 0,
     "ownerId": 0,
-    "bullseyeEnabled": false,
-    "loop": 1,
-    "program": 0,
+    "statuses": [
+      {
+        "statusType": "POSITIVE",
+        "name": "loop",
+        "statusBehavior": "STACKABLE",
+        "counter": 1,
+        "displayCounter": true
+      }
+    ],
     "description": "{{KW:LOOP}} (1). Give a monster {{KR}}. Draw a card."
   },
   "diffs": {
-    "added": {},
-    "removed": {},
+    "added": {
+      "statuses": [
+        {
+          "statusType": "POSITIVE",
+          "name": "loop",
+          "statusBehavior": "STACKABLE",
+          "counter": 1,
+          "displayCounter": true
+        }
+      ]
+    },
+    "removed": {
+      "bullseyeEnabled": false,
+      "loop": 1,
+      "program": 0
+    },
     "changed": {}
   }
 }

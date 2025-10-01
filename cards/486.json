@@ -28,14 +28,8 @@
     "description": "Add an exact copy of a monster (except {{CARD:52|1}}) to your hand. If it was {{RARITY:LEGENDARY}} or {{RARITY:DETERMINATION}}, give it +2 {{COST}}."
   },
   "diffs": {
-    "added": {
-      "statuses": []
-    },
-    "removed": {
-      "bullseyeEnabled": false,
-      "loop": 0,
-      "program": 0
-    },
+    "added": {},
+    "removed": {},
     "changed": {}
   }
 }

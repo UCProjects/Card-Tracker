@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "At the start of the game and every 6th turn, draw a card unless your hand is full."
+    "description": "At the start of the game and on every 5th turn, draw a card unless your hand is full."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "At the start of the game and on every 5th turn, draw a card unless your hand is full.",
+        "prev": "At the start of the game and every 6th turn, draw a card unless your hand is full."
+      }
+    }
   }
 }

@@ -8,14 +8,14 @@
     "unavailable": true,
     "custom": 3,
     "disabled": false,
-    "description": "Starts with 3 counters. After an ally {{CARD:697|1}} dies, spend a counter to return it to your deck with {{STATS:+1|+2|+2}} base stats. After an ally {{CARD:697|1}} dies at 0 counters, add {{CARD:795|1}} to your hand and disable this."
+    "description": "Starts with 3 counters. After an ally {{CARD:794|1}} dies, spend a counter to return it to your deck with {{STATS:+1|+2|+2}} base stats. After an ally {{CARD:794|1}} dies at 0 counters, add {{CARD:795|1}} to your hand and disable this."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "Starts with 3 counters. After an ally {{CARD:697|1}} dies, spend a counter to return it to your deck with {{STATS:+1|+2|+2}} base stats. After an ally {{CARD:697|1}} dies at 0 counters, add {{CARD:795|1}} to your hand and disable this.",
+        "now": "Starts with 3 counters. After an ally {{CARD:794|1}} dies, spend a counter to return it to your deck with {{STATS:+1|+2|+2}} base stats. After an ally {{CARD:794|1}} dies at 0 counters, add {{CARD:795|1}} to your hand and disable this.",
         "prev": "Starts with 3 counters. After an ally {{CARD:794|1}} dies, spend a counter to return it to your deck with {{STATS:+2|+2|+2}} base stats. After an ally {{CARD:794|1}} dies at 0 counters, add {{CARD:795|1}} to your hand and disable this."
       }
     }

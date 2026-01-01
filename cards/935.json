@@ -1,0 +1,44 @@
+{
+  "card": {
+    "attack": 12,
+    "hp": 8,
+    "maxHp": 8,
+    "originalAttack": 12,
+    "originalHp": 8,
+    "dead": false,
+    "id": 935,
+    "fixedId": 935,
+    "typeCard": 0,
+    "name": "Roaring Knight",
+    "image": "Roaring_Knight",
+    "baseImage": "Roaring_Knight",
+    "cost": 20,
+    "rarity": "DETERMINATION",
+    "originalCost": 20,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "statuses": [
+      {
+        "statusType": "POSITIVE",
+        "name": "darkspawn",
+        "statusBehavior": "UNIQUE",
+        "counter": 1,
+        "displayCounter": false
+      }
+    ],
+    "description": ""
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

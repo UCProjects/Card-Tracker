@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "At the start of every 3rd turn, add a {{CARD:900|1}} to your hand. For each counter this has, use the next rarity for {{CARD:900|1}} ({{RARITY:COMMON}} > {{RARITY:RARE}} > {{RARITY:EPIC}} > {{RARITY:LEGENDARY}} > {{RARITY:DETERMINATION}} > Loops back to {{RARITY:COMMON}})"
+    "description": "At the start of every 3rd turn, add a {{CARD:900|1}} to your hand. For each counter this has, use the next rarity for {{CARD:900|1}} ({{RARITY:COMMON}} > {{RARITY:RARE}} > {{RARITY:EPIC}} > {{RARITY:LEGENDARY}} > Loops back to {{RARITY:COMMON}})"
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "At the start of every 3rd turn, add a {{CARD:900|1}} to your hand. For each counter this has, use the next rarity for {{CARD:900|1}} ({{RARITY:COMMON}} > {{RARITY:RARE}} > {{RARITY:EPIC}} > {{RARITY:LEGENDARY}} > Loops back to {{RARITY:COMMON}})",
+        "prev": "At the start of every 3rd turn, add a {{CARD:900|1}} to your hand. For each counter this has, use the next rarity for {{CARD:900|1}} ({{RARITY:COMMON}} > {{RARITY:RARE}} > {{RARITY:EPIC}} > {{RARITY:LEGENDARY}} > {{RARITY:DETERMINATION}} > Loops back to {{RARITY:COMMON}})"
+      }
+    }
   }
 }

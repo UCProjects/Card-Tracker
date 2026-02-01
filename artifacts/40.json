@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "After you cast a spell with a base {{cost}} of 2+ {{GOLD}}, heal 1 {{HP}} to you."
+    "description": "{{KW:SHOCK}}: Heal 1 {{HP}} to you."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:SHOCK}}: Heal 1 {{HP}} to you.",
+        "prev": "After you cast a spell with a base {{cost}} of 2+ {{GOLD}}, heal 1 {{HP}} to you."
+      }
+    }
   }
 }

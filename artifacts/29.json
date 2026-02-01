@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "Whenever you summon a {{KW:GENERATED}} {{TRIBE:MOLD|1}}, give it {{KW:HASTE}}."
+    "description": "After you summon a {{KW:GENERATED}} {{TRIBE:MOLD|1}}, give it {{KW:HASTE}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "After you summon a {{KW:GENERATED}} {{TRIBE:MOLD|1}}, give it {{KW:HASTE}}.",
+        "prev": "Whenever you summon a {{KW:GENERATED}} {{TRIBE:MOLD|1}}, give it {{KW:HASTE}}."
+      }
+    }
   }
 }

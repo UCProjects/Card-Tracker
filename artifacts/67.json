@@ -8,11 +8,16 @@
     "unavailable": true,
     "custom": 4,
     "disabled": false,
-    "description": "Starts at 4 counters. After an ally {{CARD:897|1}} dies during the enemy turn, lose 2 counters (once per turn). {{KW:TURN_END}}: If your board isn't full, gain a counter and summon a {{CARD:897|1}} with {{ATK}} and {{HP}} equal to the counters. If this has 0 counters, disable this instead. If this has 7 counters, begin {{ARTIFACT:68}}."
+    "description": "Starts at 4 counters. After the first time an ally {{CARD:897|1}} dies during the enemy turn, lose 2 counters. {{KW:TURN_END}}: If this has 0 counters, disable this. Otherwise, if your board isn't full, gain a counter and summon a {{CARD:897|1}} with {{ATK}} and {{HP}} equal to the counters. If this has 7 counters, begin {{ARTIFACT:68}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Starts at 4 counters. After the first time an ally {{CARD:897|1}} dies during the enemy turn, lose 2 counters. {{KW:TURN_END}}: If this has 0 counters, disable this. Otherwise, if your board isn't full, gain a counter and summon a {{CARD:897|1}} with {{ATK}} and {{HP}} equal to the counters. If this has 7 counters, begin {{ARTIFACT:68}}.",
+        "prev": "Starts at 4 counters. After an ally {{CARD:897|1}} dies during the enemy turn, lose 2 counters (once per turn). {{KW:TURN_END}}: If your board isn't full, gain a counter and summon a {{CARD:897|1}} with {{ATK}} and {{HP}} equal to the counters. If this has 0 counters, disable this instead. If this has 7 counters, begin {{ARTIFACT:68}}."
+      }
+    }
   }
 }

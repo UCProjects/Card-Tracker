@@ -8,11 +8,16 @@
     "unavailable": true,
     "custom": 0,
     "disabled": false,
-    "description": "{{KW:TURN_END}}: Heal 1 {{HP}} to you and 2 {{HP}} to all damaged ally monsters. If there are none, give the rightmost ally monster {{STATS:+1|+1}}."
+    "description": "{{KW:TURN_END}}: Heal 1 {{HP}} to you and 2 {{HP}} to all damaged ally monsters. If there were no damaged ally monsters, give the rightmost ally monster {{STATS:+1|+1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_END}}: Heal 1 {{HP}} to you and 2 {{HP}} to all damaged ally monsters. If there were no damaged ally monsters, give the rightmost ally monster {{STATS:+1|+1}}.",
+        "prev": "{{KW:TURN_END}}: Heal 1 {{HP}} to you and 2 {{HP}} to all damaged ally monsters. If there are none, give the rightmost ally monster {{STATS:+1|+1}}."
+      }
+    }
   }
 }

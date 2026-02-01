@@ -8,11 +8,16 @@
     "unavailable": true,
     "custom": 0,
     "disabled": false,
-    "description": "Whenever you play a card you haven't played this game, gain a counter (max 20). When this reaches 20 counters, add 3 Deltarune (max. {{RARITY:EPIC}}) monsters with {{STATS:-2|+2|+2}} to your deck and turn this into a {{ARTIFACT:65}}."
+    "description": "After you play a card you haven't played this game, gain a counter (max 20). When this reaches 20 counters, add 3 Deltarune (max. {{RARITY:EPIC}}) monsters with {{STATS:-2|+2|+2}} to your deck and turn this into a {{ARTIFACT:65}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "After you play a card you haven't played this game, gain a counter (max 20). When this reaches 20 counters, add 3 Deltarune (max. {{RARITY:EPIC}}) monsters with {{STATS:-2|+2|+2}} to your deck and turn this into a {{ARTIFACT:65}}.",
+        "prev": "Whenever you play a card you haven't played this game, gain a counter (max 20). When this reaches 20 counters, add 3 Deltarune (max. {{RARITY:EPIC}}) monsters with {{STATS:-2|+2|+2}} to your deck and turn this into a {{ARTIFACT:65}}."
+      }
+    }
   }
 }

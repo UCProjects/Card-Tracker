@@ -8,15 +8,15 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "At the start of your 4th turn and every 3 turns after that summon a {{CARD:359|1}}."
+    "description": "At the start of your 4th turn and every 3rd turn after that, summon a {{CARD:359|1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
     "changed": {
       "description": {
-        "now": "At the start of your 4th turn and every 3 turns after that summon a {{CARD:359|1}}.",
-        "prev": "At the start of your 4th and 6th turns and every 3rd turn after that, summon a {{CARD:359|1}}."
+        "now": "At the start of your 4th turn and every 3rd turn after that, summon a {{CARD:359|1}}.",
+        "prev": "At the start of your 4th turn and every 3 turns after that summon a {{CARD:359|1}}."
       }
     }
   }

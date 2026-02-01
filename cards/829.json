@@ -6,6 +6,7 @@
     "originalAttack": 6,
     "originalHp": 8,
     "dead": false,
+    "boardPosition": -1,
     "id": 829,
     "fixedId": 829,
     "typeCard": 0,
@@ -27,7 +28,9 @@
     "description": "{{KW:MAGIC}}: Take the {{ARTIFACT:64}}! Kill all enemy monsters, give all cards in your hand -1 {{COST}}, and draw up to 7 cards."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

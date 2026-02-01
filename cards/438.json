@@ -6,6 +6,7 @@
     "originalAttack": 3,
     "originalHp": 5,
     "dead": false,
+    "boardPosition": -1,
     "id": 438,
     "fixedId": 438,
     "typeCard": 0,
@@ -35,7 +36,9 @@
     "description": "{{KW:HASTE}}. {{KW:NEED}}: You spent {{GOLD}} on spells last turn. {{KW:MAGIC}}: Gain +2 {{ATK}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

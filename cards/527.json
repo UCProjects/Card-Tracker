@@ -6,6 +6,7 @@
     "originalAttack": 3,
     "originalHp": 5,
     "dead": false,
+    "boardPosition": -1,
     "id": 527,
     "fixedId": 527,
     "typeCard": 0,
@@ -27,7 +28,9 @@
     "description": "{{KW:TURBO}}: Deal 1 {{DMG}} to a random enemy monster. {{KW:MAGIC}}: Deal 2 {{DMG}} to all damaged enemy monsters."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

@@ -6,6 +6,7 @@
     "originalAttack": 5,
     "originalHp": 6,
     "dead": false,
+    "boardPosition": -1,
     "id": 817,
     "fixedId": 817,
     "typeCard": 0,
@@ -29,7 +30,9 @@
     "description": "{{KW:MAGIC}}: {{KW:SWITCH}}: Give all other ally {{TRIBE:FROGGIT|2}} {{SWITCH_LEFT:1|{{KW:TAUNT}}}} or {{SWITCH_RIGHT:1|{{KW:ARMOR}}}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

@@ -6,6 +6,7 @@
     "originalAttack": 5,
     "originalHp": 6,
     "dead": false,
+    "boardPosition": -1,
     "id": 727,
     "fixedId": 727,
     "typeCard": 0,
@@ -38,7 +39,9 @@
     "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: {{KW:SWITCH}}: {{SWITCH_LEFT:1|Set a monster's stats to {{STATS:3|3}}}} or {{SWITCH_RIGHT:1|Deal 3 {{DMG}} to it}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

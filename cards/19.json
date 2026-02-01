@@ -6,6 +6,7 @@
     "originalAttack": 4,
     "originalHp": 3,
     "dead": false,
+    "boardPosition": -1,
     "id": 19,
     "fixedId": 19,
     "typeCard": 0,
@@ -29,7 +30,9 @@
     "description": "{{KW:MAGIC}}: If you have an ally {{TRIBE:MOLD|1}}, {{KW:CATCH}} a {{CARD:4|1}}. {{KW:DUST}}: Release it."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

@@ -6,6 +6,7 @@
     "originalAttack": 1,
     "originalHp": 1,
     "dead": false,
+    "boardPosition": -1,
     "id": 312,
     "fixedId": 312,
     "typeCard": 0,
@@ -37,7 +38,9 @@
     "description": "{{KW:HASTE}}. {{KW:MAGIC}}: {{KW:SWITCH}}: {{SWITCH_LEFT:1|Gain +2 {{HP}}}} or {{SWITCH_RIGHT:1|Heal 1 {{HP}} to you}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

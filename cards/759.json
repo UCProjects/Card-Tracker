@@ -6,6 +6,7 @@
     "originalAttack": 4,
     "originalHp": 5,
     "dead": false,
+    "boardPosition": -1,
     "id": 759,
     "fixedId": 759,
     "typeCard": 0,
@@ -27,7 +28,9 @@
     "description": "{{KW:MAGIC}}: Kill all enemy monsters costing less than or equal to the amount of non-{{RARITY:TOKEN}} cards you played this turn."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

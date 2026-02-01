@@ -6,6 +6,7 @@
     "originalAttack": 7,
     "originalHp": 8,
     "dead": false,
+    "boardPosition": -1,
     "id": 62,
     "fixedId": 62,
     "typeCard": 0,
@@ -29,7 +30,9 @@
     "description": "{{KW:MAGIC}}: Deal 1 {{DMG}} to the lowest {{HP}} enemy monster 10 times. Summon a {{CARD:574|1}} with base stats equal to {{DMG}} not dealt."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

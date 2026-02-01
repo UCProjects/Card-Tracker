@@ -6,6 +6,7 @@
     "originalAttack": 6,
     "originalHp": 6,
     "dead": false,
+    "boardPosition": -1,
     "id": 630,
     "fixedId": 630,
     "typeCard": 0,
@@ -27,7 +28,9 @@
     "description": "{{KW:TURN_END}}: Turn the cheapest non-{{KW:GENERATED}} card in your hand into a {{CARD:631|1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

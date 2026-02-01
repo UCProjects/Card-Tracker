@@ -6,6 +6,7 @@
     "originalAttack": 4,
     "originalHp": 2,
     "dead": false,
+    "boardPosition": -1,
     "id": 467,
     "fixedId": 467,
     "typeCard": 0,
@@ -27,7 +28,9 @@
     "description": "{{KW:MAGIC}}: Summon a {{STATS:1|2}} {{CARD:306|1}}. Spend up to 2 {{GOLD}} and give it {{STATS:+1|+1}} for each {{GOLD}} spent."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

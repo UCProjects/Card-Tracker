@@ -6,6 +6,7 @@
     "originalAttack": 3,
     "originalHp": 5,
     "dead": false,
+    "boardPosition": -1,
     "id": 663,
     "fixedId": 663,
     "typeCard": 0,
@@ -27,7 +28,9 @@
     "description": "{{KW:MAGIC}}: Look at all 0-{{COST}} monsters in your dustpile. Choose one to summon to gain +2 {{ATK}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

@@ -6,6 +6,7 @@
     "originalAttack": 3,
     "originalHp": 2,
     "dead": false,
+    "boardPosition": -1,
     "id": 611,
     "fixedId": 611,
     "typeCard": 0,
@@ -35,7 +36,9 @@
     "description": "{{KW:HASTE}}. {{KW:DUST}}: Give all ally {{TRIBE:DOG|2}} {{STATS:+1|+1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

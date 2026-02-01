@@ -6,6 +6,7 @@
     "originalAttack": 2,
     "originalHp": 2,
     "dead": false,
+    "boardPosition": -1,
     "id": 753,
     "fixedId": 753,
     "typeCard": 0,
@@ -27,7 +28,9 @@
     "description": "{{KW:DUST}}: Add 2 {{CARD:665|2}} to the top of the enemy deck."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

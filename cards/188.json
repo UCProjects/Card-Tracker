@@ -6,6 +6,7 @@
     "originalAttack": 1,
     "originalHp": 2,
     "dead": false,
+    "boardPosition": -1,
     "id": 188,
     "fixedId": 188,
     "typeCard": 0,
@@ -37,7 +38,9 @@
     "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Draw a card and gain +1 {{HP}} for each ally {{CARD:188|1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

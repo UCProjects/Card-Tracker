@@ -6,6 +6,7 @@
     "originalAttack": 4,
     "originalHp": 5,
     "dead": false,
+    "boardPosition": -1,
     "id": 14,
     "fixedId": 14,
     "typeCard": 0,
@@ -35,7 +36,9 @@
     "description": "{{KW:TAUNT}}. This takes 1 less {{DMG}} from monsters costing 4 or less {{GOLD}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

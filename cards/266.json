@@ -6,6 +6,7 @@
     "originalAttack": 3,
     "originalHp": 3,
     "dead": false,
+    "boardPosition": -1,
     "id": 266,
     "fixedId": 266,
     "typeCard": 0,
@@ -36,7 +37,9 @@
     "description": "{{KW:HASTE}}. {{KW:MAGIC}}: Deal 3 {{DMG}}, draw 3 cards, and heal 3 {{HP}} to you."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

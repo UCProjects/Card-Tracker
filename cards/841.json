@@ -6,6 +6,7 @@
     "originalAttack": 6,
     "originalHp": 6,
     "dead": false,
+    "boardPosition": -1,
     "id": 841,
     "fixedId": 841,
     "typeCard": 0,
@@ -27,7 +28,9 @@
     "description": "{{KW:TURN_START}}: Turn into {{CARD:842|1}} and set its base {{HP}} to this card's remaining {{HP}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

@@ -6,6 +6,7 @@
     "originalAttack": 5,
     "originalHp": 7,
     "dead": false,
+    "boardPosition": -1,
     "id": 654,
     "fixedId": 654,
     "typeCard": 0,
@@ -27,7 +28,9 @@
     "description": "{{KW:MAGIC}}: If you have less than 15 {{HP}}, gain +1 {{ATK}} and {{KW:HASTE}}. If you have less than 10 {{HP}}, gain {{KW:CANDY}} and {{KW:TAUNT}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

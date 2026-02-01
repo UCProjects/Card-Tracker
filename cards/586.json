@@ -6,6 +6,7 @@
     "originalAttack": 6,
     "originalHp": 6,
     "dead": false,
+    "boardPosition": -1,
     "id": 586,
     "fixedId": 586,
     "typeCard": 0,
@@ -27,7 +28,9 @@
     "description": "{{KW:MAGIC}}: Look at all {{TRIBE:CHAOS_WEAPON|2}} and choose one to add to your hand with -2 {{COST}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

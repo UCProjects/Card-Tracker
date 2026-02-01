@@ -6,6 +6,7 @@
     "originalAttack": 4,
     "originalHp": 4,
     "dead": false,
+    "boardPosition": -1,
     "id": 742,
     "fixedId": 742,
     "typeCard": 0,
@@ -29,7 +30,9 @@
     "description": "{{KW:MAGIC}}: Draw a {{TRIBE:ROYAL_GUARD|1}} with {{KW:DUST}}. Trigger it. If this is your only monster, gain {{KW:HASTE}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

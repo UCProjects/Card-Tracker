@@ -6,6 +6,7 @@
     "originalAttack": 5,
     "originalHp": 6,
     "dead": false,
+    "boardPosition": -1,
     "id": 466,
     "fixedId": 466,
     "typeCard": 0,
@@ -27,7 +28,9 @@
     "description": "{{KW:NEED}}: Your deck has no non-{{KW:GENERATED}} spells. {{KW:MAGIC}}: Choose a spell of your SOUL to add to your hand with -2 {{COST}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

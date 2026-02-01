@@ -6,6 +6,7 @@
     "originalAttack": 4,
     "originalHp": 5,
     "dead": false,
+    "boardPosition": -1,
     "id": 540,
     "fixedId": 540,
     "typeCard": 0,
@@ -35,7 +36,9 @@
     "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Give a {{TRIBE:DOG|1}} in your hand {{STATS:+3|+3}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

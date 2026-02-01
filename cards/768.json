@@ -6,6 +6,7 @@
     "originalAttack": 3,
     "originalHp": 4,
     "dead": false,
+    "boardPosition": -1,
     "id": 768,
     "fixedId": 768,
     "typeCard": 0,
@@ -35,7 +36,9 @@
     "description": "{{KW:LOOP}} (1). {{KW:MAGIC}}: Give a monster with a Tribe in your hand {{STATS:+1|+1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

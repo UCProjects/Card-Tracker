@@ -6,6 +6,7 @@
     "originalAttack": 4,
     "originalHp": 7,
     "dead": false,
+    "boardPosition": -1,
     "id": 228,
     "fixedId": 228,
     "typeCard": 0,
@@ -29,7 +30,9 @@
     "description": "{{KW:MAGIC}}: Deal 2 {{DMG}} to this. {{KW:SYNERGY}}: Heal 2 {{HP}} to all allies."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

@@ -6,6 +6,7 @@
     "originalAttack": 2,
     "originalHp": 4,
     "dead": false,
+    "boardPosition": -1,
     "id": 149,
     "fixedId": 149,
     "typeCard": 0,
@@ -27,7 +28,9 @@
     "description": "{{KW:MAGIC}}: Choose a {{TRIBE:DOG|1}} in your hand. Add an exact copy of it to the top of your deck."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "boardPosition": -1
+    },
     "removed": {},
     "changed": {}
   }

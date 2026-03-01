@@ -13,11 +13,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "At the start of the game, add a {{CARD:351|1}} to your hand with -1 {{COST}}. After you play a {{RARITY:TOKEN}} card not {{KW:GENERATED}} by this, gain counters equal to its {{COST}}. {{KW:TURN_START}}: Spend 8 counters to add a {{CARD:351|1}} to your hand with -2 {{COST}}.",
-        "prev": "At the start of the game, add a {{CARD:351|1}} to your hand with -1 {{COST}}. Whenever you play a {{RARITY:TOKEN}} card not {{KW:GENERATED}} by this, gain counters equal to its {{COST}}. {{KW:TURN_START}}: Spend 8 counters to add a {{CARD:351|1}} to your hand with -2 {{COST}}."
-      }
-    }
+    "changed": {}
   }
 }

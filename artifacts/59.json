@@ -8,11 +8,16 @@
     "unavailable": true,
     "custom": 0,
     "disabled": false,
-    "description": "{{KW:TURN_START}} and {{KW:TURN_END}}: Deal 1 {{DMG}} to the lowest {{HP}} enemy monster."
+    "description": "{{KW:TURN_END}}: Deal 1 {{DMG}} to the lowest {{HP}} enemy monster."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_END}}: Deal 1 {{DMG}} to the lowest {{HP}} enemy monster.",
+        "prev": "{{KW:TURN_START}} and {{KW:TURN_END}}: Deal 1 {{DMG}} to the lowest {{HP}} enemy monster."
+      }
+    }
   }
 }

@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "After you play a non-{{KW:GENERATED}} monster with a base cost of 4 or more {{GOLD}}, heal 1 {{HP}} to you."
+    "description": "After you play a non-{{KW:GENERATED}} monster with a base {{COST}} of 4 or more {{GOLD}}, heal 1 {{HP}} to you."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "After you play a non-{{KW:GENERATED}} monster with a base {{COST}} of 4 or more {{GOLD}}, heal 1 {{HP}} to you.",
+        "prev": "After you play a non-{{KW:GENERATED}} monster with a base cost of 4 or more {{GOLD}}, heal 1 {{HP}} to you."
+      }
+    }
   }
 }

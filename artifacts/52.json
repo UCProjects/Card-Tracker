@@ -13,11 +13,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "After you play a card and have 0 {{GOLD}}, gain a counter (once per turn). {{KW:TURN_START}}: Spend 2 counters to add a 0-{{COST}} {{CARD:725|1}} to your hand.",
-        "prev": "After you play a card and have 0 {{GOLD}}, gain a counter (once per turn). {{KW:TURN_START}}: Spend 2 counters to add a {{CARD:725|1}} to your hand with -1 {{COST}}."
-      }
-    }
+    "changed": {}
   }
 }

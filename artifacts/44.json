@@ -6,13 +6,18 @@
     "cost": 999,
     "legendary": false,
     "unavailable": true,
-    "custom": 3,
+    "custom": 4,
     "disabled": false,
     "description": "{{KW:PARALYZE|override=Paralyzed}} monsters take +1 {{DMG}}. {{KW:TURN_START}}: Spend a counter to deal 1 {{DMG}} to all monsters."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "custom": {
+        "now": 4,
+        "prev": 3
+      }
+    }
   }
 }

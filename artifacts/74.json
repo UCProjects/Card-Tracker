@@ -1,0 +1,20 @@
+{
+  "artifact": {
+    "id": 74,
+    "name": "Pixel Camera",
+    "image": "Pixel_Camera",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
+    "description": "{{KW:TURN_END}}: If your board is full, add copies of all non-{{RARITY:DETERMINATION}} ally monsters to your deck with -1 {{COST}} and disable this."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

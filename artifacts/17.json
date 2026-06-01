@@ -8,11 +8,16 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
-    "description": "After you take {{DMG}} and have 10 or less {{HP}} remaining, disable this artifact and deal 3 {{DMG}} to all enemy monsters. Excess {{DMG}} is healed back to you."
+    "description": "After you take {{DMG}} and have 15 or less {{HP}} remaining, disable this and deal 3 {{DMG}} to all enemy monsters. Excess {{DMG}} is healed back to you."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "After you take {{DMG}} and have 15 or less {{HP}} remaining, disable this and deal 3 {{DMG}} to all enemy monsters. Excess {{DMG}} is healed back to you.",
+        "prev": "After you take {{DMG}} and have 10 or less {{HP}} remaining, disable this artifact and deal 3 {{DMG}} to all enemy monsters. Excess {{DMG}} is healed back to you."
+      }
+    }
   }
 }

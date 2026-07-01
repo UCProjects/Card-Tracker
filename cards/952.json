@@ -1,0 +1,45 @@
+{
+  "card": {
+    "attack": 4,
+    "hp": 8,
+    "maxHp": 8,
+    "originalAttack": 4,
+    "originalHp": 8,
+    "dead": false,
+    "boardPosition": -1,
+    "id": 952,
+    "fixedId": 952,
+    "typeCard": 0,
+    "name": "Miss Mizzle",
+    "image": "Miss_Mizzle",
+    "baseImage": "Miss_Mizzle",
+    "cost": 7,
+    "rarity": "EPIC",
+    "originalCost": 7,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": 0,
+    "ownerId": 0,
+    "statuses": [
+      {
+        "statusType": "POSITIVE",
+        "name": "haste",
+        "statusBehavior": "UNIQUE",
+        "counter": 1,
+        "displayCounter": false
+      }
+    ],
+    "description": ""
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

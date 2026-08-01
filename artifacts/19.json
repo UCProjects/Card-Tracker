@@ -8,10 +8,13 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
+    "artifactType": 0,
     "description": "At the start of every 3rd turn, reveal the enemy hand. Give the first spell revealed +1 {{cost}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "artifactType": 0
+    },
     "removed": {},
     "changed": {}
   }

@@ -9,10 +9,13 @@
     "unavailable": true,
     "custom": 0,
     "disabled": false,
+    "artifactType": 0,
     "description": "{{KW:TURN_START}}: Add a {{CARD:537|1}} to your hand. {{KW:TURN_END}}: {{KW:ERASE}} all {{CARD:537|2}} in your hand."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "artifactType": 0
+    },
     "removed": {},
     "changed": {}
   }

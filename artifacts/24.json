@@ -8,10 +8,13 @@
     "unavailable": true,
     "custom": 0,
     "disabled": false,
+    "artifactType": 0,
     "description": "{{KW:TURN_START}}: Give {{KR}} and -1 {{ATK}} to the highest {{ATK}} enemy monster without {{KR}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "artifactType": 0
+    },
     "removed": {},
     "changed": {}
   }

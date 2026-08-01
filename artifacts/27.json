@@ -8,10 +8,13 @@
     "unavailable": false,
     "custom": 12,
     "disabled": false,
+    "artifactType": 0,
     "description": "At the start of every 12th turn, {{KW:SILENCE}} and kill all monsters."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "artifactType": 0
+    },
     "removed": {},
     "changed": {}
   }

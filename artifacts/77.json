@@ -1,0 +1,22 @@
+{
+  "artifact": {
+    "id": 77,
+    "goal": 6,
+    "name": "Power of Friendship",
+    "image": "Power_of_Friendship",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "artifactType": 1,
+    "description": "{{KW:QUEST_GOAL}}: 6. After you play a {{KW:NEED}} monster with its condition fulfilled, gain a counter. {{KW:QUEST_REWARD}}: Add every monster with a {{KW:NEED}} effect you triggered this game to your hand and any that didn't fit to your deck. Give them {{KW:FLOWERY_POWER}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

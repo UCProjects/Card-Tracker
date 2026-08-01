@@ -8,10 +8,13 @@
     "unavailable": true,
     "custom": 0,
     "disabled": false,
+    "artifactType": 0,
     "description": "After you cast a non-{{RARITY:TOKEN}} spell of another SOUL you haven't cast this game, gain a counter. {{KW:TURN_START}}: Spend 7 counters to add {{CARD:789|1}} to your hand."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "artifactType": 0
+    },
     "removed": {},
     "changed": {}
   }

@@ -8,10 +8,13 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
+    "artifactType": 0,
     "description": "{{KW:SHOCK}}: If the spell was non-{{RARITY:TOKEN}}, gain a counter. {{KW:TURN_START}}: Spend 8 counters to earn 10 {{GOLD}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "artifactType": 0
+    },
     "removed": {},
     "changed": {}
   }

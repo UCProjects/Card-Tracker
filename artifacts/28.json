@@ -8,10 +8,13 @@
     "unavailable": false,
     "custom": 0,
     "disabled": false,
+    "artifactType": 0,
     "description": "After you summon a monster with a Tribe you haven't summoned this game (except {{CARD:270|1}}), add a {{CARD:270|1}} with {{STATS:-1|-1|-1}} to your hand."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "artifactType": 0
+    },
     "removed": {},
     "changed": {}
   }

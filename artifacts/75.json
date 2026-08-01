@@ -1,0 +1,21 @@
+{
+  "artifact": {
+    "id": 75,
+    "name": "Petal Feather",
+    "image": "Petal_Feather",
+    "cost": 1000,
+    "legendary": true,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
+    "artifactType": 0,
+    "description": "The third monster you play each turn gains {{KW:HASTE}} and {{STATS:+1|+1}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

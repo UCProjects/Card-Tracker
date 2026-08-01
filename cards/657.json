@@ -16,20 +16,30 @@
     "cost": 5,
     "rarity": "RARE",
     "originalCost": 5,
+    "target": "HAND",
     "shiny": false,
     "quantity": 1,
     "extension": "DELTARUNE",
     "tribes": [],
     "selectCards": [],
     "typeSkin": 0,
-    "playedTurn": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
     "ownerId": 0,
     "statuses": [],
     "description": "{{KW:MAGIC}}: Choose a card in your hand. {{KW:ERASE}} it to add 2 {{CARD:452|2}} to your hand."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "target": "HAND",
+      "drawnTurn": -1
+    },
     "removed": {},
-    "changed": {}
+    "changed": {
+      "playedTurn": {
+        "now": -1,
+        "prev": 0
+      }
+    }
   }
 }

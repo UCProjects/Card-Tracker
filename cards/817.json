@@ -24,14 +24,22 @@
     ],
     "selectCards": [],
     "typeSkin": 0,
-    "playedTurn": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
     "ownerId": 0,
     "statuses": [],
     "description": "{{KW:MAGIC}}: {{KW:SWITCH}}: Give all other ally {{TRIBE:FROGGIT|2}} {{SWITCH_LEFT:1|{{KW:TAUNT}}}} or {{SWITCH_RIGHT:1|{{KW:ARMOR}}}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "drawnTurn": -1
+    },
     "removed": {},
-    "changed": {}
+    "changed": {
+      "playedTurn": {
+        "now": -1,
+        "prev": 0
+      }
+    }
   }
 }

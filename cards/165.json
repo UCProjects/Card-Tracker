@@ -22,14 +22,22 @@
     "tribes": [],
     "selectCards": [],
     "typeSkin": 0,
-    "playedTurn": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
     "ownerId": 0,
     "statuses": [],
     "description": "{{KW:NEED}}: A non-{{RARITY:TOKEN}} spell of another SOUL in your hand. {{KW:MAGIC}}: Summon a {{CARD:175|1}}."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "drawnTurn": -1
+    },
     "removed": {},
-    "changed": {}
+    "changed": {
+      "playedTurn": {
+        "now": -1,
+        "prev": 0
+      }
+    }
   }
 }

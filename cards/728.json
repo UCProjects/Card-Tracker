@@ -24,14 +24,22 @@
     ],
     "selectCards": [],
     "typeSkin": 0,
-    "playedTurn": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
     "ownerId": 0,
     "statuses": [],
     "description": "{{KW:MAGIC}}: Equip {{ARTIFACT:47}}. {{KW:ERASE}} 18 {{TRIBE:PIECE|18}} in your dustpile to fill your hand with {{CARD:312|2}} with +3 {{ATK}} and {{KW:DODGE}} (1)."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "drawnTurn": -1
+    },
     "removed": {},
-    "changed": {}
+    "changed": {
+      "playedTurn": {
+        "now": -1,
+        "prev": 0
+      }
+    }
   }
 }

@@ -23,14 +23,22 @@
     "tribes": [],
     "selectCards": [],
     "typeSkin": 0,
-    "playedTurn": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
     "ownerId": 0,
     "statuses": [],
     "description": "{{KW:NEED}}: 10+ {{CARD:665|2}} in the enemy deck. {{KW:MAGIC}}: {{KW:ERASE}} 10 to deal 10 {{DMG}} to an enemy monster and excess to all enemies."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "drawnTurn": -1
+    },
     "removed": {},
-    "changed": {}
+    "changed": {
+      "playedTurn": {
+        "now": -1,
+        "prev": 0
+      }
+    }
   }
 }

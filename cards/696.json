@@ -15,14 +15,22 @@
     "tribes": [],
     "selectCards": [],
     "typeSkin": 0,
-    "playedTurn": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
     "ownerId": 0,
     "statuses": [],
     "description": "Summon {{CARD:688|1}}, earn 7 {{GOLD}}, deal 7 {{DMG}} to all enemies, heal 7 {{HP}} to all allies, and add 7 {{CARD:577|7}} to your hand."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "drawnTurn": -1
+    },
     "removed": {},
-    "changed": {}
+    "changed": {
+      "playedTurn": {
+        "now": -1,
+        "prev": 0
+      }
+    }
   }
 }

@@ -12,19 +12,8 @@
     "description": "Starts with 1 counter. {{KW:TURN_START}}: Gain a counter. {{KW:TURN_END}}: For each counter, give {{STATS:+1|+1}} to a random ally monster. If you played less monsters this turn than the amount of counters, disable this."
   },
   "diffs": {
-    "added": {
-      "artifactType": 0
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "custom": {
-        "now": 1,
-        "prev": 0
-      },
-      "description": {
-        "now": "Starts with 1 counter. {{KW:TURN_START}}: Gain a counter. {{KW:TURN_END}}: For each counter, give {{STATS:+1|+1}} to a random ally monster. If you played less monsters this turn than the amount of counters, disable this.",
-        "prev": "{{KW:TURN_START}}: Gain a counter. {{KW:TURN_END}}: For each counter, give {{STATS:+1|+1}} to a random ally monster. If you played less monsters this turn than the amount of counters, disable this."
-      }
-    }
+    "changed": {}
   }
 }

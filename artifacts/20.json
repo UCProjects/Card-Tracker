@@ -13,9 +13,7 @@
     "description": "Starts with 5 counters. After you spend {{GOLD}} on a {{KW:GENERATED}} card, lose a counter. At 0 counters, add a {{CARD:575|1}} to your hand and reset the counters back to 5."
   },
   "diffs": {
-    "added": {
-      "artifactType": 0
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

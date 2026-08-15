@@ -12,9 +12,7 @@
     "description": "After a monster dies (except {{TRIBE:LOST_SOUL|2}}), gain a counter. {{KW:TURN_END}}: Spend 5 counters to summon the next {{TRIBE:LOST_SOUL|1}} with {{STATS:2|2}} base stats."
   },
   "diffs": {
-    "added": {
-      "artifactType": 0
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

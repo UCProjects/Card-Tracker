@@ -12,19 +12,8 @@
     "description": "{{KW:TURN_END}} and {{KW:SHOCK}}: Spend a counter to deal 1 {{DMG}} to the lowest {{HP}} enemy monster. If you have less {{HP}} than the opponent, deal 1 {{DMG}} to them too."
   },
   "diffs": {
-    "added": {
-      "artifactType": 0
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "custom": {
-        "now": 0,
-        "prev": 6
-      },
-      "description": {
-        "now": "{{KW:TURN_END}} and {{KW:SHOCK}}: Spend a counter to deal 1 {{DMG}} to the lowest {{HP}} enemy monster. If you have less {{HP}} than the opponent, deal 1 {{DMG}} to them too.",
-        "prev": "Starts with 6 counters. {{KW:TURN_END}} and {{KW:SHOCK}}: Spend a counter to deal 1 {{DMG}} to the lowest {{HP}} enemy monster. If you have less {{HP}} than the opponent, deal 1 {{DMG}} to them too."
-      }
-    }
+    "changed": {}
   }
 }

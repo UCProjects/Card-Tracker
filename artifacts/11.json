@@ -12,15 +12,8 @@
     "description": "Starts with 7 counters. Whenever you would overdraw a card, spend a counter instead."
   },
   "diffs": {
-    "added": {
-      "artifactType": 0
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "Starts with 7 counters. Whenever you would overdraw a card, spend a counter instead.",
-        "prev": "Counter starts at 7. Whenever you would overdraw a card, spend a counter instead."
-      }
-    }
+    "changed": {}
   }
 }

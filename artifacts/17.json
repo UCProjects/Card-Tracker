@@ -12,9 +12,7 @@
     "description": "After you take {{DMG}} and have 15 or less {{HP}} remaining, disable this and deal 3 {{DMG}} to all enemy monsters. Excess {{DMG}} is healed back to you."
   },
   "diffs": {
-    "added": {
-      "artifactType": 0
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

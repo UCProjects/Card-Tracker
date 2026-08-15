@@ -12,9 +12,7 @@
     "description": "At the start of the game, add a 3-{{COST}} {{CARD:351|1}} to your hand. After you play a {{RARITY:TOKEN}} card not {{KW:GENERATED}} by this, gain counters equal to its {{COST}}. {{KW:TURN_START}}: Spend 8 counters to add a 2-{{COST}} {{CARD:351|1}} to your hand."
   },
   "diffs": {
-    "added": {
-      "artifactType": 0
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

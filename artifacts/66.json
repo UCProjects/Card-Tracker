@@ -12,9 +12,7 @@
     "description": "At the start of every 3rd turn, add a {{CARD:900|1}} to your hand. For each counter this has, use the next rarity for {{CARD:900|1}} ({{RARITY:COMMON}} > {{RARITY:RARE}} > {{RARITY:EPIC}} > {{RARITY:LEGENDARY}} > Loops back to {{RARITY:COMMON}})"
   },
   "diffs": {
-    "added": {
-      "artifactType": 0
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

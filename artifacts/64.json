@@ -12,15 +12,8 @@
     "description": "{{KW:TURN_END}}: Take {{KW:FATIGUE}} {{DMG}}."
   },
   "diffs": {
-    "added": {
-      "artifactType": 0
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "{{KW:TURN_END}}: Take {{KW:FATIGUE}} {{DMG}}.",
-        "prev": "{{KW:TURN_END}}: Take {{KW:FATIGUE}} {{DMG}}. (Increases by 1 each time!)"
-      }
-    }
+    "changed": {}
   }
 }

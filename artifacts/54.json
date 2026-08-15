@@ -12,9 +12,7 @@
     "description": "After you play a monster costing 4+ {{GOLD}}, gain a counter. Every 5 counters, summon a {{CARD:355|1}} and give it {{STATS:+1|+1}} for every 5 counters this has."
   },
   "diffs": {
-    "added": {
-      "artifactType": 0
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

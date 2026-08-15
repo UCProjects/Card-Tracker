@@ -12,15 +12,8 @@
     "description": "After an ally non-{{RARITY:TOKEN}} monster costing 1+ {{GOLD}} dies, gain a counter. If this has 3, spend them to earn 1 {{GOLD}}."
   },
   "diffs": {
-    "added": {
-      "artifactType": 0
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "description": {
-        "now": "After an ally non-{{RARITY:TOKEN}} monster costing 1+ {{GOLD}} dies, gain a counter. If this has 3, spend them to earn 1 {{GOLD}}.",
-        "prev": "After an ally non-{{RARITY:TOKEN}} monster costing more than 0 dies, gain a counter. If this has 3, spend them to earn 1 {{GOLD}}."
-      }
-    }
+    "changed": {}
   }
 }

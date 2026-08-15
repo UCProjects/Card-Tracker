@@ -29,15 +29,8 @@
     "description": "Add an exact copy of a monster (except {{CARD:52|1}}) to your hand. If it was {{RARITY:LEGENDARY}} or {{RARITY:DETERMINATION}}, give it +2 {{COST}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

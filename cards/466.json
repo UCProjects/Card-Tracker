@@ -29,15 +29,8 @@
     "description": "{{KW:NEED}}: Your deck has no non-{{KW:GENERATED}} spells. {{KW:MAGIC}}: Choose a spell of your SOUL to add to your hand with -2 {{COST}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

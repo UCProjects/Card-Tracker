@@ -27,15 +27,8 @@
     "description": "Trigger the {{KW:DUST}} effect of the next {{TRIBE:LOST_SOUL|1}}. {{KW:DELAY}}: Repeat."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

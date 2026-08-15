@@ -29,15 +29,8 @@
     "description": "{{KW:TURBO}}: If this is {{KW:GENERATED}}, deal 4 {{DMG}} to you. {{KW:DUST}}: Add a {{CARD:237|1}} to the enemy deck."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

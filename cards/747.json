@@ -24,15 +24,8 @@
     "description": "Give all ally {{TRIBE:PLANT|2}} {{KW:TAUNT}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

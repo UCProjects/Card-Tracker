@@ -24,15 +24,8 @@
     "description": "Cast 7 random spells costing 4 or less {{GOLD}} on random targets."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

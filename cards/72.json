@@ -27,15 +27,8 @@
     "description": "Deal an ally monster's {{HP}} as {{DMG}} to the monster in front of it."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

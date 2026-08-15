@@ -29,15 +29,8 @@
     "description": "{{KW:DUST}}: If it's the enemy turn, release the caught monster."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

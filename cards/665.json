@@ -22,15 +22,8 @@
     "description": "Take 1 {{DMG}}. Draw a card (except {{CARD:665|1}})."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

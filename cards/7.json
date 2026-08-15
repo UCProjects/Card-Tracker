@@ -30,15 +30,8 @@
     "description": "{{KW:MAGIC}}: Deal 1 {{DMG}}. If it targeted an ally, gain +1 {{ATK}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

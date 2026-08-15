@@ -29,15 +29,8 @@
     "description": "{{KW:DUST}}: Add 2 {{CARD:665|2}} to the top of the enemy deck."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

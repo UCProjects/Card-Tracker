@@ -24,15 +24,8 @@
     "description": "{{KW:DELAY}}: Summon a {{CARD:724|1}}. If you can't, turn a random ally monster into {{CARD:724|1}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

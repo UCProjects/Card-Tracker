@@ -31,15 +31,8 @@
     "description": "{{KW:DUST}}: Heal 3 {{HP}} to a random damaged ally monster and you."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

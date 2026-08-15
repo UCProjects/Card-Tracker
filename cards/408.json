@@ -29,15 +29,8 @@
     "description": "{{KW:DELAY}} and {{KW:TURN_END}}: Give a random monster in your hand {{STATS:+1|+1}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

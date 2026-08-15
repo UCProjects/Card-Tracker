@@ -29,15 +29,8 @@
     "description": "{{KW:NEED}}: Your deck has no non-{{KW:GENERATED}} {{KW:HASTE}} or {{KW:CHARGE}} monsters. {{KW:MAGIC}}: {{KW:PARALYZE}} the monster in front of this."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

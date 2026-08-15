@@ -26,15 +26,8 @@
     "description": "Heal 4 {{HP}} randomly split among all ally monsters. Give 4 random monsters in your hand {{STATS:+1|+1}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

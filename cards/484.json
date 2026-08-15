@@ -28,15 +28,8 @@
     "description": "Kill all enemy monsters under {{KR}}. Give all enemy monsters {{KR}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

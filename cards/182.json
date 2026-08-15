@@ -27,15 +27,8 @@
     "description": "{{KW:SILENCE}} a monster. {{KW:PARALYZE}} it."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

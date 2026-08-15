@@ -32,15 +32,8 @@
     "description": "{{KW:MAGIC}}: Deal its {{ATK}} as {{DMG}} to an enemy monster."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

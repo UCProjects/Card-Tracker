@@ -29,15 +29,8 @@
     "description": "{{KW:MAGIC}}: If you control 4 {{CARD:295|4}}, give them {{KW:DODGE}} (1), {{KW:TAUNT}}, and {{KW:CHARGE}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

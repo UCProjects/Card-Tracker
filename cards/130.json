@@ -26,15 +26,8 @@
     "description": "Look at 3 random cards in your deck. Give them -1 {{COST}} and choose one to draw."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

@@ -30,16 +30,8 @@
     "description": "{{KW:NEED}}: Your deck has no non-{{KW:GENERATED}} {{RARITY:RARE}} or {{RARITY:EPIC}} cards. {{KW:MAGIC}}: Send a card in your hand to your deck with -4 {{COST}}."
   },
   "diffs": {
-    "added": {
-      "target": "HAND",
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

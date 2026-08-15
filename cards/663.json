@@ -29,15 +29,8 @@
     "description": "{{KW:MAGIC}}: Look at all 0-{{COST}} monsters in your dustpile. Choose one to summon to gain +2 {{ATK}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

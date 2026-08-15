@@ -31,15 +31,8 @@
     "description": "{{KW:MAGIC}}: {{KW:SWITCH}}: {{SWITCH_LEFT:1|Add 3 {{CARD:312|3}} to your hand}} or {{SWITCH_RIGHT:1|Give all {{CARD:312|2}} in your hand and board {{STATS:+1|+1}}}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

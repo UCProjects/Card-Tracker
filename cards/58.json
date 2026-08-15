@@ -29,15 +29,8 @@
     "description": "{{KW:MAGIC}}: Remove negative effects from all other ally monsters and fully heal them."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

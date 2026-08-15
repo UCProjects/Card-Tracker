@@ -22,15 +22,8 @@
     "description": "Look at all {{TRIBE:THRASHING_PART|2}} and choose one to add to your hand."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

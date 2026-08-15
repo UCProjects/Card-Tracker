@@ -31,15 +31,8 @@
     "description": "{{KW:MAGIC}}: Add an exact copy of a random card in the enemy hand to your hand. Give it -1 {{COST}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

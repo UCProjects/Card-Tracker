@@ -31,15 +31,8 @@
     "description": "{{KW:MAGIC}}: Draw a {{TRIBE:PLANT|1}} (except {{CARD:435|1}})."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

@@ -28,15 +28,8 @@
     "description": "Give all ally monsters {{KW:HASTE}} and {{KW:INVULNERABLE}} for this turn."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

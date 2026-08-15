@@ -23,15 +23,8 @@
     "description": "{{KW:PARALYZE}} an enemy monster. Deal 1 {{DMG}} to all other enemies."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

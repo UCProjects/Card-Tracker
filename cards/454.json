@@ -27,16 +27,8 @@
     "description": "Choose a card in your hand to {{KW:ERASE}}. Draw 3 cards."
   },
   "diffs": {
-    "added": {
-      "target": "HAND",
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

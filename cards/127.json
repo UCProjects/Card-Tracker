@@ -29,15 +29,8 @@
     "description": "{{KW:MAGIC}} and {{KW:DUST}}: Add the {{RARITY:BASE}} spell of your SOUL to your hand."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

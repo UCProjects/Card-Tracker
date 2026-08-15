@@ -29,15 +29,8 @@
     "description": "{{KW:MAGIC}}: Look at all spells of the enemy SOUL. Choose one to add to your hand."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

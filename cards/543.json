@@ -29,15 +29,8 @@
     "description": "{{KW:MAGIC}}: Add {{CARD:544|1}} to your hand. Give it -1 {{COST}} for each ally monster with a Tribe."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

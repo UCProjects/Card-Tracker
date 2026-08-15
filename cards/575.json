@@ -22,15 +22,8 @@
     "description": "Give all {{KW:GENERATED}} cards in your hand and deck -1 {{COST}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

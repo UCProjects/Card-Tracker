@@ -22,15 +22,8 @@
     "description": "Cast all {{TRIBE:CHAOS_WEAPON|2}} (except {{CARD:447|1}})!"
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

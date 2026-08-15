@@ -29,15 +29,8 @@
     "description": "{{KW:MAGIC}}: Cast all {{KW:GENERATED}} spells from your hand on random targets."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

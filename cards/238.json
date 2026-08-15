@@ -29,15 +29,8 @@
     "description": "{{KW:DUST}}: Draw a card and give it -2 {{COST}}. {{KW:TURN_START}}: Trigger its {{KW:DUST}} effect and kill this."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

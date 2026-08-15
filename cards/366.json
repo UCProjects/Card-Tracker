@@ -22,15 +22,8 @@
     "description": "{{KW:TURBO}}: Deal {{DMG:3}} to you and draw a card."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

@@ -20,8 +20,8 @@
     "quantity": 1,
     "extension": "BASE",
     "tribes": [
-      "ARACHNID",
-      "PLANT"
+      "PLANT",
+      "ARACHNID"
     ],
     "selectCards": [],
     "typeSkin": 0,
@@ -32,14 +32,18 @@
     "description": "{{KW:MAGIC}}: {{KW:SWITCH}}: {{KW:CATCH}} {{SWITCH_LEFT:1|a {{CARD:115|1}}}} or {{SWITCH_RIGHT:1|a {{CARD:451|1}}}}. {{KW:DUST}}: Release it to your hand with -1 {{COST}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
     "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
+      "tribes": {
+        "now": [
+          "PLANT",
+          "ARACHNID"
+        ],
+        "prev": [
+          "ARACHNID",
+          "PLANT"
+        ]
       }
     }
   }

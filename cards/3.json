@@ -29,15 +29,8 @@
     "description": "{{KW:MAGIC}}: Gain +{{ATK:1}} for each other ally monster."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

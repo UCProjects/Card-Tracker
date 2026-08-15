@@ -29,15 +29,8 @@
     "description": "{{KW:MAGIC}}: Draw a card. If you spent 7+ {{GOLD}} last turn, give it -2 {{COST}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

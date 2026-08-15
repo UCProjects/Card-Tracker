@@ -31,15 +31,8 @@
     "description": "{{KW:DUST}}: Deal 4 {{DMG}} to a random damaged living enemy monster."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

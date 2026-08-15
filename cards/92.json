@@ -27,15 +27,8 @@
     "description": "Deal 3 {{DMG}}. Give excess {{DMG}} as {{HP}} to all allies."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

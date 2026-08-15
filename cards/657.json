@@ -30,16 +30,8 @@
     "description": "{{KW:MAGIC}}: Choose a card in your hand. {{KW:ERASE}} it to add 2 {{CARD:452|2}} to your hand."
   },
   "diffs": {
-    "added": {
-      "target": "HAND",
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

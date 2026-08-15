@@ -31,15 +31,8 @@
     "description": "{{KW:DUST}} and {{KW:SYNERGY}}: Add a {{CARD:136|1}} to your hand with +2 {{HP}} and {{KW:HASTE}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

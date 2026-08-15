@@ -26,15 +26,8 @@
     "description": "Look at {{CARD:463}} and {{CARD:464|1}}. Choose one to add to your hand."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

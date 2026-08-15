@@ -29,15 +29,8 @@
     "description": "{{KW:MAGIC}}: Both players draw cards until they have 6 in their hand."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

@@ -31,15 +31,8 @@
     "description": "{{KW:MAGIC}}: Give all other ally {{TRIBE:SNAIL|2}} +1 {{ATK}}."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

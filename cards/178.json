@@ -27,15 +27,8 @@
     "description": "Kill an ally monster. Deal its {{ATK}} as {{DMG}} to all enemy monsters."
   },
   "diffs": {
-    "added": {
-      "drawnTurn": -1
-    },
+    "added": {},
     "removed": {},
-    "changed": {
-      "playedTurn": {
-        "now": -1,
-        "prev": 0
-      }
-    }
+    "changed": {}
   }
 }

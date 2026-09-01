@@ -9,11 +9,16 @@
     "custom": 0,
     "disabled": false,
     "artifactType": 0,
-    "description": "{{KW:TURN_END}}: If your board is full, add copies of all non-{{RARITY:DETERMINATION}} ally monsters to your deck with -1 {{COST}} and disable this."
+    "description": "{{KW:TURN_END}}: If your board is full, add copies of the 2 leftmost non-{{RARITY:DETERMINATION}} monsters to your hand and 2 rightmost non-{{RARITY:DETERMINATION}} monsters to your deck with -1 {{COST}} and disable this."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_END}}: If your board is full, add copies of the 2 leftmost non-{{RARITY:DETERMINATION}} monsters to your hand and 2 rightmost non-{{RARITY:DETERMINATION}} monsters to your deck with -1 {{COST}} and disable this.",
+        "prev": "{{KW:TURN_END}}: If your board is full, add copies of all non-{{RARITY:DETERMINATION}} ally monsters to your deck with -1 {{COST}} and disable this."
+      }
+    }
   }
 }

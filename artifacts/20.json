@@ -2,8 +2,8 @@
   "artifact": {
     "id": 20,
     "counter": 5,
-    "name": "Hourglass",
-    "image": "Hourglass",
+    "name": "Silver Watch",
+    "image": "Silver_Watch",
     "cost": 300,
     "legendary": false,
     "unavailable": false,
@@ -15,6 +15,15 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "name": {
+        "now": "Silver Watch",
+        "prev": "Hourglass"
+      },
+      "image": {
+        "now": "Silver_Watch",
+        "prev": "Hourglass"
+      }
+    }
   }
 }

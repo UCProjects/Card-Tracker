@@ -1,8 +1,8 @@
 {
   "artifact": {
     "id": 18,
-    "name": "Veteran",
-    "image": "Veteran",
+    "name": "Power Band",
+    "image": "Power_Band",
     "cost": 1000,
     "legendary": true,
     "unavailable": false,
@@ -14,6 +14,15 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "name": {
+        "now": "Power Band",
+        "prev": "Veteran"
+      },
+      "image": {
+        "now": "Power_Band",
+        "prev": "Veteran"
+      }
+    }
   }
 }

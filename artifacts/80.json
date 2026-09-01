@@ -1,0 +1,22 @@
+{
+  "artifact": {
+    "id": 80,
+    "goal": 9,
+    "name": "The Forbidden Path",
+    "image": "The_Forbidden_Path",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "artifactType": 1,
+    "description": "{{KW:QUEST_GOAL}}: 9. After an ally monster dies to an ally card, gain a counter. After you cast {{CARD:711|1}}, gain 9 counters. {{KW:QUEST_REWARD}}: Equip the {{ARTIFACT:79}} artifact and add a {{CARD:703|1}} with {{KW:LOOP}} (2) to your hand."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

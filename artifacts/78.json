@@ -1,0 +1,21 @@
+{
+  "artifact": {
+    "id": 78,
+    "name": "Susie's Apron",
+    "image": "Susies_Apron",
+    "cost": 300,
+    "legendary": false,
+    "unavailable": false,
+    "custom": 0,
+    "disabled": false,
+    "artifactType": 0,
+    "description": "At the end of every 4th turn, enchant 2 random empty enemy slots with {{ENCHANT:THE_FLAME|2}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

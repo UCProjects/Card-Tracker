@@ -1,8 +1,8 @@
 {
   "artifact": {
     "id": 14,
-    "name": "Copycat",
-    "image": "Copycat",
+    "name": "NetskieHat",
+    "image": "NetskieHat",
     "cost": 300,
     "legendary": false,
     "unavailable": false,
@@ -14,6 +14,15 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "name": {
+        "now": "NetskieHat",
+        "prev": "Copycat"
+      },
+      "image": {
+        "now": "NetskieHat",
+        "prev": "Copycat"
+      }
+    }
   }
 }

@@ -1,8 +1,8 @@
 {
   "artifact": {
     "id": 40,
-    "name": "Good Food",
-    "image": "Good_Food",
+    "name": "Blue Ribbon",
+    "image": "Blue_Ribbon",
     "cost": 300,
     "legendary": false,
     "unavailable": false,
@@ -14,6 +14,15 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "name": {
+        "now": "Blue Ribbon",
+        "prev": "Good Food"
+      },
+      "image": {
+        "now": "Blue_Ribbon",
+        "prev": "Good_Food"
+      }
+    }
   }
 }

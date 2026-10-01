@@ -9,11 +9,16 @@
     "custom": 0,
     "disabled": false,
     "artifactType": 0,
-    "description": "After an ally monster kills another monster, gain a counter. At 5, add a {{CARD:712|1}} to your hand and reset this back to 0. {{KW:SUPPORT}}: Give the attacker {{STATS:+1|+1}}."
+    "description": "After an ally monster kills another monster during your turn, gain a counter. At 5, add an {{CARD:712|1}} to your hand and reset this back to 0. {{KW:SUPPORT}}: Give the attacker {{STATS:+1|+1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "After an ally monster kills another monster during your turn, gain a counter. At 5, add an {{CARD:712|1}} to your hand and reset this back to 0. {{KW:SUPPORT}}: Give the attacker {{STATS:+1|+1}}.",
+        "prev": "After an ally monster kills another monster, gain a counter. At 5, add a {{CARD:712|1}} to your hand and reset this back to 0. {{KW:SUPPORT}}: Give the attacker {{STATS:+1|+1}}."
+      }
+    }
   }
 }

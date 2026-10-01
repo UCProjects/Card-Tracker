@@ -1,0 +1,21 @@
+{
+  "artifact": {
+    "id": 82,
+    "name": "Ambushing Spears",
+    "image": "Ambushing_Spears",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 5,
+    "disabled": false,
+    "artifactType": 0,
+    "description": "Starts with 5 counters. {{KW:TURN_START}}: Spend a counter to enchant 2 random unenchanted enemy slots with {{ENCHANT:AMBUSHING_SPEARS|2}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

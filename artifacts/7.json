@@ -9,11 +9,16 @@
     "custom": 0,
     "disabled": false,
     "artifactType": 0,
-    "description": "Increase XP reward by 50%."
+    "description": "You gain 50% more XP for LV and Friendship."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "You gain 50% more XP for LV and Friendship.",
+        "prev": "Increase XP reward by 50%."
+      }
+    }
   }
 }

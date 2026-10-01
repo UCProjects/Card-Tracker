@@ -1,0 +1,21 @@
+{
+  "artifact": {
+    "id": 84,
+    "name": "Undying Soul",
+    "image": "Undying_Soul",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "artifactType": 0,
+    "description": "Once per game, upon reaching 10 {{HP}} or below, set your {{HP}} to 10 and gain a counter. With a counter: {{KW:INVULNERABLE}} on the enemy turn. {{KW:TURN_START}}: Take {{KW:FATIGUE}} {{DMG}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

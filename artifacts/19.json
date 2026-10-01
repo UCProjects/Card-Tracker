@@ -1,8 +1,8 @@
 {
   "artifact": {
     "id": 19,
-    "name": "Spy",
-    "image": "Spy",
+    "name": "Insider Info",
+    "image": "Insider_Info",
     "cost": 300,
     "legendary": false,
     "unavailable": false,
@@ -14,6 +14,15 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "name": {
+        "now": "Insider Info",
+        "prev": "Spy"
+      },
+      "image": {
+        "now": "Insider_Info",
+        "prev": "Spy"
+      }
+    }
   }
 }

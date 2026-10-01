@@ -1,0 +1,22 @@
+{
+  "artifact": {
+    "id": 85,
+    "goal": 30,
+    "name": "Respite",
+    "image": "Respite",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "artifactType": 1,
+    "description": "{{KW:QUEST_GOAL}}: 30. Gain a counter after {{ENCHANT:SPEAR_OF_COURAGE|1}} blocks {{DMG}} during the enemy turn. {{KW:QUEST_REWARD}}: Add {{CARD:998|1}} to your hand."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

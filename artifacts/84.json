@@ -12,9 +12,7 @@
     "description": "Once per game, upon reaching 10 {{HP}} or below, set your {{HP}} to 10 and gain a counter. With a counter: {{KW:INVULNERABLE}} on the enemy turn. {{KW:TURN_START}}: Take {{KW:FATIGUE}} {{DMG}}."
   },
   "diffs": {
-    "added": {
-      "new": true
-    },
+    "added": {},
     "removed": {},
     "changed": {}
   }

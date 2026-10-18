@@ -9,11 +9,16 @@
     "custom": 0,
     "disabled": false,
     "artifactType": 0,
-    "description": "{{KW:TURN_END}}: {{KW:ERASE}} 6 non-{{RARITY:TOKEN}} monsters in your dustpile to summon a {{CARD:451|1}}."
+    "description": "{{KW:TURN_END}}: {{KW:ERASE}} 6 non-{{RARITY:TOKEN}} monsters in your dustpile to summon a base {{STATS:3|3}} {{CARD:462|1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TURN_END}}: {{KW:ERASE}} 6 non-{{RARITY:TOKEN}} monsters in your dustpile to summon a base {{STATS:3|3}} {{CARD:462|1}}.",
+        "prev": "{{KW:TURN_END}}: {{KW:ERASE}} 6 non-{{RARITY:TOKEN}} monsters in your dustpile to summon a {{CARD:451|1}}."
+      }
+    }
   }
 }

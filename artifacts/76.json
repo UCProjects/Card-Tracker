@@ -10,11 +10,16 @@
     "custom": 0,
     "disabled": false,
     "artifactType": 1,
-    "description": "{{KW:QUEST_GOAL}}: 15. {{KW:QUEST_REWARD}}: Summon {{CARD:978|1}} and add {{CARD:977|1}} to your deck then reset this quest. {{KW:TURN_START}}: Add a {{CARD:969|1}} to your hand if you have none."
+    "description": "{{KW:QUEST_GOAL}}: 15. {{KW:QUEST_REWARD}}: Summon {{CARD:978|1}} and add {{CARD:977|1}} to your deck then reset this quest. {{KW:TURN_START}}: Gain 1 Doki and add a {{CARD:969|1}} to your hand if you have none."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:QUEST_GOAL}}: 15. {{KW:QUEST_REWARD}}: Summon {{CARD:978|1}} and add {{CARD:977|1}} to your deck then reset this quest. {{KW:TURN_START}}: Gain 1 Doki and add a {{CARD:969|1}} to your hand if you have none.",
+        "prev": "{{KW:QUEST_GOAL}}: 15. {{KW:QUEST_REWARD}}: Summon {{CARD:978|1}} and add {{CARD:977|1}} to your deck then reset this quest. {{KW:TURN_START}}: Add a {{CARD:969|1}} to your hand if you have none."
+      }
+    }
   }
 }

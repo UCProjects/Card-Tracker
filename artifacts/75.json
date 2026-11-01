@@ -9,11 +9,16 @@
     "custom": 0,
     "disabled": false,
     "artifactType": 0,
-    "description": "The third monster you play each turn gains {{KW:HASTE}} and {{STATS:+1|+1}}."
+    "description": "The third monster you play each turn gains {{KW:HASTE}} and +1 {{ATK}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "The third monster you play each turn gains {{KW:HASTE}} and +1 {{ATK}}.",
+        "prev": "The third monster you play each turn gains {{KW:HASTE}} and {{STATS:+1|+1}}."
+      }
+    }
   }
 }

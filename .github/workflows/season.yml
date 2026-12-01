@@ -2,7 +2,7 @@ name: Season Update
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 12 1 * *" # About 3 hours after reset
+    - cron: "0 */6 1-14 * *"
 jobs:
   run:
     runs-on: ubuntu-latest

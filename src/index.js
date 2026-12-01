@@ -22,7 +22,9 @@ async function loadChanges(from = `${origin}/card-data/latest.json`, lang = `${o
   const language = lang.startsWith('https://') ? needle(lang).then(res => res.body) : readFile(lang);
   const allCards = fetchCards(from);
   const period = updatePeriod(new Date());
-  const rerun = await readFile(updateFile).then(JSON.parse).then((last) => last.period === period).catch(() => false);
+  const last = await readFile(updateFile).then(JSON.parse).catch(() => ({}));
+  const rerun = last.period === period;
+  const updates = rerun ? last.updates || 0 : 0;
   if (rerun) console.log(`Re-running the ${period} update`);
   return allCards.then(({cards} = {}) => {
     // TODO: compare hash from latest.json, only process if new things
@@ -91,7 +93,7 @@ async function loadChanges(from = `${origin}/card-data/latest.json`, lang = `${o
       const count = data.reduce((cur, {changes}) => cur + changes, 0);
       console.log(count, 'changes.');
       return writeFile('latestDiffs.json', JSON.stringify(diffs, replacer, 2));
-    }).then(() => commit ? writeFile(updateFile, `${JSON.stringify({ period }, null, 2)}\n`) : undefined)
+    }).then(() => commit ? writeFile(updateFile, `${JSON.stringify({ period, updates }, null, 2)}\n`) : undefined)
       .then(() => commit ? saveImages(cards) : undefined);
   });
 }

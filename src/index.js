@@ -10,6 +10,7 @@ const access = util.promisify(fs.access);
 const writeFile = util.promisify(fs.writeFile);
 const origin = 'https://undercards.net';
 const updateFile = 'lastUpdate.json';
+const imageTagsFile = 'imageTags.json';
 const [from, lang] = process.argv.slice(2);
 
 loadChanges(from, lang).catch((e) => {
@@ -115,27 +116,41 @@ function baseline(saved, rerun) {
 }
 
 async function saveImages(cards) {
+  const tags = await readFile(imageTagsFile).then(JSON.parse).catch(() => ({}));
   const queue = [...cards];
-  const failed = [];
+  const results = { saved: [], unchanged: [], failed: [] };
   const worker = async () => {
     while (queue.length) {
       const card = queue.shift();
-      if (!await saveImage(card)) failed.push(card.id);
+      results[await saveImage(card, tags)].push(card.id);
     }
   };
   await Promise.all(Array.from({ length: 8 }, worker));
-  if (failed.length) console.warn('Images not saved:', failed.join(', '));
+  await writeFile(imageTagsFile, `${JSON.stringify(tags, null, 2)}\n`);
+  console.log(`${results.saved.length} images saved, ${results.unchanged.length} unchanged.`);
+  if (results.failed.length) console.warn('Images not saved:', results.failed.join(', '));
 }
 
-async function saveImage({ id, image }) {
-  if (!image) return false;
+async function saveImage({ id, image }, tags) {
+  if (!image) return 'failed';
+  const file = `./cards/${id}.png`;
+  const known = tags[id] && tags[id].image === image && await access(file).then(() => true, () => false);
   try {
-    const res = await needle('get', `${origin}/images/cards/${encodeURI(image)}.png`, { follow_max: 3 });
-    if (res.statusCode !== 200 || !Buffer.isBuffer(res.body) || !res.body.length) return false;
-    await writeFile(`./cards/${id}.png`, res.body);
-    return true;
+    const res = await needle('get', `${origin}/images/cards/${encodeURI(image)}.png`, {
+      follow_max: 3,
+      headers: known ? { 'If-None-Match': tags[id].etag } : {},
+    });
+    if (res.statusCode === 304) return 'unchanged';
+    if (res.statusCode !== 200 || !Buffer.isBuffer(res.body) || !res.body.length) return 'failed';
+    await writeFile(file, res.body);
+    if (res.headers.etag) {
+      tags[id] = { image, etag: res.headers.etag };
+    } else {
+      delete tags[id];
+    }
+    return 'saved';
   } catch (e) {
-    return false;
+    return 'failed';
   }
 }
 

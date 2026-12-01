@@ -1,0 +1,34 @@
+name: Update Watchdog
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 2,16 * *"
+permissions:
+  contents: read
+  actions: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Check the last update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          month=$(date -u +%Y-%m)
+          if [ "$(date -u +%-d)" -lt 15 ]; then
+            expected="$month season"
+            workflow=season.yml
+          else
+            expected="$month midseason"
+            workflow=midseason.yml
+          fi
+          actual=$(jq -r .period lastUpdate.json)
+          if [ "$actual" = "$expected" ]; then
+            echo "The $expected update ran"
+            exit 0
+          fi
+          gh workflow run "$workflow"
+          echo "::error::The $expected update did not run (last recorded: $actual), started $workflow"
+          exit 1

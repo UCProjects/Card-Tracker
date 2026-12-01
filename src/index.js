@@ -85,8 +85,33 @@ async function loadChanges(from = `${origin}/card-data/latest.json`, lang = `${o
       const count = data.reduce((cur, {changes}) => cur + changes, 0);
       console.log(count, 'changes.');
       return writeFile('latestDiffs.json', JSON.stringify(diffs, replacer, 2));
-    });
+    }).then(() => commit ? saveImages(cards) : undefined);
   });
+}
+
+async function saveImages(cards) {
+  const queue = [...cards];
+  const failed = [];
+  const worker = async () => {
+    while (queue.length) {
+      const card = queue.shift();
+      if (!await saveImage(card)) failed.push(card.id);
+    }
+  };
+  await Promise.all(Array.from({ length: 8 }, worker));
+  if (failed.length) console.warn('Images not saved:', failed.join(', '));
+}
+
+async function saveImage({ id, image }) {
+  if (!image) return false;
+  try {
+    const res = await needle('get', `${origin}/images/cards/${encodeURI(image)}.png`, { follow_max: 3 });
+    if (res.statusCode !== 200 || !Buffer.isBuffer(res.body) || !res.body.length) return false;
+    await writeFile(`./cards/${id}.png`, res.body);
+    return true;
+  } catch (e) {
+    return false;
+  }
 }
 
 function parseJson(data) {

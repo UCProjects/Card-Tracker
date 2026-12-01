@@ -1,9 +1,9 @@
 {
   "card": {
-    "attack": 6,
+    "attack": 7,
     "hp": 2,
     "maxHp": 2,
-    "originalAttack": 6,
+    "originalAttack": 7,
     "originalHp": 2,
     "dead": false,
     "boardPosition": -1,
@@ -39,6 +39,15 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 7,
+        "prev": 6
+      },
+      "originalAttack": {
+        "now": 7,
+        "prev": 6
+      }
+    }
   }
 }

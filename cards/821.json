@@ -9,7 +9,7 @@
     "cost": 3,
     "rarity": "TOKEN",
     "originalCost": 3,
-    "target": "ENEMY",
+    "target": "ALL",
     "shiny": false,
     "quantity": 1,
     "extension": "UTY",
@@ -30,11 +30,20 @@
         "displayCounter": false
       }
     ],
-    "description": "Deal 4 {{DMG}} to an enemy. {{KW:BULLSEYE}}: Add {{CARD:822|1}} to your hand."
+    "description": "Deal 4 {{DMG}}. {{KW:BULLSEYE}}: Add {{CARD:822|1}} to your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "target": {
+        "now": "ALL",
+        "prev": "ENEMY"
+      },
+      "description": {
+        "now": "Deal 4 {{DMG}}. {{KW:BULLSEYE}}: Add {{CARD:822|1}} to your hand.",
+        "prev": "Deal 4 {{DMG}} to an enemy. {{KW:BULLSEYE}}: Add {{CARD:822|1}} to your hand."
+      }
+    }
   }
 }

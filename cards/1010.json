@@ -35,24 +35,77 @@
       },
       {
         "statusType": "POSITIVE",
-        "name": "Dodge",
-        "statusBehavior": "STACKABLE",
+        "name": "Haste",
+        "statusBehavior": "UNIQUE",
         "counter": 1,
-        "displayCounter": true
+        "displayCounter": false
       },
       {
         "statusType": "POSITIVE",
-        "name": "Haste",
+        "name": "Armor",
         "statusBehavior": "UNIQUE",
         "counter": 1,
         "displayCounter": false
       }
     ],
-    "description": "{{KW:HASTE}}. {{KW:DODGE}} (1). {{KW:MAGIC}}: Add a {{STATS:3|3}} {{CARD:431|1}} to your hand. {{KW:SUPPORT}}: Give it {{STATS:-1|+1|+1}}."
+    "description": "{{KW:HASTE}}. {{KW:ARMOR}}. {{KW:MAGIC}}: Add a {{STATS:2|2}} {{CARD:431|1}} to your hand. {{KW:SUPPORT}}: Give it {{STATS:-1|+1|+1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "statuses": {
+        "now": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Support",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Haste",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Armor",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ],
+        "prev": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Support",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Dodge",
+            "statusBehavior": "STACKABLE",
+            "counter": 1,
+            "displayCounter": true
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Haste",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ]
+      },
+      "description": {
+        "now": "{{KW:HASTE}}. {{KW:ARMOR}}. {{KW:MAGIC}}: Add a {{STATS:2|2}} {{CARD:431|1}} to your hand. {{KW:SUPPORT}}: Give it {{STATS:-1|+1|+1}}.",
+        "prev": "{{KW:HASTE}}. {{KW:DODGE}} (1). {{KW:MAGIC}}: Add a {{STATS:3|3}} {{CARD:431|1}} to your hand. {{KW:SUPPORT}}: Give it {{STATS:-1|+1|+1}}."
+      }
+    }
   }
 }

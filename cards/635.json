@@ -1,9 +1,9 @@
 {
   "card": {
-    "attack": 8,
+    "attack": 3,
     "hp": 8,
     "maxHp": 8,
-    "originalAttack": 8,
+    "originalAttack": 3,
     "originalHp": 8,
     "dead": false,
     "boardPosition": -1,
@@ -13,9 +13,9 @@
     "name": "Susie Statue",
     "image": "Susie_Statue",
     "baseImage": "Susie_Statue",
-    "cost": 7,
+    "cost": 8,
     "rarity": "EPIC",
-    "originalCost": 7,
+    "originalCost": 8,
     "shiny": false,
     "quantity": 1,
     "extension": "DELTARUNE",
@@ -25,12 +25,53 @@
     "playedTurn": -1,
     "drawnTurn": -1,
     "ownerId": 0,
-    "statuses": [],
-    "description": "{{KW:TURN_START}}: Attack a random enemy monster if there are any."
+    "statuses": [
+      {
+        "statusType": "POSITIVE",
+        "name": "Taunt",
+        "statusBehavior": "UNIQUE",
+        "counter": 1,
+        "displayCounter": false
+      }
+    ],
+    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Set the stats of all other ally monsters and the monster in front of this to {{STATS:3|3}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 3,
+        "prev": 8
+      },
+      "originalAttack": {
+        "now": 3,
+        "prev": 8
+      },
+      "cost": {
+        "now": 8,
+        "prev": 7
+      },
+      "originalCost": {
+        "now": 8,
+        "prev": 7
+      },
+      "statuses": {
+        "now": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Taunt",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ],
+        "prev": []
+      },
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Set the stats of all other ally monsters and the monster in front of this to {{STATS:3|3}}.",
+        "prev": "{{KW:TURN_START}}: Attack a random enemy monster if there are any."
+      }
+    }
   }
 }

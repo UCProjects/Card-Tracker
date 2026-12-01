@@ -1,0 +1,32 @@
+{
+  "card": {
+    "id": 1031,
+    "fixedId": 1031,
+    "typeCard": 1,
+    "name": "Red Buster",
+    "image": "Red_Buster",
+    "baseImage": "Red_Buster",
+    "cost": 5,
+    "rarity": "TOKEN",
+    "originalCost": 5,
+    "target": "ALL",
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [],
+    "description": "Deal 10 {{DMG}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

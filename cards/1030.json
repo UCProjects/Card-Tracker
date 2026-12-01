@@ -1,0 +1,39 @@
+{
+  "card": {
+    "id": 1030,
+    "fixedId": 1030,
+    "typeCard": 1,
+    "name": "Rude Buster",
+    "image": "Rude_Buster",
+    "baseImage": "Rude_Buster",
+    "cost": 2,
+    "rarity": "TOKEN",
+    "originalCost": 2,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [
+      {
+        "statusType": "POSITIVE",
+        "name": "Loop",
+        "statusBehavior": "STACKABLE",
+        "counter": 3,
+        "displayCounter": true
+      }
+    ],
+    "description": "{{KW:LOOP}} (3). Choose a card in your deck to {{KW:ERASE}} and deal 4 {{DMG}} to the highest {{HP}} enemy monster. If your deck is empty, turn the copy into {{CARD:1031|1}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

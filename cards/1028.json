@@ -1,0 +1,38 @@
+{
+  "card": {
+    "attack": 5,
+    "hp": 7,
+    "maxHp": 7,
+    "originalAttack": 5,
+    "originalHp": 7,
+    "dead": false,
+    "boardPosition": -1,
+    "id": 1028,
+    "fixedId": 1028,
+    "typeCard": 0,
+    "name": "Battle Ball",
+    "image": "Battle_Ball",
+    "baseImage": "Battle_Ball",
+    "cost": 7,
+    "rarity": "EPIC",
+    "originalCost": 7,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [],
+    "description": "{{KW:MAGIC}}: Give adjacent ally monsters {{STATS:+2|+2}} and {{KW:HASTE}}. {{KW:DELAY}}: {{KW:SILENCE}} them."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

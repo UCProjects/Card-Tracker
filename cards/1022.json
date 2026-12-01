@@ -1,0 +1,31 @@
+{
+  "card": {
+    "id": 1022,
+    "fixedId": 1022,
+    "typeCard": 1,
+    "name": "Roaring",
+    "image": "Roaring",
+    "baseImage": "Roaring",
+    "cost": 0,
+    "rarity": "STORY",
+    "originalCost": 0,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [],
+    "description": "Gain 40 {{ARTIFACT:89}} counters."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

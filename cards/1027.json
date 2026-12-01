@@ -1,0 +1,39 @@
+{
+  "card": {
+    "attack": 1,
+    "hp": 1,
+    "maxHp": 1,
+    "originalAttack": 1,
+    "originalHp": 1,
+    "dead": false,
+    "boardPosition": -1,
+    "id": 1027,
+    "fixedId": 1027,
+    "typeCard": 0,
+    "name": "Pixel Monster",
+    "image": "Pixel_Monster",
+    "baseImage": "Pixel_Monster",
+    "cost": 1,
+    "rarity": "COMMON",
+    "originalCost": 1,
+    "target": "MONSTER",
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [],
+    "description": "{{KW:MAGIC}}: Give a monster {{STATS:+1|+1}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

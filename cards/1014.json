@@ -1,0 +1,32 @@
+{
+  "card": {
+    "id": 1014,
+    "fixedId": 1014,
+    "typeCard": 1,
+    "name": "Tracking Swords",
+    "image": "Tracking_Swords",
+    "baseImage": "Tracking_Swords",
+    "cost": 5,
+    "rarity": "STORY",
+    "originalCost": 5,
+    "target": "ENEMY_MONSTER",
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [],
+    "description": "Kill an enemy monster. Add 2 {{CARD:936|2}} to the enemy deck, except the top."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

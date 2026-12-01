@@ -1,0 +1,31 @@
+{
+  "card": {
+    "id": 1020,
+    "fixedId": 1020,
+    "typeCard": 1,
+    "name": "Strike the Earth",
+    "image": "Strike_the_Earth",
+    "baseImage": "Strike_the_Earth",
+    "cost": 9,
+    "rarity": "STORY",
+    "originalCost": 9,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [],
+    "description": "Open a {{ARTIFACT:65}} with 999 counters."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "card": {
+    "id": 1023,
+    "fixedId": 1023,
+    "typeCard": 1,
+    "name": "Swoon",
+    "image": "Swoon",
+    "baseImage": "Swoon",
+    "cost": 0,
+    "rarity": "STORY",
+    "originalCost": 0,
+    "target": "ENEMY",
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [],
+    "description": "{{KW:ERASE}} the target."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

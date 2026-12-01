@@ -1,0 +1,40 @@
+{
+  "card": {
+    "id": 1016,
+    "fixedId": 1016,
+    "typeCard": 1,
+    "name": "Rotating Slash",
+    "image": "Rotating_Slash",
+    "baseImage": "Rotating_Slash",
+    "cost": 2,
+    "rarity": "STORY",
+    "originalCost": 2,
+    "target": "ALL",
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [
+      {
+        "statusType": "POSITIVE",
+        "name": "Bullseye",
+        "statusBehavior": "UNIQUE",
+        "counter": 1,
+        "displayCounter": false
+      }
+    ],
+    "description": "Deal 2 {{DMG}}, doubled for each other {{CARD:1016|1}} cast this turn. {{KW:BULLSEYE}}: Add a copy to your hand. {{KW:DELAY}}: {{KW:ERASE}} that copy from your hand."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

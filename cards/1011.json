@@ -1,10 +1,10 @@
 {
   "card": {
-    "attack": 4,
-    "hp": 3,
-    "maxHp": 3,
-    "originalAttack": 4,
-    "originalHp": 3,
+    "attack": 9,
+    "hp": 8,
+    "maxHp": 8,
+    "originalAttack": 9,
+    "originalHp": 8,
     "dead": false,
     "boardPosition": -1,
     "id": 1011,
@@ -25,12 +25,57 @@
     "playedTurn": -1,
     "drawnTurn": -1,
     "ownerId": 0,
-    "statuses": [],
-    "description": "{{KW:MAGIC}}: Cast all non-{{RARITY:TOKEN}} spells you played last turn. If possible, target the monster in front of this."
+    "statuses": [
+      {
+        "statusType": "POSITIVE",
+        "name": "Taunt",
+        "statusBehavior": "UNIQUE",
+        "counter": 1,
+        "displayCounter": false
+      }
+    ],
+    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Cast a copy of the most expensive non-{{RARITY:TOKEN}} spell in your deck. Lose {{ATK}} equal to its cost."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 9,
+        "prev": 4
+      },
+      "hp": {
+        "now": 8,
+        "prev": 3
+      },
+      "maxHp": {
+        "now": 8,
+        "prev": 3
+      },
+      "originalAttack": {
+        "now": 9,
+        "prev": 4
+      },
+      "originalHp": {
+        "now": 8,
+        "prev": 3
+      },
+      "statuses": {
+        "now": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Taunt",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ],
+        "prev": []
+      },
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Cast a copy of the most expensive non-{{RARITY:TOKEN}} spell in your deck. Lose {{ATK}} equal to its cost.",
+        "prev": "{{KW:MAGIC}}: Cast all non-{{RARITY:TOKEN}} spells you played last turn. If possible, target the monster in front of this."
+      }
+    }
   }
 }

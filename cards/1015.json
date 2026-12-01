@@ -1,0 +1,31 @@
+{
+  "card": {
+    "id": 1015,
+    "fixedId": 1015,
+    "typeCard": 1,
+    "name": "The Stars",
+    "image": "The_Stars",
+    "baseImage": "The_Stars",
+    "cost": 0,
+    "rarity": "STORY",
+    "originalCost": 0,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [],
+    "description": "Spend 2 {{GOLD}} to summon a {{STATS:3|3}} {{CARD:706|1}} that attacks the lowest {{HP}} enemy monster. Repeat while possible."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

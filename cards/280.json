@@ -1,10 +1,10 @@
 {
   "card": {
-    "attack": 3,
-    "hp": 7,
-    "maxHp": 7,
-    "originalAttack": 3,
-    "originalHp": 7,
+    "attack": 6,
+    "hp": 5,
+    "maxHp": 5,
+    "originalAttack": 6,
+    "originalHp": 5,
     "dead": false,
     "boardPosition": -1,
     "id": 280,
@@ -14,8 +14,9 @@
     "image": "Susie",
     "baseImage": "Susie",
     "cost": 8,
-    "rarity": "LEGENDARY",
+    "rarity": "DETERMINATION",
     "originalCost": 8,
+    "target": "HAND",
     "shiny": false,
     "quantity": 1,
     "extension": "DELTARUNE",
@@ -28,17 +29,68 @@
     "statuses": [
       {
         "statusType": "POSITIVE",
-        "name": "Taunt",
+        "name": "Haste",
         "statusBehavior": "UNIQUE",
         "counter": 1,
         "displayCounter": false
       }
     ],
-    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Set the stats of all other ally monsters and the monster in front of this to {{STATS:3|3}}."
+    "description": "{{KW:QUEST}}: {{QUEST:95}}. {{KW:HASTE}}. {{KW:MAGIC}}: Choose a card in your hand. {{KW:ERASE}} the adjacent ones to gain {{STATS:+2|+2}} for each."
   },
   "diffs": {
-    "added": {},
+    "added": {
+      "target": "HAND"
+    },
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 6,
+        "prev": 3
+      },
+      "hp": {
+        "now": 5,
+        "prev": 7
+      },
+      "maxHp": {
+        "now": 5,
+        "prev": 7
+      },
+      "originalAttack": {
+        "now": 6,
+        "prev": 3
+      },
+      "originalHp": {
+        "now": 5,
+        "prev": 7
+      },
+      "rarity": {
+        "now": "DETERMINATION",
+        "prev": "LEGENDARY"
+      },
+      "statuses": {
+        "now": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Haste",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ],
+        "prev": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Taunt",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ]
+      },
+      "description": {
+        "now": "{{KW:QUEST}}: {{QUEST:95}}. {{KW:HASTE}}. {{KW:MAGIC}}: Choose a card in your hand. {{KW:ERASE}} the adjacent ones to gain {{STATS:+2|+2}} for each.",
+        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: Set the stats of all other ally monsters and the monster in front of this to {{STATS:3|3}}."
+      }
+    }
   }
 }

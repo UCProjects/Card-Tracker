@@ -1,0 +1,31 @@
+{
+  "card": {
+    "id": 1017,
+    "fixedId": 1017,
+    "typeCard": 1,
+    "name": "Box Splitter",
+    "image": "Box_Splitter",
+    "baseImage": "Box_Splitter",
+    "cost": 7,
+    "rarity": "STORY",
+    "originalCost": 7,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [],
+    "description": "Enchant the 2 center enemy slots with {{ENCHANT:SPLITTING_SLASH|1}}. Kill the monsters on them."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

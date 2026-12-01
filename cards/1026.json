@@ -1,0 +1,46 @@
+{
+  "card": {
+    "attack": 7,
+    "hp": 8,
+    "maxHp": 8,
+    "originalAttack": 7,
+    "originalHp": 8,
+    "dead": false,
+    "boardPosition": -1,
+    "id": 1026,
+    "fixedId": 1026,
+    "typeCard": 0,
+    "name": "Titan Hand",
+    "image": "Titan_Hand",
+    "baseImage": "Titan_Hand",
+    "cost": 11,
+    "rarity": "EPIC",
+    "originalCost": 11,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [
+      {
+        "statusType": "POSITIVE",
+        "name": "Darkspawn",
+        "statusBehavior": "UNIQUE",
+        "counter": 1,
+        "displayCounter": false
+      }
+    ],
+    "description": "{{KW:DARKSPAWN}}. {{KW:MAGIC}}: {{KW:ERASE}} up to 18 monsters in your dustpile. Deal 1 {{DMG}} to all enemies for every 3 erased."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

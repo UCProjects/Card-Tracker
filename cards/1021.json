@@ -1,0 +1,31 @@
+{
+  "card": {
+    "id": 1021,
+    "fixedId": 1021,
+    "typeCard": 1,
+    "name": "Sever Strings",
+    "image": "Sever_Strings",
+    "baseImage": "Sever_Strings",
+    "cost": 7,
+    "rarity": "STORY",
+    "originalCost": 7,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [],
+    "description": "Kill enemy {{CARD:717|1}}. Disable your {{ARTIFACT:46}} and {{KW:ERASE}} all {{CARD:719|2}} from your hand."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

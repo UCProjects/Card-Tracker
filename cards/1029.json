@@ -1,0 +1,39 @@
+{
+  "card": {
+    "attack": 6,
+    "hp": 4,
+    "maxHp": 4,
+    "originalAttack": 6,
+    "originalHp": 4,
+    "dead": false,
+    "boardPosition": -1,
+    "id": 1029,
+    "fixedId": 1029,
+    "typeCard": 0,
+    "name": "The Shufflers",
+    "image": "The_Shufflers",
+    "baseImage": "The_Shufflers",
+    "cost": 8,
+    "rarity": "EPIC",
+    "originalCost": 8,
+    "target": "HAND",
+    "shiny": false,
+    "quantity": 1,
+    "extension": "UTY",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [],
+    "description": "{{KW:MAGIC}}: Choose a non-{{RARITY:DETERMINATION}} monster in your hand. Summon a base {{STATS:3|3}} copy of it."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

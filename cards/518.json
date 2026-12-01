@@ -1,9 +1,9 @@
 {
   "card": {
-    "attack": 1,
+    "attack": 2,
     "hp": 1,
     "maxHp": 1,
-    "originalAttack": 1,
+    "originalAttack": 2,
     "originalHp": 1,
     "dead": false,
     "boardPosition": -1,
@@ -34,11 +34,24 @@
         "displayCounter": true
       }
     ],
-    "description": "{{KW:LOOP}} (3). {{KW:MAGIC}}: Send the copy to your deck, turn into {{CARD:553|1}}. Add a copy of the last other non-{{RARITY:TOKEN}} card you played to your hand. If this has no {{KW:LOOP}}, the copy is exact (min. 1 {{HP}})."
+    "description": "{{KW:LOOP}} (3). {{KW:MAGIC}}: Send the copy to your deck, turn into {{CARD:553|1}}. Add a copy of the last other non-{{RARITY:TOKEN}} card you played to your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 2,
+        "prev": 1
+      },
+      "originalAttack": {
+        "now": 2,
+        "prev": 1
+      },
+      "description": {
+        "now": "{{KW:LOOP}} (3). {{KW:MAGIC}}: Send the copy to your deck, turn into {{CARD:553|1}}. Add a copy of the last other non-{{RARITY:TOKEN}} card you played to your hand.",
+        "prev": "{{KW:LOOP}} (3). {{KW:MAGIC}}: Send the copy to your deck, turn into {{CARD:553|1}}. Add a copy of the last other non-{{RARITY:TOKEN}} card you played to your hand. If this has no {{KW:LOOP}}, the copy is exact (min. 1 {{HP}})."
+      }
+    }
   }
 }

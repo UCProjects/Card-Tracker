@@ -1,0 +1,31 @@
+{
+  "card": {
+    "id": 1018,
+    "fixedId": 1018,
+    "typeCard": 1,
+    "name": "Sword Tunnel",
+    "image": "Sword_Tunnel",
+    "baseImage": "Sword_Tunnel",
+    "cost": 3,
+    "rarity": "STORY",
+    "originalCost": 3,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [],
+    "description": "{{KW:SILENCE}} all enemy monsters. Add 3 {{CARD:936|2}} to the enemy deck, except the top."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

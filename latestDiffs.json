@@ -517,7 +517,24 @@
   "104": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 3,
+        "prev": 4
+      },
+      "originalAttack": {
+        "now": 3,
+        "prev": 4
+      },
+      "cost": {
+        "now": 4,
+        "prev": 5
+      },
+      "originalCost": {
+        "now": 4,
+        "prev": 5
+      }
+    }
   },
   "105": {
     "added": {},
@@ -992,7 +1009,20 @@
   "216": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 3,
+        "prev": 4
+      },
+      "originalAttack": {
+        "now": 3,
+        "prev": 4
+      },
+      "description": {
+        "now": "{{KW:TURN_END}}: Enchant a random enemy slot with {{ENCHANT:THE_FLAME|1}}.",
+        "prev": "{{KW:TURN_START}}: Enchant a random enemy slot with {{ENCHANT:THE_FLAME|1}}."
+      }
+    }
   },
   "217": {
     "added": {},
@@ -1202,12 +1232,64 @@
   "263": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 10,
+        "prev": 9
+      },
+      "originalCost": {
+        "now": 10,
+        "prev": 9
+      },
+      "description": {
+        "now": "{{KW:HASTE}}. This can attack twice per turn. Before this attacks a monster, gain {{STATS:+1|+1}}, {{KW:SILENCE}} it, and draw a monster with this card's stat buffs.",
+        "prev": "{{KW:HASTE}}. Before this attacks a monster, {{KW:SILENCE}} it. If the attack killed, gain {{STATS:+1|+1}}. {{KW:TURN_END}}: Draw a monster. Give it this card's stat buffs."
+      }
+    }
   },
   "264": {
     "added": {},
-    "removed": {},
-    "changed": {}
+    "removed": {
+      "target": "HAND"
+    },
+    "changed": {
+      "attack": {
+        "now": 3,
+        "prev": 6
+      },
+      "hp": {
+        "now": 10,
+        "prev": 5
+      },
+      "maxHp": {
+        "now": 10,
+        "prev": 5
+      },
+      "originalAttack": {
+        "now": 3,
+        "prev": 6
+      },
+      "originalHp": {
+        "now": 10,
+        "prev": 5
+      },
+      "cost": {
+        "now": 11,
+        "prev": 8
+      },
+      "rarity": {
+        "now": "DETERMINATION",
+        "prev": "LEGENDARY"
+      },
+      "originalCost": {
+        "now": 11,
+        "prev": 8
+      },
+      "description": {
+        "now": "{{DMG}} this deals heals as much {{HP}} to you. {{KW:QUEST}}: {{KW:PROPHECY_MURALS}}. {{KW:MAGIC}}: Equip {{ARTIFACT:90}}. Deal 2 {{DMG}} to all enemy monsters, repeat for each completed ally {{KW:QUEST}}.",
+        "prev": "{{KW:MAGIC}}: Choose a non-{{RARITY:DETERMINATION}} monster in your hand. Summon a base {{STATS:3|3}} copy of it."
+      }
+    }
   },
   "265": {
     "added": {},
@@ -1275,9 +1357,60 @@
     "changed": {}
   },
   "280": {
-    "added": {},
+    "added": {
+      "target": "HAND"
+    },
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 6,
+        "prev": 3
+      },
+      "hp": {
+        "now": 5,
+        "prev": 7
+      },
+      "maxHp": {
+        "now": 5,
+        "prev": 7
+      },
+      "originalAttack": {
+        "now": 6,
+        "prev": 3
+      },
+      "originalHp": {
+        "now": 5,
+        "prev": 7
+      },
+      "rarity": {
+        "now": "DETERMINATION",
+        "prev": "LEGENDARY"
+      },
+      "statuses": {
+        "now": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Haste",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ],
+        "prev": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Taunt",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ]
+      },
+      "description": {
+        "now": "{{KW:QUEST}}: {{QUEST:95}}. {{KW:HASTE}}. {{KW:MAGIC}}: Choose a card in your hand. {{KW:ERASE}} the adjacent ones to gain {{STATS:+2|+2}} for each.",
+        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: Set the stats of all other ally monsters and the monster in front of this to {{STATS:3|3}}."
+      }
+    }
   },
   "281": {
     "added": {},
@@ -2277,7 +2410,20 @@
   "518": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 2,
+        "prev": 1
+      },
+      "originalAttack": {
+        "now": 2,
+        "prev": 1
+      },
+      "description": {
+        "now": "{{KW:LOOP}} (3). {{KW:MAGIC}}: Send the copy to your deck, turn into {{CARD:553|1}}. Add a copy of the last other non-{{RARITY:TOKEN}} card you played to your hand.",
+        "prev": "{{KW:LOOP}} (3). {{KW:MAGIC}}: Send the copy to your deck, turn into {{CARD:553|1}}. Add a copy of the last other non-{{RARITY:TOKEN}} card you played to your hand. If this has no {{KW:LOOP}}, the copy is exact (min. 1 {{HP}})."
+      }
+    }
   },
   "519": {
     "added": {},
@@ -2452,7 +2598,16 @@
   "553": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 2,
+        "prev": 1
+      },
+      "originalAttack": {
+        "now": 2,
+        "prev": 1
+      }
+    }
   },
   "554": {
     "added": {},
@@ -2862,7 +3017,40 @@
   "635": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 3,
+        "prev": 8
+      },
+      "originalAttack": {
+        "now": 3,
+        "prev": 8
+      },
+      "cost": {
+        "now": 8,
+        "prev": 7
+      },
+      "originalCost": {
+        "now": 8,
+        "prev": 7
+      },
+      "statuses": {
+        "now": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Taunt",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ],
+        "prev": []
+      },
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Set the stats of all other ally monsters and the monster in front of this to {{STATS:3|3}}.",
+        "prev": "{{KW:TURN_START}}: Attack a random enemy monster if there are any."
+      }
+    }
   },
   "636": {
     "added": {},
@@ -2937,7 +3125,16 @@
   "650": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 5,
+        "prev": 4
+      },
+      "originalAttack": {
+        "now": 5,
+        "prev": 4
+      }
+    }
   },
   "651": {
     "added": {},
@@ -3312,7 +3509,12 @@
   "725": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Look at all {{RARITY:LEGENDARY}} monsters (except {{CARD:472|1}}) and choose one. Add it to your hand.",
+        "prev": "Look at all {{RARITY:LEGENDARY}} monsters (except {{CARD:472|1}}) and choose one. {{KW:DELAY}}: Add it to your hand."
+      }
+    }
   },
   "726": {
     "added": {},
@@ -3657,7 +3859,28 @@
   "794": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 5,
+        "prev": 4
+      },
+      "hp": {
+        "now": 5,
+        "prev": 4
+      },
+      "maxHp": {
+        "now": 5,
+        "prev": 4
+      },
+      "originalAttack": {
+        "now": 5,
+        "prev": 4
+      },
+      "originalHp": {
+        "now": 5,
+        "prev": 4
+      }
+    }
   },
   "795": {
     "added": {},
@@ -3777,27 +4000,72 @@
   "818": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "target": {
+        "now": "ALL",
+        "prev": "ENEMY"
+      },
+      "description": {
+        "now": "Deal 1 {{DMG}}. {{KW:BULLSEYE}}: Add {{CARD:819|1}} to your hand.",
+        "prev": "Deal 1 {{DMG}} to an enemy. {{KW:BULLSEYE}}: Add {{CARD:819|1}} to your hand."
+      }
+    }
   },
   "819": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "target": {
+        "now": "ALL",
+        "prev": "ENEMY"
+      },
+      "description": {
+        "now": "Deal 2 {{DMG}}. {{KW:BULLSEYE}}: Add {{CARD:820|1}} to your hand.",
+        "prev": "Deal 2 {{DMG}} to an enemy. {{KW:BULLSEYE}}: Add {{CARD:820|1}} to your hand."
+      }
+    }
   },
   "820": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "target": {
+        "now": "ALL",
+        "prev": "ENEMY"
+      },
+      "description": {
+        "now": "Deal 3 {{DMG}}. {{KW:BULLSEYE}}: Add {{CARD:821|1}} to your hand.",
+        "prev": "Deal 3 {{DMG}} to an enemy. {{KW:BULLSEYE}}: Add {{CARD:821|1}} to your hand."
+      }
+    }
   },
   "821": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "target": {
+        "now": "ALL",
+        "prev": "ENEMY"
+      },
+      "description": {
+        "now": "Deal 4 {{DMG}}. {{KW:BULLSEYE}}: Add {{CARD:822|1}} to your hand.",
+        "prev": "Deal 4 {{DMG}} to an enemy. {{KW:BULLSEYE}}: Add {{CARD:822|1}} to your hand."
+      }
+    }
   },
   "822": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "target": {
+        "now": "ALL",
+        "prev": "ENEMY"
+      },
+      "description": {
+        "now": "Deal 5 {{DMG}}. {{KW:BULLSEYE}}: Add {{CARD:823|1}} to your hand.",
+        "prev": "Deal 5 {{DMG}} to an enemy. {{KW:BULLSEYE}}: Add {{CARD:823|1}} to your hand."
+      }
+    }
   },
   "823": {
     "added": {},
@@ -4577,7 +4845,20 @@
   "978": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 5,
+        "prev": 7
+      },
+      "maxHp": {
+        "now": 5,
+        "prev": 7
+      },
+      "originalHp": {
+        "now": 5,
+        "prev": 7
+      }
+    }
   },
   "979": {
     "added": {},
@@ -4597,7 +4878,28 @@
   "982": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 5,
+        "prev": 4
+      },
+      "hp": {
+        "now": 5,
+        "prev": 3
+      },
+      "maxHp": {
+        "now": 5,
+        "prev": 3
+      },
+      "originalAttack": {
+        "now": 5,
+        "prev": 4
+      },
+      "originalHp": {
+        "now": 5,
+        "prev": 3
+      }
+    }
   },
   "983": {
     "added": {},
@@ -4692,17 +4994,56 @@
   "1001": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 6,
+        "prev": 7
+      },
+      "originalAttack": {
+        "now": 6,
+        "prev": 7
+      },
+      "statuses": {
+        "now": [],
+        "prev": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Armor",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ]
+      },
+      "description": {
+        "now": "{{KW:MAGIC}}: {{KW:ERASE}} a card in your hand to summon 3 {{CARD:615|3}}.",
+        "prev": "{{KW:ARMOR}}. {{KW:MAGIC}}: {{KW:ERASE}} a card in your hand to summon 3 {{CARD:615|3}}."
+      }
+    }
   },
   "1002": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{STYLE:tropical|Starwalker}}. {{KW:MAGIC}}: If you have 4+ unique rarities in your dustpile, gain {{KW:HASTE}} and {{KW:TAUNT}}. If you have 6+, gain {{STATS:+1|+1}} and {{KW:DODGE}}.",
+        "prev": "{{STYLE:tropical|Starwalker}}. {{KW:MAGIC}}: If you have 4+ unique rarities in your dustpile, gain {{KW:HASTE}} and {{KW:TAUNT}}. If you have 6+, {{KW:ERASE}} them to gain {{STATS:+1|+1}} and {{KW:DODGE}}."
+      }
+    }
   },
   "1003": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 7,
+        "prev": 6
+      },
+      "originalAttack": {
+        "now": 7,
+        "prev": 6
+      }
+    }
   },
   "1004": {
     "added": {},
@@ -4737,20 +5078,288 @@
   "1010": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "statuses": {
+        "now": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Support",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Haste",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Armor",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ],
+        "prev": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Support",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Dodge",
+            "statusBehavior": "STACKABLE",
+            "counter": 1,
+            "displayCounter": true
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Haste",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ]
+      },
+      "description": {
+        "now": "{{KW:HASTE}}. {{KW:ARMOR}}. {{KW:MAGIC}}: Add a {{STATS:2|2}} {{CARD:431|1}} to your hand. {{KW:SUPPORT}}: Give it {{STATS:-1|+1|+1}}.",
+        "prev": "{{KW:HASTE}}. {{KW:DODGE}} (1). {{KW:MAGIC}}: Add a {{STATS:3|3}} {{CARD:431|1}} to your hand. {{KW:SUPPORT}}: Give it {{STATS:-1|+1|+1}}."
+      }
+    }
   },
   "1011": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 9,
+        "prev": 4
+      },
+      "hp": {
+        "now": 8,
+        "prev": 3
+      },
+      "maxHp": {
+        "now": 8,
+        "prev": 3
+      },
+      "originalAttack": {
+        "now": 9,
+        "prev": 4
+      },
+      "originalHp": {
+        "now": 8,
+        "prev": 3
+      },
+      "statuses": {
+        "now": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Taunt",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ],
+        "prev": []
+      },
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Cast a copy of the most expensive non-{{RARITY:TOKEN}} spell in your deck. Lose {{ATK}} equal to its cost.",
+        "prev": "{{KW:MAGIC}}: Cast all non-{{RARITY:TOKEN}} spells you played last turn. If possible, target the monster in front of this."
+      }
+    }
   },
   "1012": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:NEED}}: Both players took 18+ {{DMG}} combined this game. {{KW:MAGIC}}: Give 3 random monsters in your hand {{STATS:+2|+2}}.",
+        "prev": "{{KW:NEED}}: Your opponent has taken 18+ {{DMG}} this game. {{KW:MAGIC}}: Give 3 random monsters in your hand {{STATS:+2|+2}}."
+      }
+    }
   },
   "1013": {
     "added": {},
+    "removed": {},
+    "changed": {
+      "attack": {
+        "now": 2,
+        "prev": 1
+      },
+      "originalAttack": {
+        "now": 2,
+        "prev": 1
+      },
+      "statuses": {
+        "now": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Support",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Dodge",
+            "statusBehavior": "STACKABLE",
+            "counter": 1,
+            "displayCounter": true
+          }
+        ],
+        "prev": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Haste",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Transparency",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ]
+      },
+      "description": {
+        "now": "{{KW:DODGE}} (1). {{KW:SUPPORT}}: If the attacker isn't {{CARD:1013|1}}, this gains {{KW:HASTE}} and can attack again.",
+        "prev": "{{KW:HASTE}}. {{KW:TRANSPARENCY}}. Your {{KW:SUPPORT}} effects trigger an additional time."
+      }
+    }
+  },
+  "1014": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1015": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1016": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1017": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1018": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1019": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1020": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1021": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1022": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1023": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1024": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1025": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1026": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1027": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1028": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1029": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1030": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1031": {
+    "added": {
+      "new": true
+    },
     "removed": {},
     "changed": {}
   }

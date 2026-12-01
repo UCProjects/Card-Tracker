@@ -1,0 +1,38 @@
+{
+  "card": {
+    "attack": 0,
+    "hp": 3,
+    "maxHp": 3,
+    "originalAttack": 0,
+    "originalHp": 3,
+    "dead": false,
+    "boardPosition": -1,
+    "id": 1025,
+    "fixedId": 1025,
+    "typeCard": 0,
+    "name": "Red Wisp",
+    "image": "Red_Wisp",
+    "baseImage": "Red_Wisp",
+    "cost": 1,
+    "rarity": "RARE",
+    "originalCost": 1,
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [],
+    "description": "{{KW:TURN_END}}: Give a random other ally monster +1 {{ATK}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

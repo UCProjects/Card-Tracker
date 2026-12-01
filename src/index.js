@@ -9,6 +9,7 @@ const readFile = util.promisify(fs.readFile);
 const access = util.promisify(fs.access);
 const writeFile = util.promisify(fs.writeFile);
 const origin = 'https://undercards.net';
+const updateFile = 'lastUpdate.json';
 const [from, lang] = process.argv.slice(2);
 
 loadChanges(from, lang).catch((e) => {
@@ -19,6 +20,9 @@ loadChanges(from, lang).catch((e) => {
 async function loadChanges(from = `${origin}/card-data/latest.json`, lang = `${origin}/translation/en.json`) {
   const language = lang.startsWith('https://') ? needle(lang).then(res => res.body) : readFile(lang);
   const allCards = fetchCards(from);
+  const period = updatePeriod(new Date());
+  const rerun = await readFile(updateFile).then(JSON.parse).then((last) => last.period === period).catch(() => false);
+  if (rerun) console.log(`Re-running the ${period} update`);
   return allCards.then(({cards} = {}) => {
     // TODO: compare hash from latest.json, only process if new things
     // const now = hash(cards);
@@ -49,7 +53,8 @@ async function loadChanges(from = `${origin}/card-data/latest.json`, lang = `${o
           throw new Error('Not writable'); // Shouldn't ever happen, really.
         }
         return false;
-      }).then(({card: old} = {}) => {
+      }).then((saved) => {
+        const old = baseline(saved, rerun);
         const diffs = [];
         if (old) {
           sortTribes(old);
@@ -85,8 +90,28 @@ async function loadChanges(from = `${origin}/card-data/latest.json`, lang = `${o
       const count = data.reduce((cur, {changes}) => cur + changes, 0);
       console.log(count, 'changes.');
       return writeFile('latestDiffs.json', JSON.stringify(diffs, replacer, 2));
-    }).then(() => commit ? saveImages(cards) : undefined);
+    }).then(() => commit ? writeFile(updateFile, `${JSON.stringify({ period }, null, 2)}\n`) : undefined)
+      .then(() => commit ? saveImages(cards) : undefined);
   });
+}
+
+function updatePeriod(date) {
+  const month = date.toISOString().slice(0, 7);
+  return date.getUTCDate() < 15 ? `${month} season` : `${month} midseason`;
+}
+
+function baseline(saved, rerun) {
+  if (!saved || !saved.card) return undefined;
+  if (!rerun || !saved.diffs) return { ...saved.card };
+  const { added = {}, removed = {}, changed = {} } = saved.diffs;
+  if (added.new) return undefined;
+  const card = { ...saved.card };
+  Object.keys(added).forEach((key) => delete card[key]);
+  Object.assign(card, removed);
+  Object.entries(changed).forEach(([key, { prev }]) => {
+    card[key] = prev;
+  });
+  return card;
 }
 
 async function saveImages(cards) {

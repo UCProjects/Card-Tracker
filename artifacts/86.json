@@ -1,0 +1,21 @@
+{
+  "artifact": {
+    "id": 86,
+    "name": "The Mantle",
+    "image": "The_Mantle",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "artifactType": 0,
+    "description": "The first monster you play each turn gains {{STATS:+1|+1}}, {{KW:DARKSPAWN}} and {{KW:HASTE}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

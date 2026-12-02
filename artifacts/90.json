@@ -1,0 +1,21 @@
+{
+  "artifact": {
+    "id": 90,
+    "name": "The Final Tragedy",
+    "image": "The_Final_Tragedy",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "artifactType": 0,
+    "description": "{{KW:TURN_START}}: If all of your {{KW:PROPHECY_MURALS}} are complete, you win the game."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

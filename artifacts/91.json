@@ -1,0 +1,22 @@
+{
+  "artifact": {
+    "id": 91,
+    "goal": 30,
+    "name": "Blade Prophecy",
+    "image": "Blade_Prophecy",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "artifactType": 1,
+    "description": "{{KW:QUEST_GOAL}}: 30. Gain a counter when an ally monster attacks. {{KW:QUEST_REWARD}}: Add 3 random spells to your hand. They cost 2 less."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "artifact": {
+    "id": 92,
+    "goal": 99,
+    "name": "Roots Prophecy",
+    "image": "Roots_Prophecy",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "artifactType": 1,
+    "description": "{{KW:QUEST_GOAL}}: 99. When an ally deals {{DMG}}, gain counters equal to non-excess {{DMG}} dealt. {{KW:QUEST_REWARD}}: Give all monsters in your hand {{KW:HASTE}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

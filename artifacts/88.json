@@ -1,0 +1,21 @@
+{
+  "artifact": {
+    "id": 88,
+    "name": "Tempest",
+    "image": "Tempest",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "artifactType": 0,
+    "description": "{{KW:TURN_END}}: {{KW:ERASE}} a {{CARD:936|1}} in the enemy deck to deal 4 {{DMG}} randomly split among all enemy monsters."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

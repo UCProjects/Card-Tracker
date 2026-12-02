@@ -1,0 +1,22 @@
+{
+  "artifact": {
+    "id": 94,
+    "goal": 5,
+    "name": "Heroes Prophecy",
+    "image": "Heroes_Prophecy",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "artifactType": 1,
+    "description": "{{KW:QUEST_GOAL}}: 5. Gain a counter when you play a monster with a base cost of 9 or more. {{KW:QUEST_REWARD}}: Deal 10 {{DMG}} to the highest {{HP}} enemy monster."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

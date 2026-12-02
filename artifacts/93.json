@@ -1,0 +1,22 @@
+{
+  "artifact": {
+    "id": 93,
+    "goal": 6,
+    "name": "Lancer Prophecy",
+    "image": "Lancer_Prophecy",
+    "cost": 999,
+    "legendary": false,
+    "unavailable": true,
+    "custom": 0,
+    "disabled": false,
+    "artifactType": 1,
+    "description": "{{KW:QUEST_GOAL}}: 6. Gain a counter when you cast a unique spell with a base cost of 1 or more. {{KW:QUEST_REWARD}}: Reduce the cost of the most expensive card in your hand by 6."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

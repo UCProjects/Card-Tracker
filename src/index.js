@@ -2,6 +2,9 @@ const fs = require('fs');
 const hash = require('./hash');
 const needle = require('needle');
 const util = require('util');
+const { updatePeriod, baseline, compare, parseJson } = require('./diff');
+const { fetchArtifactList, saveArtifacts } = require('./artifacts');
+const { saveImages } = require('./images');
 
 const commit = true;
 
@@ -10,15 +13,14 @@ const access = util.promisify(fs.access);
 const writeFile = util.promisify(fs.writeFile);
 const origin = 'https://undercards.net';
 const updateFile = 'lastUpdate.json';
-const imageTagsFile = 'imageTags.json';
-const [from, lang] = process.argv.slice(2);
+const [from, lang, artifacts] = process.argv.slice(2);
 
-loadChanges(from, lang).catch((e) => {
+loadChanges(from, lang, artifacts).catch((e) => {
   console.error(e);
   process.exit(1);
 });
 
-async function loadChanges(from = `${origin}/card-data/latest.json`, lang = `${origin}/translation/en.json`) {
+async function loadChanges(from = `${origin}/card-data/latest.json`, lang = `${origin}/translation/en.json`, artifacts) {
   const language = lang.startsWith('https://') ? needle(lang).then(res => res.body) : readFile(lang);
   const allCards = fetchCards(from);
   const period = updatePeriod(new Date());
@@ -57,34 +59,9 @@ async function loadChanges(from = `${origin}/card-data/latest.json`, lang = `${o
         }
         return false;
       }).then((saved) => {
-        const old = baseline(saved, rerun);
-        const diffs = [];
-        if (old) {
-          sortTribes(old);
-          Object.keys(card).forEach((key) => {
-            const prev = old[key];
-            const now = card[key];
-            if (!equality(prev, now)) {
-              // changes.push(`${key}: ${prev !== undefined ? `${prev} ->` : '(new)'} ${now}`);
-              diffs.push({ key, now, prev });
-            }
-            delete old[key];
-          });
-          Object.keys(old).forEach((key) => {
-            diffs.push({ key, prev: old[key] });
-          });
-        } else {
-          diffs.push({ key: 'new', now: true });
-        }
-        return { 
-          card,
-          diffs: {
-            added: diffs.filter(d => d.prev === undefined).reduce((cur, {key, now}) => (cur[key] = now, cur), {}),
-            removed: diffs.filter(d => d.now === undefined).reduce((cur, {key, prev}) => (cur[key] = prev, cur), {}),
-            changed: diffs.filter(d => ![d.prev, d.now].includes(undefined)).reduce((cur, {key, now, prev}) => (cur[key] = {now, prev}, cur), {}),
-          },
-          changes: diffs.length,
-        };
+        const old = baseline(saved && saved.card, saved && saved.diffs, rerun);
+        if (old) sortTribes(old);
+        return { card, ...compare(old, card) };
       }).then((data) => commit ? writeFile(path, JSON.stringify(data, replacer, 2)).then(() => data) : data);
     });
 
@@ -93,71 +70,23 @@ async function loadChanges(from = `${origin}/card-data/latest.json`, lang = `${o
       const count = data.reduce((cur, {changes}) => cur + changes, 0);
       console.log(count, 'changes.');
       return writeFile('latestDiffs.json', JSON.stringify(diffs, replacer, 2));
-    }).then(() => commit ? writeFile(updateFile, `${JSON.stringify({ period, updates }, null, 2)}\n`) : undefined)
-      .then(() => commit ? saveImages(cards) : undefined);
+    }).then(() => commit ? fetchArtifactList(artifacts)
+      .then((list) => saveArtifacts({ list, lang, rerun }))
+      .then(({ changes, artifacts }) => {
+        console.log(changes, 'artifact changes.');
+        return artifacts;
+      }) : [])
+      .then(async (artifacts) => {
+        if (!commit) return;
+        await writeFile(updateFile, `${JSON.stringify({ period, updates }, null, 2)}\n`);
+        await saveImages(cards, { source: `${origin}/images/cards`, directory: './cards' });
+        await saveImages(artifacts.filter(({ image }) => image), {
+          source: `${origin}/images/artifacts`,
+          directory: './artifacts',
+          prefix: 'artifact-',
+        });
+      });
   });
-}
-
-function updatePeriod(date) {
-  const month = date.toISOString().slice(0, 7);
-  return date.getUTCDate() < 15 ? `${month} season` : `${month} midseason`;
-}
-
-function baseline(saved, rerun) {
-  if (!saved || !saved.card) return undefined;
-  if (!rerun || !saved.diffs) return { ...saved.card };
-  const { added = {}, removed = {}, changed = {} } = saved.diffs;
-  if (added.new) return undefined;
-  const card = { ...saved.card };
-  Object.keys(added).forEach((key) => delete card[key]);
-  Object.assign(card, removed);
-  Object.entries(changed).forEach(([key, { prev }]) => {
-    card[key] = prev;
-  });
-  return card;
-}
-
-async function saveImages(cards) {
-  const tags = await readFile(imageTagsFile).then(JSON.parse).catch(() => ({}));
-  const queue = [...cards];
-  const results = { saved: [], unchanged: [], failed: [] };
-  const worker = async () => {
-    while (queue.length) {
-      const card = queue.shift();
-      results[await saveImage(card, tags)].push(card.id);
-    }
-  };
-  await Promise.all(Array.from({ length: 8 }, worker));
-  await writeFile(imageTagsFile, `${JSON.stringify(tags, null, 2)}\n`);
-  console.log(`${results.saved.length} images saved, ${results.unchanged.length} unchanged.`);
-  if (results.failed.length) console.warn('Images not saved:', results.failed.join(', '));
-}
-
-async function saveImage({ id, image }, tags) {
-  if (!image) return 'failed';
-  const file = `./cards/${id}.png`;
-  const known = tags[id] && tags[id].image === image && await access(file).then(() => true, () => false);
-  try {
-    const res = await needle('get', `${origin}/images/cards/${encodeURI(image)}.png`, {
-      follow_max: 3,
-      headers: known ? { 'If-None-Match': tags[id].etag } : {},
-    });
-    if (res.statusCode === 304) return 'unchanged';
-    if (res.statusCode !== 200 || !Buffer.isBuffer(res.body) || !res.body.length) return 'failed';
-    await writeFile(file, res.body);
-    if (res.headers.etag) {
-      tags[id] = { image, etag: res.headers.etag };
-    } else {
-      delete tags[id];
-    }
-    return 'saved';
-  } catch (e) {
-    return 'failed';
-  }
-}
-
-function parseJson(data) {
-  return typeof data === 'object' && !Buffer.isBuffer(data) ? data : JSON.parse(data);
 }
 
 async function fetchCards(from) {
@@ -169,22 +98,6 @@ async function fetchCards(from) {
 
 function sortTribes(card) {
   if (Array.isArray(card.tribes)) card.tribes.sort();
-}
-
-function equality(a, b) {
-  return a === b || arrayEquals(a, b) || objectEquals(a, b);
-}
-
-function arrayEquals(a, b) {
-  return Array.isArray(a) && Array.isArray(b) &&
-    a.length === b.length &&
-    a.every((val, i) => equality(val, b[i]));
-}
-
-function objectEquals(a, b) {
-  if (typeof a !== 'object' || typeof b !== 'object') return false;
-  const keysA = Object.keys(a);
-  return keysA.length === Object.keys(b).length && keysA.every((key) => equality(a[key], b[key]));
 }
 
 function replacer(key, value) {

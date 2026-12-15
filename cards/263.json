@@ -39,19 +39,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "cost": {
-        "now": 10,
-        "prev": 9
-      },
-      "originalCost": {
-        "now": 10,
-        "prev": 9
-      },
-      "description": {
-        "now": "{{KW:HASTE}}. This can attack twice per turn. Before this attacks a monster, gain {{STATS:+1|+1}}, {{KW:SILENCE}} it, and draw a monster with this card's stat buffs.",
-        "prev": "{{KW:HASTE}}. Before this attacks a monster, {{KW:SILENCE}} it. If the attack killed, gain {{STATS:+1|+1}}. {{KW:TURN_END}}: Draw a monster. Give it this card's stat buffs."
-      }
-    }
+    "changed": {}
   }
 }

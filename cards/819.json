@@ -35,15 +35,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "target": {
-        "now": "ALL",
-        "prev": "ENEMY"
-      },
-      "description": {
-        "now": "Deal 2 {{DMG}}. {{KW:BULLSEYE}}: Add {{CARD:820|1}} to your hand.",
-        "prev": "Deal 2 {{DMG}} to an enemy. {{KW:BULLSEYE}}: Add {{CARD:820|1}} to your hand."
-      }
-    }
+    "changed": {}
   }
 }

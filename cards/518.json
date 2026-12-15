@@ -39,19 +39,6 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {
-      "attack": {
-        "now": 2,
-        "prev": 1
-      },
-      "originalAttack": {
-        "now": 2,
-        "prev": 1
-      },
-      "description": {
-        "now": "{{KW:LOOP}} (3). {{KW:MAGIC}}: Send the copy to your deck, turn into {{CARD:553|1}}. Add a copy of the last other non-{{RARITY:TOKEN}} card you played to your hand.",
-        "prev": "{{KW:LOOP}} (3). {{KW:MAGIC}}: Send the copy to your deck, turn into {{CARD:553|1}}. Add a copy of the last other non-{{RARITY:TOKEN}} card you played to your hand. If this has no {{KW:LOOP}}, the copy is exact (min. 1 {{HP}})."
-      }
-    }
+    "changed": {}
   }
 }

@@ -30,46 +30,7 @@
   },
   "diffs": {
     "added": {},
-    "removed": {
-      "target": "HAND"
-    },
-    "changed": {
-      "attack": {
-        "now": 3,
-        "prev": 6
-      },
-      "hp": {
-        "now": 10,
-        "prev": 5
-      },
-      "maxHp": {
-        "now": 10,
-        "prev": 5
-      },
-      "originalAttack": {
-        "now": 3,
-        "prev": 6
-      },
-      "originalHp": {
-        "now": 10,
-        "prev": 5
-      },
-      "cost": {
-        "now": 11,
-        "prev": 8
-      },
-      "rarity": {
-        "now": "DETERMINATION",
-        "prev": "LEGENDARY"
-      },
-      "originalCost": {
-        "now": 11,
-        "prev": 8
-      },
-      "description": {
-        "now": "{{DMG}} this deals heals as much {{HP}} to you. {{KW:QUEST}}: {{KW:PROPHECY_MURALS}}. {{KW:MAGIC}}: Equip {{ARTIFACT:90}}. Deal 2 {{DMG}} to all enemy monsters, repeat for each completed ally {{KW:QUEST}}.",
-        "prev": "{{KW:MAGIC}}: Choose a non-{{RARITY:DETERMINATION}} monster in your hand. Summon a base {{STATS:3|3}} copy of it."
-      }
-    }
+    "removed": {},
+    "changed": {}
   }
 }

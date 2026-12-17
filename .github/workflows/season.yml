@@ -24,12 +24,16 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           jq '.updates += 1' lastUpdate.json > lastUpdate.tmp && mv lastUpdate.tmp lastUpdate.json
           echo "updates=$(jq .updates lastUpdate.json)" >> "$GITHUB_OUTPUT"
+          case "$(jq -r .period lastUpdate.json)" in
+            *midseason) echo "label=Midseason" >> "$GITHUB_OUTPUT" ;;
+            *) echo "label=Season" >> "$GITHUB_OUTPUT" ;;
+          esac
       - name: Commit
         uses: EndBug/add-and-commit@v9
         with:
           author_name: Trackbot
           default_author: github_actions
-          message: "chore: Season Update (${{ steps.count.outputs.updates }})"
+          message: "chore: ${{ steps.count.outputs.label }} Update (${{ steps.count.outputs.updates }})"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

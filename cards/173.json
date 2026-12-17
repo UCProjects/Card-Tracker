@@ -13,9 +13,9 @@
     "name": "Temmie Statue",
     "image": "Temmie_Statue",
     "baseImage": "Temmie_Statue",
-    "cost": 4,
+    "cost": 3,
     "rarity": "RARE",
-    "originalCost": 4,
+    "originalCost": 3,
     "shiny": false,
     "quantity": 1,
     "extension": "BASE",
@@ -25,12 +25,45 @@
     "playedTurn": -1,
     "drawnTurn": -1,
     "ownerId": 0,
-    "statuses": [],
-    "description": "After you summon a {{TRIBE:TEMMIE|1}}, give it {{STATS:+1|+1}}."
+    "statuses": [
+      {
+        "statusType": "NEGATIVE",
+        "name": "Disarmed",
+        "statusBehavior": "UNIQUE",
+        "counter": 1,
+        "displayCounter": false
+      }
+    ],
+    "description": "{{KW:DISARMED}}. The first time you play a {{TRIBE:TEMMIE|1}} each turn, earn {{GOLD}} equal to its {{COST}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 3,
+        "prev": 4
+      },
+      "originalCost": {
+        "now": 3,
+        "prev": 4
+      },
+      "statuses": {
+        "now": [
+          {
+            "statusType": "NEGATIVE",
+            "name": "Disarmed",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ],
+        "prev": []
+      },
+      "description": {
+        "now": "{{KW:DISARMED}}. The first time you play a {{TRIBE:TEMMIE|1}} each turn, earn {{GOLD}} equal to its {{COST}}.",
+        "prev": "After you summon a {{TRIBE:TEMMIE|1}}, give it {{STATS:+1|+1}}."
+      }
+    }
   }
 }

@@ -34,11 +34,16 @@
         "displayCounter": false
       }
     ],
-    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Deal {{DMG}} to the opponent equal to half the amount of monsters in both dustpiles (rounded down)."
+    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Reduce the opponent's {{HP}} by half the total number of monsters in both players' dustpiles."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Reduce the opponent's {{HP}} by half the total number of monsters in both players' dustpiles.",
+        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: Deal {{DMG}} to the opponent equal to half the amount of monsters in both dustpiles (rounded down)."
+      }
+    }
   }
 }

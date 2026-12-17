@@ -1,7 +1,7 @@
 {
   "artifact": {
     "id": 91,
-    "goal": 30,
+    "goal": 7,
     "name": "Blade Prophecy",
     "image": "Blade_Prophecy",
     "cost": 999,
@@ -10,11 +10,20 @@
     "custom": 0,
     "disabled": false,
     "artifactType": 1,
-    "description": "{{KW:QUEST_GOAL}}: 30. Gain a counter when an ally monster attacks. {{KW:QUEST_REWARD}}: Add 3 random spells to your hand. They cost 2 less."
+    "description": "{{KW:QUEST_GOAL}}: 7. Gain a counter after an ally monster without base {{KW:CHARGE}} attacks the opponent. {{KW:QUEST_REWARD}}: Add 3 random spells to your hand. They cost 2 less."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "goal": {
+        "now": 7,
+        "prev": 30
+      },
+      "description": {
+        "now": "{{KW:QUEST_GOAL}}: 7. Gain a counter after an ally monster without base {{KW:CHARGE}} attacks the opponent. {{KW:QUEST_REWARD}}: Add 3 random spells to your hand. They cost 2 less.",
+        "prev": "{{KW:QUEST_GOAL}}: 30. Gain a counter when an ally monster attacks. {{KW:QUEST_REWARD}}: Add 3 random spells to your hand. They cost 2 less."
+      }
+    }
   }
 }

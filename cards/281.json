@@ -1,10 +1,10 @@
 {
   "card": {
     "attack": 2,
-    "hp": 3,
-    "maxHp": 3,
+    "hp": 2,
+    "maxHp": 2,
     "originalAttack": 2,
-    "originalHp": 3,
+    "originalHp": 2,
     "dead": false,
     "boardPosition": -1,
     "id": 281,
@@ -13,9 +13,9 @@
     "name": "School Tem",
     "image": "School_Tem",
     "baseImage": "School_Tem",
-    "cost": 3,
+    "cost": 2,
     "rarity": "RARE",
-    "originalCost": 3,
+    "originalCost": 2,
     "shiny": false,
     "quantity": 1,
     "extension": "DELTARUNE",
@@ -28,11 +28,36 @@
     "drawnTurn": -1,
     "ownerId": 0,
     "statuses": [],
-    "description": "{{KW:MAGIC}}: Draw a {{TRIBE:TEMMIE|1}} and give it {{STATS:+1|+1}}. If you can't, gain {{STATS:+1|+1}} and {{KW:HASTE}}."
+    "description": "{{KW:DUST}}: Add a {{CARD:785|1}} to your hand. {{KW:SYNERGY}}: Gain {{KW:CHARGE}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 2,
+        "prev": 3
+      },
+      "maxHp": {
+        "now": 2,
+        "prev": 3
+      },
+      "originalHp": {
+        "now": 2,
+        "prev": 3
+      },
+      "cost": {
+        "now": 2,
+        "prev": 3
+      },
+      "originalCost": {
+        "now": 2,
+        "prev": 3
+      },
+      "description": {
+        "now": "{{KW:DUST}}: Add a {{CARD:785|1}} to your hand. {{KW:SYNERGY}}: Gain {{KW:CHARGE}}.",
+        "prev": "{{KW:MAGIC}}: Draw a {{TRIBE:TEMMIE|1}} and give it {{STATS:+1|+1}}. If you can't, gain {{STATS:+1|+1}} and {{KW:HASTE}}."
+      }
+    }
   }
 }

@@ -1,10 +1,10 @@
 {
   "card": {
-    "attack": 7,
-    "hp": 9,
-    "maxHp": 9,
-    "originalAttack": 7,
-    "originalHp": 9,
+    "attack": 4,
+    "hp": 6,
+    "maxHp": 6,
+    "originalAttack": 4,
+    "originalHp": 6,
     "dead": false,
     "boardPosition": -1,
     "id": 292,
@@ -13,9 +13,9 @@
     "name": "The Warrior",
     "image": "The_Warrior",
     "baseImage": "The_Warrior",
-    "cost": 6,
+    "cost": 4,
     "rarity": "RARE",
-    "originalCost": 6,
+    "originalCost": 4,
     "shiny": false,
     "quantity": 1,
     "extension": "DELTARUNE",
@@ -26,11 +26,44 @@
     "drawnTurn": -1,
     "ownerId": 0,
     "statuses": [],
-    "description": "{{KW:MAGIC}}: Deal 5 {{DMG}} to this."
+    "description": "{{KW:MAGIC}}: Deal 3 {{DMG}} to all monsters with 4 or more {{ATK}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 4,
+        "prev": 7
+      },
+      "hp": {
+        "now": 6,
+        "prev": 9
+      },
+      "maxHp": {
+        "now": 6,
+        "prev": 9
+      },
+      "originalAttack": {
+        "now": 4,
+        "prev": 7
+      },
+      "originalHp": {
+        "now": 6,
+        "prev": 9
+      },
+      "cost": {
+        "now": 4,
+        "prev": 6
+      },
+      "originalCost": {
+        "now": 4,
+        "prev": 6
+      },
+      "description": {
+        "now": "{{KW:MAGIC}}: Deal 3 {{DMG}} to all monsters with 4 or more {{ATK}}.",
+        "prev": "{{KW:MAGIC}}: Deal 5 {{DMG}} to this."
+      }
+    }
   }
 }

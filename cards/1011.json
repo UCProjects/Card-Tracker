@@ -34,11 +34,16 @@
         "displayCounter": false
       }
     ],
-    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Cast a copy of the most expensive non-{{RARITY:TOKEN}} spell in your deck. Lose {{ATK}} equal to its cost."
+    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Cast the most expensive spell in your deck or hand. Lose {{ATK}} equal to its {{COST}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Cast the most expensive spell in your deck or hand. Lose {{ATK}} equal to its {{COST}}.",
+        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: Cast a copy of the most expensive non-{{RARITY:TOKEN}} spell in your deck. Lose {{ATK}} equal to its cost."
+      }
+    }
   }
 }

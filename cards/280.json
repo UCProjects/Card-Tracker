@@ -1,10 +1,10 @@
 {
   "card": {
-    "attack": 6,
-    "hp": 5,
-    "maxHp": 5,
-    "originalAttack": 6,
-    "originalHp": 5,
+    "attack": 5,
+    "hp": 2,
+    "maxHp": 2,
+    "originalAttack": 5,
+    "originalHp": 2,
     "dead": false,
     "boardPosition": -1,
     "id": 280,
@@ -13,9 +13,9 @@
     "name": "Susie",
     "image": "Susie",
     "baseImage": "Susie",
-    "cost": 8,
+    "cost": 6,
     "rarity": "DETERMINATION",
-    "originalCost": 8,
+    "originalCost": 6,
     "target": "HAND",
     "shiny": false,
     "quantity": 1,
@@ -40,6 +40,35 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 5,
+        "prev": 6
+      },
+      "hp": {
+        "now": 2,
+        "prev": 5
+      },
+      "maxHp": {
+        "now": 2,
+        "prev": 5
+      },
+      "originalAttack": {
+        "now": 5,
+        "prev": 6
+      },
+      "originalHp": {
+        "now": 2,
+        "prev": 5
+      },
+      "cost": {
+        "now": 6,
+        "prev": 8
+      },
+      "originalCost": {
+        "now": 6,
+        "prev": 8
+      }
+    }
   }
 }

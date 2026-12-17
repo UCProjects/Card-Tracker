@@ -1,10 +1,10 @@
 {
   "card": {
     "attack": 2,
-    "hp": 6,
-    "maxHp": 6,
+    "hp": 4,
+    "maxHp": 4,
     "originalAttack": 2,
-    "originalHp": 6,
+    "originalHp": 4,
     "dead": false,
     "boardPosition": -1,
     "id": 835,
@@ -32,13 +32,64 @@
         "statusBehavior": "UNIQUE",
         "counter": 1,
         "displayCounter": false
+      },
+      {
+        "statusType": "POSITIVE",
+        "name": "Armor",
+        "statusBehavior": "UNIQUE",
+        "counter": 1,
+        "displayCounter": false
       }
     ],
-    "description": "{{KW:BULLSEYE}}: Summon a {{CARD:352|1}}."
+    "description": "{{KW:ARMOR}}. {{KW:BULLSEYE}}: Summon a {{CARD:352|1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 4,
+        "prev": 6
+      },
+      "maxHp": {
+        "now": 4,
+        "prev": 6
+      },
+      "originalHp": {
+        "now": 4,
+        "prev": 6
+      },
+      "statuses": {
+        "now": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Bullseye",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Armor",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ],
+        "prev": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Bullseye",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ]
+      },
+      "description": {
+        "now": "{{KW:ARMOR}}. {{KW:BULLSEYE}}: Summon a {{CARD:352|1}}.",
+        "prev": "{{KW:BULLSEYE}}: Summon a {{CARD:352|1}}."
+      }
+    }
   }
 }

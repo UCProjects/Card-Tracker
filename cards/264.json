@@ -1,9 +1,9 @@
 {
   "card": {
-    "attack": 3,
+    "attack": 4,
     "hp": 10,
     "maxHp": 10,
-    "originalAttack": 3,
+    "originalAttack": 4,
     "originalHp": 10,
     "dead": false,
     "boardPosition": -1,
@@ -26,11 +26,24 @@
     "drawnTurn": -1,
     "ownerId": 0,
     "statuses": [],
-    "description": "{{DMG}} this deals heals as much {{HP}} to you. {{KW:QUEST}}: {{KW:PROPHECY_MURALS}}. {{KW:MAGIC}}: Equip {{ARTIFACT:90}}. Deal 2 {{DMG}} to all enemy monsters, repeat for each completed ally {{KW:QUEST}}."
+    "description": "{{DMG}} this deals heals half as much {{HP}} to you. {{KW:QUEST}}: {{KW:PROPHECY_MURALS}}. {{KW:MAGIC}}: Equip {{ARTIFACT:90}}. Deal 2 {{DMG}} to all enemy monsters. Repeat for each completed ally {{KW:QUEST}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 4,
+        "prev": 3
+      },
+      "originalAttack": {
+        "now": 4,
+        "prev": 3
+      },
+      "description": {
+        "now": "{{DMG}} this deals heals half as much {{HP}} to you. {{KW:QUEST}}: {{KW:PROPHECY_MURALS}}. {{KW:MAGIC}}: Equip {{ARTIFACT:90}}. Deal 2 {{DMG}} to all enemy monsters. Repeat for each completed ally {{KW:QUEST}}.",
+        "prev": "{{DMG}} this deals heals as much {{HP}} to you. {{KW:QUEST}}: {{KW:PROPHECY_MURALS}}. {{KW:MAGIC}}: Equip {{ARTIFACT:90}}. Deal 2 {{DMG}} to all enemy monsters, repeat for each completed ally {{KW:QUEST}}."
+      }
+    }
   }
 }

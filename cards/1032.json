@@ -1,0 +1,47 @@
+{
+  "card": {
+    "attack": 4,
+    "hp": 5,
+    "maxHp": 5,
+    "originalAttack": 4,
+    "originalHp": 5,
+    "dead": false,
+    "boardPosition": -1,
+    "id": 1032,
+    "fixedId": 1032,
+    "typeCard": 0,
+    "name": "Town Hall Hand",
+    "image": "Town_Hall_Hand",
+    "baseImage": "Town_Hall_Hand",
+    "cost": 4,
+    "rarity": "COMMON",
+    "originalCost": 4,
+    "target": "HAND_MONSTER",
+    "shiny": false,
+    "quantity": 1,
+    "extension": "DELTARUNE",
+    "tribes": [],
+    "selectCards": [],
+    "typeSkin": 0,
+    "playedTurn": -1,
+    "drawnTurn": -1,
+    "ownerId": 0,
+    "statuses": [
+      {
+        "statusType": "POSITIVE",
+        "name": "Taunt",
+        "statusBehavior": "UNIQUE",
+        "counter": 1,
+        "displayCounter": false
+      }
+    ],
+    "description": "{{KW:TAUNT}}. {{KW:MAGIC}}: Send a monster from your hand to the top of your deck with +1 {{ATK}} and {{KW:HASTE}}."
+  },
+  "diffs": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  }
+}

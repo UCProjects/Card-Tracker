@@ -48,11 +48,16 @@
         "displayCounter": false
       }
     ],
-    "description": "{{KW:HASTE}}. {{KW:ARMOR}}. {{KW:MAGIC}}: Add a {{STATS:2|2}} {{CARD:431|1}} to your hand. {{KW:SUPPORT}}: Give it {{STATS:-1|+1|+1}}."
+    "description": "{{KW:HASTE}}. {{KW:ARMOR}}. {{KW:MAGIC}}: Add a base {{STATS:2|2}} {{CARD:431|1}} to your hand. {{KW:SUPPORT}}: Give it {{STATS:-1|+1|+1}}."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:HASTE}}. {{KW:ARMOR}}. {{KW:MAGIC}}: Add a base {{STATS:2|2}} {{CARD:431|1}} to your hand. {{KW:SUPPORT}}: Give it {{STATS:-1|+1|+1}}.",
+        "prev": "{{KW:HASTE}}. {{KW:ARMOR}}. {{KW:MAGIC}}: Add a {{STATS:2|2}} {{CARD:431|1}} to your hand. {{KW:SUPPORT}}: Give it {{STATS:-1|+1|+1}}."
+      }
+    }
   }
 }

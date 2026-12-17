@@ -1,10 +1,10 @@
 {
   "card": {
-    "attack": 6,
-    "hp": 8,
-    "maxHp": 8,
-    "originalAttack": 6,
-    "originalHp": 8,
+    "attack": 4,
+    "hp": 5,
+    "maxHp": 5,
+    "originalAttack": 4,
+    "originalHp": 5,
     "dead": false,
     "boardPosition": -1,
     "id": 423,
@@ -13,9 +13,9 @@
     "name": "Ice Drink Wolf",
     "image": "Ice_Drink_Wolf",
     "baseImage": "Ice_Drink_Wolf",
-    "cost": 7,
+    "cost": 4,
     "rarity": "RARE",
-    "originalCost": 7,
+    "originalCost": 4,
     "shiny": false,
     "quantity": 1,
     "extension": "DELTARUNE",
@@ -31,6 +31,35 @@
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 4,
+        "prev": 6
+      },
+      "hp": {
+        "now": 5,
+        "prev": 8
+      },
+      "maxHp": {
+        "now": 5,
+        "prev": 8
+      },
+      "originalAttack": {
+        "now": 4,
+        "prev": 6
+      },
+      "originalHp": {
+        "now": 5,
+        "prev": 8
+      },
+      "cost": {
+        "now": 4,
+        "prev": 7
+      },
+      "originalCost": {
+        "now": 4,
+        "prev": 7
+      }
+    }
   }
 }

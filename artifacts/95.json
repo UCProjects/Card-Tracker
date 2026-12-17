@@ -1,7 +1,7 @@
 {
   "artifact": {
     "id": 95,
-    "goal": 7,
+    "goal": 6,
     "name": "The Dragon",
     "image": "The_Dragon",
     "cost": 999,
@@ -10,11 +10,20 @@
     "custom": 0,
     "disabled": false,
     "artifactType": 1,
-    "description": "{{KW:QUEST_GOAL}}: 7. {{KW:TURN_END}}: If you have less than 3 cards in your hand, draw until you have 3 and gain a counter for each card drawn this way. {{KW:QUEST_REWARD}}: Add {{CARD:1030|1}} to your hand."
+    "description": "{{KW:QUEST_GOAL}}: 6. {{KW:TURN_END}}: If you have fewer than 2 cards in your hand, draw until you have 2 and gain a counter for each card drawn this way. {{KW:QUEST_REWARD}}: Add a {{CARD:1030|1}} to your hand."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "goal": {
+        "now": 6,
+        "prev": 7
+      },
+      "description": {
+        "now": "{{KW:QUEST_GOAL}}: 6. {{KW:TURN_END}}: If you have fewer than 2 cards in your hand, draw until you have 2 and gain a counter for each card drawn this way. {{KW:QUEST_REWARD}}: Add a {{CARD:1030|1}} to your hand.",
+        "prev": "{{KW:QUEST_GOAL}}: 7. {{KW:TURN_END}}: If you have less than 3 cards in your hand, draw until you have 3 and gain a counter for each card drawn this way. {{KW:QUEST_REWARD}}: Add {{CARD:1030|1}} to your hand."
+      }
+    }
   }
 }

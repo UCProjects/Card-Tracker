@@ -1,10 +1,10 @@
 {
   "card": {
     "attack": 3,
-    "hp": 4,
-    "maxHp": 4,
+    "hp": 2,
+    "maxHp": 2,
     "originalAttack": 3,
-    "originalHp": 4,
+    "originalHp": 2,
     "dead": false,
     "boardPosition": -1,
     "id": 495,
@@ -13,9 +13,9 @@
     "name": "Cross Bomb",
     "image": "Cross_Bomb",
     "baseImage": "Cross_Bomb",
-    "cost": 4,
+    "cost": 2,
     "rarity": "COMMON",
-    "originalCost": 4,
+    "originalCost": 2,
     "shiny": false,
     "quantity": 1,
     "extension": "BASE",
@@ -25,20 +25,49 @@
     "playedTurn": -1,
     "drawnTurn": -1,
     "ownerId": 0,
-    "statuses": [
-      {
-        "statusType": "POSITIVE",
-        "name": "Dodge",
-        "statusBehavior": "STACKABLE",
-        "counter": 1,
-        "displayCounter": true
-      }
-    ],
-    "description": "{{KW:DODGE}} (1). {{KW:TURN_START}}: If there is a monster in front of this, kill this to deal 5 {{DMG}} to it and excess to the opponent."
+    "statuses": [],
+    "description": "{{KW:DUST}}: Deal 3 {{DMG}} to the monster in front of this."
   },
   "diffs": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 2,
+        "prev": 4
+      },
+      "maxHp": {
+        "now": 2,
+        "prev": 4
+      },
+      "originalHp": {
+        "now": 2,
+        "prev": 4
+      },
+      "cost": {
+        "now": 2,
+        "prev": 4
+      },
+      "originalCost": {
+        "now": 2,
+        "prev": 4
+      },
+      "statuses": {
+        "now": [],
+        "prev": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Dodge",
+            "statusBehavior": "STACKABLE",
+            "counter": 1,
+            "displayCounter": true
+          }
+        ]
+      },
+      "description": {
+        "now": "{{KW:DUST}}: Deal 3 {{DMG}} to the monster in front of this.",
+        "prev": "{{KW:DODGE}} (1). {{KW:TURN_START}}: If there is a monster in front of this, kill this to deal 5 {{DMG}} to it and excess to the opponent."
+      }
+    }
   }
 }

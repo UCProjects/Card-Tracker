@@ -22,7 +22,20 @@
   "5": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 3,
+        "prev": 2
+      },
+      "maxHp": {
+        "now": 3,
+        "prev": 2
+      },
+      "originalHp": {
+        "now": 3,
+        "prev": 2
+      }
+    }
   },
   "6": {
     "added": {},
@@ -87,7 +100,24 @@
   "18": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 2,
+        "prev": 3
+      },
+      "originalAttack": {
+        "now": 2,
+        "prev": 3
+      },
+      "cost": {
+        "now": 3,
+        "prev": 4
+      },
+      "originalCost": {
+        "now": 3,
+        "prev": 4
+      }
+    }
   },
   "19": {
     "added": {},
@@ -202,7 +232,12 @@
   "41": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "Can only be damaged by 4+ {{DMG}}. {{KW:MAGIC}}: Deal 3 {{DMG}} to all other monsters and the opponent. Excess {{DMG}} is healed as {{HP}} to you.",
+        "prev": "Can only be damaged by 4+ {{DMG}}. {{KW:MAGIC}}: Deal 3 {{DMG}} to all monsters and the opponent. Excess {{DMG}} is healed as {{HP}} to you."
+      }
+    }
   },
   "42": {
     "added": {},
@@ -682,7 +717,24 @@
   "137": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 3,
+        "prev": 2
+      },
+      "maxHp": {
+        "now": 3,
+        "prev": 2
+      },
+      "originalHp": {
+        "now": 3,
+        "prev": 2
+      },
+      "description": {
+        "now": "{{KW:ARMOR}}. {{KW:DELAY}}: If this is damaged or has negative effects, summon a {{CARD:137|1}}.",
+        "prev": "{{KW:ARMOR}}. After this survives {{DMG}} during your turn, summon a 0-{{COST}} {{CARD:137|1}}."
+      }
+    }
   },
   "138": {
     "added": {},
@@ -752,7 +804,12 @@
   "151": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Copy an enemy monster's current {{ATK}} and {{HP}}, and its current and base positive effects.",
+        "prev": "{{KW:MAGIC}}: Copy an enemy monster's current {{ATK}}, {{HP}}, {{KW:TAUNT}}, {{KW:CANDY}}, {{KW:CHARGE}}, {{KW:HASTE}}, {{KW:DARKSPAWN}}, {{KW:DODGE}}, and {{KW:TRANSPARENCY}}."
+      }
+    }
   },
   "152": {
     "added": {},
@@ -832,12 +889,42 @@
   "172": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Deal 1 {{DMG}} to all enemy monsters for each other ally {{TRIBE:TEMMIE|1}}.",
+        "prev": "{{KW:MAGIC}}: Deal 1 {{DMG}} to this and all enemy monsters for each other ally {{TRIBE:TEMMIE|1}}."
+      }
+    }
   },
   "173": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 3,
+        "prev": 4
+      },
+      "originalCost": {
+        "now": 3,
+        "prev": 4
+      },
+      "statuses": {
+        "now": [
+          {
+            "statusType": "NEGATIVE",
+            "name": "Disarmed",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ],
+        "prev": []
+      },
+      "description": {
+        "now": "{{KW:DISARMED}}. The first time you play a {{TRIBE:TEMMIE|1}} each turn, earn {{GOLD}} equal to its {{COST}}.",
+        "prev": "After you summon a {{TRIBE:TEMMIE|1}}, give it {{STATS:+1|+1}}."
+      }
+    }
   },
   "174": {
     "added": {},
@@ -1032,7 +1119,16 @@
   "224": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 2,
+        "prev": 1
+      },
+      "originalAttack": {
+        "now": 2,
+        "prev": 1
+      }
+    }
   },
   "225": {
     "added": {},
@@ -1207,7 +1303,20 @@
   "264": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 4,
+        "prev": 3
+      },
+      "originalAttack": {
+        "now": 4,
+        "prev": 3
+      },
+      "description": {
+        "now": "{{DMG}} this deals heals half as much {{HP}} to you. {{KW:QUEST}}: {{KW:PROPHECY_MURALS}}. {{KW:MAGIC}}: Equip {{ARTIFACT:90}}. Deal 2 {{DMG}} to all enemy monsters. Repeat for each completed ally {{KW:QUEST}}.",
+        "prev": "{{DMG}} this deals heals as much {{HP}} to you. {{KW:QUEST}}: {{KW:PROPHECY_MURALS}}. {{KW:MAGIC}}: Equip {{ARTIFACT:90}}. Deal 2 {{DMG}} to all enemy monsters, repeat for each completed ally {{KW:QUEST}}."
+      }
+    }
   },
   "265": {
     "added": {},
@@ -1277,12 +1386,66 @@
   "280": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 5,
+        "prev": 6
+      },
+      "hp": {
+        "now": 2,
+        "prev": 5
+      },
+      "maxHp": {
+        "now": 2,
+        "prev": 5
+      },
+      "originalAttack": {
+        "now": 5,
+        "prev": 6
+      },
+      "originalHp": {
+        "now": 2,
+        "prev": 5
+      },
+      "cost": {
+        "now": 6,
+        "prev": 8
+      },
+      "originalCost": {
+        "now": 6,
+        "prev": 8
+      }
+    }
   },
   "281": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 2,
+        "prev": 3
+      },
+      "maxHp": {
+        "now": 2,
+        "prev": 3
+      },
+      "originalHp": {
+        "now": 2,
+        "prev": 3
+      },
+      "cost": {
+        "now": 2,
+        "prev": 3
+      },
+      "originalCost": {
+        "now": 2,
+        "prev": 3
+      },
+      "description": {
+        "now": "{{KW:DUST}}: Add a {{CARD:785|1}} to your hand. {{KW:SYNERGY}}: Gain {{KW:CHARGE}}.",
+        "prev": "{{KW:MAGIC}}: Draw a {{TRIBE:TEMMIE|1}} and give it {{STATS:+1|+1}}. If you can't, gain {{STATS:+1|+1}} and {{KW:HASTE}}."
+      }
+    }
   },
   "282": {
     "added": {},
@@ -1327,7 +1490,40 @@
   "292": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 4,
+        "prev": 7
+      },
+      "hp": {
+        "now": 6,
+        "prev": 9
+      },
+      "maxHp": {
+        "now": 6,
+        "prev": 9
+      },
+      "originalAttack": {
+        "now": 4,
+        "prev": 7
+      },
+      "originalHp": {
+        "now": 6,
+        "prev": 9
+      },
+      "cost": {
+        "now": 4,
+        "prev": 6
+      },
+      "originalCost": {
+        "now": 4,
+        "prev": 6
+      },
+      "description": {
+        "now": "{{KW:MAGIC}}: Deal 3 {{DMG}} to all monsters with 4 or more {{ATK}}.",
+        "prev": "{{KW:MAGIC}}: Deal 5 {{DMG}} to this."
+      }
+    }
   },
   "293": {
     "added": {},
@@ -1592,7 +1788,20 @@
   "377": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 3,
+        "prev": 2
+      },
+      "maxHp": {
+        "now": 3,
+        "prev": 2
+      },
+      "originalHp": {
+        "now": 3,
+        "prev": 2
+      }
+    }
   },
   "378": {
     "added": {},
@@ -1617,7 +1826,24 @@
   "384": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 3,
+        "prev": 4
+      },
+      "originalAttack": {
+        "now": 3,
+        "prev": 4
+      },
+      "target": {
+        "now": "ALL",
+        "prev": "ALLY_MONSTER"
+      },
+      "description": {
+        "now": "{{KW:MAGIC}}: Deal 1 {{DMG}}, heal 1 {{HP}} to you, and draw a card.",
+        "prev": "{{KW:MAGIC}}: Add a copy of an ally {{KW:TURBO}} monster to the top of your deck."
+      }
+    }
   },
   "385": {
     "added": {},
@@ -1802,7 +2028,36 @@
   "423": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 4,
+        "prev": 6
+      },
+      "hp": {
+        "now": 5,
+        "prev": 8
+      },
+      "maxHp": {
+        "now": 5,
+        "prev": 8
+      },
+      "originalAttack": {
+        "now": 4,
+        "prev": 6
+      },
+      "originalHp": {
+        "now": 5,
+        "prev": 8
+      },
+      "cost": {
+        "now": 4,
+        "prev": 7
+      },
+      "originalCost": {
+        "now": 4,
+        "prev": 7
+      }
+    }
   },
   "424": {
     "added": {},
@@ -2162,7 +2417,44 @@
   "495": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 2,
+        "prev": 4
+      },
+      "maxHp": {
+        "now": 2,
+        "prev": 4
+      },
+      "originalHp": {
+        "now": 2,
+        "prev": 4
+      },
+      "cost": {
+        "now": 2,
+        "prev": 4
+      },
+      "originalCost": {
+        "now": 2,
+        "prev": 4
+      },
+      "statuses": {
+        "now": [],
+        "prev": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Dodge",
+            "statusBehavior": "STACKABLE",
+            "counter": 1,
+            "displayCounter": true
+          }
+        ]
+      },
+      "description": {
+        "now": "{{KW:DUST}}: Deal 3 {{DMG}} to the monster in front of this.",
+        "prev": "{{KW:DODGE}} (1). {{KW:TURN_START}}: If there is a monster in front of this, kill this to deal 5 {{DMG}} to it and excess to the opponent."
+      }
+    }
   },
   "496": {
     "added": {},
@@ -2497,7 +2789,12 @@
   "562": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:DUST}}: If it's the enemy turn, summon a {{STATS:2|2}} {{CARD:5|1}}.",
+        "prev": "{{KW:DUST}}: If it's the enemy turn, summon a {{CARD:5|1}}."
+      }
+    }
   },
   "563": {
     "added": {},
@@ -2832,7 +3129,20 @@
   "629": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 5,
+        "prev": 4
+      },
+      "maxHp": {
+        "now": 5,
+        "prev": 4
+      },
+      "originalHp": {
+        "now": 5,
+        "prev": 4
+      }
+    }
   },
   "630": {
     "added": {},
@@ -2982,7 +3292,20 @@
   "659": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 5,
+        "prev": 4
+      },
+      "maxHp": {
+        "now": 5,
+        "prev": 4
+      },
+      "originalHp": {
+        "now": 5,
+        "prev": 4
+      }
+    }
   },
   "660": {
     "added": {},
@@ -3617,7 +3940,28 @@
   "786": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 3,
+        "prev": 4
+      },
+      "maxHp": {
+        "now": 3,
+        "prev": 4
+      },
+      "originalHp": {
+        "now": 3,
+        "prev": 4
+      },
+      "cost": {
+        "now": 3,
+        "prev": 4
+      },
+      "originalCost": {
+        "now": 3,
+        "prev": 4
+      }
+    }
   },
   "787": {
     "added": {},
@@ -3692,7 +4036,12 @@
   "801": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Reduce the opponent's {{HP}} by half the total number of monsters in both players' dustpiles.",
+        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: Deal {{DMG}} to the opponent equal to half the amount of monsters in both dustpiles (rounded down)."
+      }
+    }
   },
   "802": {
     "added": {},
@@ -3862,7 +4211,51 @@
   "835": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 4,
+        "prev": 6
+      },
+      "maxHp": {
+        "now": 4,
+        "prev": 6
+      },
+      "originalHp": {
+        "now": 4,
+        "prev": 6
+      },
+      "statuses": {
+        "now": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Bullseye",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Armor",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ],
+        "prev": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Bullseye",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ]
+      },
+      "description": {
+        "now": "{{KW:ARMOR}}. {{KW:BULLSEYE}}: Summon a {{CARD:352|1}}.",
+        "prev": "{{KW:BULLSEYE}}: Summon a {{CARD:352|1}}."
+      }
+    }
   },
   "836": {
     "added": {},
@@ -3937,7 +4330,36 @@
   "850": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 2,
+        "prev": 4
+      },
+      "hp": {
+        "now": 3,
+        "prev": 5
+      },
+      "maxHp": {
+        "now": 3,
+        "prev": 5
+      },
+      "originalAttack": {
+        "now": 2,
+        "prev": 4
+      },
+      "originalHp": {
+        "now": 3,
+        "prev": 5
+      },
+      "cost": {
+        "now": 2,
+        "prev": 4
+      },
+      "originalCost": {
+        "now": 2,
+        "prev": 4
+      }
+    }
   },
   "851": {
     "added": {},
@@ -4107,7 +4529,20 @@
   "884": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 4,
+        "prev": 3
+      },
+      "maxHp": {
+        "now": 4,
+        "prev": 3
+      },
+      "originalHp": {
+        "now": 4,
+        "prev": 3
+      }
+    }
   },
   "885": {
     "added": {},
@@ -4207,7 +4642,12 @@
   "904": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "After an enemy {{KW:WANTED}} monster dies, summon a base {{STATS:3|3}} copy of it. {{KW:MAGIC}}: Make an enemy monster {{KW:WANTED}} and deal 1 {{DMG}} to it.",
+        "prev": "After an enemy {{KW:WANTED}} monster dies, summon a base {{STATS:2|3}} copy of it. {{KW:MAGIC}}: Make an enemy monster {{KW:WANTED}} and deal 1 {{DMG}} to it."
+      }
+    }
   },
   "905": {
     "added": {},
@@ -4402,7 +4842,16 @@
   "943": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "attack": {
+        "now": 6,
+        "prev": 5
+      },
+      "originalAttack": {
+        "now": 6,
+        "prev": 5
+      }
+    }
   },
   "944": {
     "added": {},
@@ -4552,7 +5001,16 @@
   "973": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 6,
+        "prev": 7
+      },
+      "originalCost": {
+        "now": 6,
+        "prev": 7
+      }
+    }
   },
   "974": {
     "added": {},
@@ -4632,12 +5090,30 @@
   "989": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 6,
+        "prev": 5
+      },
+      "maxHp": {
+        "now": 6,
+        "prev": 5
+      },
+      "originalHp": {
+        "now": 6,
+        "prev": 5
+      }
+    }
   },
   "990": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:MAGIC}}: Give a monster +3 {{HP}} and {{KW:PARALYZE}} it.",
+        "prev": "{{KW:MAGIC}}: Give a monster {{STATS:+1|+3}} and {{KW:PARALYZE}} it."
+      }
+    }
   },
   "991": {
     "added": {},
@@ -4732,17 +5208,85 @@
   "1009": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "hp": {
+        "now": 2,
+        "prev": 1
+      },
+      "maxHp": {
+        "now": 2,
+        "prev": 1
+      },
+      "originalHp": {
+        "now": 2,
+        "prev": 1
+      },
+      "statuses": {
+        "now": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Support",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Candy",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ],
+        "prev": [
+          {
+            "statusType": "POSITIVE",
+            "name": "Support",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Haste",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          },
+          {
+            "statusType": "POSITIVE",
+            "name": "Candy",
+            "statusBehavior": "UNIQUE",
+            "counter": 1,
+            "displayCounter": false
+          }
+        ]
+      },
+      "description": {
+        "now": "{{KW:CANDY}}. {{KW:SUPPORT}}: Gain {{STATS:+1|+1}}.",
+        "prev": "{{KW:HASTE}}. {{KW:CANDY}}. {{KW:SUPPORT}}: Gain {{STATS:+1|+1}}."
+      }
+    }
   },
   "1010": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:HASTE}}. {{KW:ARMOR}}. {{KW:MAGIC}}: Add a base {{STATS:2|2}} {{CARD:431|1}} to your hand. {{KW:SUPPORT}}: Give it {{STATS:-1|+1|+1}}.",
+        "prev": "{{KW:HASTE}}. {{KW:ARMOR}}. {{KW:MAGIC}}: Add a {{STATS:2|2}} {{CARD:431|1}} to your hand. {{KW:SUPPORT}}: Give it {{STATS:-1|+1|+1}}."
+      }
+    }
   },
   "1011": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "description": {
+        "now": "{{KW:TAUNT}}. {{KW:MAGIC}}: Cast the most expensive spell in your deck or hand. Lose {{ATK}} equal to its {{COST}}.",
+        "prev": "{{KW:TAUNT}}. {{KW:MAGIC}}: Cast a copy of the most expensive non-{{RARITY:TOKEN}} spell in your deck. Lose {{ATK}} equal to its cost."
+      }
+    }
   },
   "1012": {
     "added": {},
@@ -4752,7 +5296,16 @@
   "1013": {
     "added": {},
     "removed": {},
-    "changed": {}
+    "changed": {
+      "cost": {
+        "now": 2,
+        "prev": 3
+      },
+      "originalCost": {
+        "now": 2,
+        "prev": 3
+      }
+    }
   },
   "1014": {
     "added": {},
@@ -4841,6 +5394,20 @@
   },
   "1031": {
     "added": {},
+    "removed": {},
+    "changed": {}
+  },
+  "1032": {
+    "added": {
+      "new": true
+    },
+    "removed": {},
+    "changed": {}
+  },
+  "1033": {
+    "added": {
+      "new": true
+    },
     "removed": {},
     "changed": {}
   }

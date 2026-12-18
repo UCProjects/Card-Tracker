@@ -10,25 +10,26 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v6
       - name: Check the last update
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
           month=$(date -u +%Y-%m)
           if [ "$(date -u +%-d)" -lt 15 ]; then
-            expected="$month season"
+            name="season"
+            since="${month}-01"
             workflow=season.yml
           else
-            expected="$month midseason"
+            name="midseason"
+            since="${month}-15"
             workflow=midseason.yml
           fi
-          actual=$(jq -r .period lastUpdate.json)
-          if [ "$actual" = "$expected" ]; then
-            echo "The $expected update ran"
+          runs=$(gh run list --workflow "$workflow" --status success --created ">=$since" --json databaseId --jq length)
+          if [ "$runs" -gt 0 ]; then
+            echo "The $month $name update ran $runs times since $since"
             exit 0
           fi
           gh workflow run "$workflow"
-          echo "::error::The $expected update did not run (last recorded: $actual), started $workflow"
+          echo "::error::The $month $name update has not run since $since, started $workflow"
           exit 1

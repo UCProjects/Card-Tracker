@@ -22,7 +22,7 @@ async function download(url) {
   return body;
 }
 
-async function saveArtifacts({ list = [], lang = {}, rerun = false, directory = './artifacts' }) {
+async function saveArtifacts({ list = [], lang = {}, rerun = false, write = true, directory = './artifacts' }) {
   const translated = Object.keys(lang)
     .map((key) => key.match(/^artifact-(\d+)$/))
     .filter(Boolean)
@@ -33,7 +33,7 @@ async function saveArtifacts({ list = [], lang = {}, rerun = false, directory = 
   }
   const listed = new Map(list.map((artifact) => [artifact.id, artifact]));
   const ids = [...new Set([...translated, ...listed.keys()])];
-  await mkdir(directory, { recursive: true });
+  if (write) await mkdir(directory, { recursive: true });
   const results = await Promise.all(ids.map(async (id) => {
     const path = `${directory}/${id}.json`;
     const saved = await readFile(path).then(JSON.parse).catch((e) => {
@@ -52,7 +52,7 @@ async function saveArtifacts({ list = [], lang = {}, rerun = false, directory = 
       description: (lang[`artifact-${id}`] || '').trim(),
     };
     const { diffs, changes } = compare(baseline(saved?.artifact, saved?.diffs, rerun), artifact);
-    await writeFile(path, JSON.stringify({ artifact, diffs }, null, 2));
+    if (write) await writeFile(path, JSON.stringify({ artifact, diffs }, null, 2));
     return { artifact, changes };
   }));
   return {

@@ -12,6 +12,7 @@
   "author": "feildmaster",
   "license": "MIT",
   "dependencies": {
-    "needle": "^2.5.2"
+    "needle": "^2.5.2",
+    "socks-proxy-agent": "^10.1.0"
   }
 }

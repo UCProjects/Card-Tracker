@@ -6,6 +6,9 @@ on:
 jobs:
   run:
     runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: write
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -15,8 +18,16 @@ jobs:
           node-version: 24
       - name: Install
         run: npm clean-install --omit=dev
+      - uses: tailscale/github-action@v4
+        continue-on-error: true
+        with:
+          oauth-client-id: ${{ vars.TS_OAUTH_CLIENT_ID }}
+          audience: ${{ vars.TS_AUDIENCE }}
+          tags: tag:ci-proxy
       - name: Update
         run: npm start
+        env:
+          ALL_PROXY: socks5h://100.115.6.118:1080
       - name: Count
         id: count
         run: |
@@ -24,16 +35,13 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           jq '.updates += 1' lastUpdate.json > lastUpdate.tmp && mv lastUpdate.tmp lastUpdate.json
           echo "updates=$(jq .updates lastUpdate.json)" >> "$GITHUB_OUTPUT"
-          case "$(jq -r .period lastUpdate.json)" in
-            *midseason) echo "label=Midseason" >> "$GITHUB_OUTPUT" ;;
-            *) echo "label=Season" >> "$GITHUB_OUTPUT" ;;
-          esac
+          echo "period=$(jq -r .period lastUpdate.json)" >> "$GITHUB_OUTPUT"
       - name: Commit
         uses: EndBug/add-and-commit@v9
         with:
           author_name: Trackbot
           default_author: github_actions
-          message: "chore: ${{ steps.count.outputs.label }} Update (${{ steps.count.outputs.updates }})"
+          message: "chore: ${{ steps.count.outputs.period }} Update (${{ steps.count.outputs.updates }})"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
